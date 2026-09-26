@@ -1,1167 +1,924 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DBSM2V8XBX"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-DBSM2V8XBX');
-    </script>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A practical, retro-styled Vancouver film industry resource hub for crew, producers, vendors, and curious locals.">
-    <title>Vancouver Film Dept</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='15' fill='%231a1a2e'/><circle cx='50' cy='50' r='35' fill='none' stroke='%23e0e0e0' stroke-width='8'/><circle cx='50' cy='50' r='15' fill='%2387ceeb'/></svg>">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=VT323&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --midnight: #1a1a2e;
-            --ink: #111122;
-            --panel: rgba(26, 26, 46, 0.88);
-            --panel-solid: #22223a;
-            --line: #4a4a68;
-            --text: #e0e0e0;
-            --muted: #a7a7b8;
-            --sky: #87ceeb;
-            --purple: #9370db;
-            --green: #9be564;
-            --yellow: #ffd166;
-            --pink: #ff6f91;
-        }
-
-        * { box-sizing: border-box; }
-
-        html { scroll-behavior: smooth; }
-
-        body {
-            min-height: 100vh;
-            background:
-                radial-gradient(circle at 12% 0%, rgba(135, 206, 235, 0.16), transparent 26rem),
-                linear-gradient(135deg, rgba(255, 209, 102, 0.08), transparent 18rem),
-                repeating-linear-gradient(0deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 4px),
-                var(--midnight);
-            color: var(--text);
-            font-family: 'VT323', 'Courier New', monospace;
-            font-size: 20px;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            cursor: none;
-        }
-
-        body::after {
-            content: "";
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            background: linear-gradient(rgba(255,255,255,0.035) 50%, rgba(0,0,0,0.035) 50%);
-            background-size: 100% 4px;
-            mix-blend-mode: soft-light;
-            opacity: 0.45;
-            z-index: 1;
-        }
-
-        #main-container {
-            position: relative;
-            z-index: 2;
-            width: min(95%, 1120px);
-            margin: 32px auto;
-            background: var(--panel);
-            border: 2px solid var(--line);
-            border-radius: 8px;
-            padding: 28px;
-            box-shadow: 0 16px 46px rgba(0, 0, 0, 0.42);
-            backdrop-filter: blur(6px);
-        }
-
-        #custom-cursor {
-            position: fixed;
-            width: 20px;
-            height: 20px;
-            border: 2px solid var(--purple);
-            border-radius: 50%;
-            pointer-events: none;
-            transform: translate(-50%, -50%);
-            transition: transform 0.1s ease-out, background-color 0.1s ease-out;
-            z-index: 9999;
-        }
-
-        #custom-cursor.grow {
-            transform: translate(-50%, -50%) scale(2.5);
-            background-color: rgba(147, 112, 219, 0.35);
-        }
-
-        .skip-link {
-            position: absolute;
-            left: -999px;
-            top: 16px;
-            background: var(--sky);
-            color: var(--ink);
-            padding: 8px 12px;
-            border-radius: 4px;
-            z-index: 10;
-        }
-
-        .skip-link:focus { left: 16px; }
-
-        .header-layout {
-            display: grid;
-            grid-template-columns: auto 1fr auto;
-            align-items: center;
-            gap: 18px;
-        }
-
-        .header-copy { min-width: 0; }
-
-        h1 {
-            color: #ffffff;
-            font-family: 'Poppins', sans-serif;
-            font-size: clamp(34px, 7vw, 72px);
-            line-height: 0.95;
-            text-shadow: 0 0 5px rgba(135, 206, 235, 0.55), 0 0 18px rgba(147, 112, 219, 0.45);
-            letter-spacing: 0;
-            font-weight: 800;
-            margin: 0;
-            text-transform: uppercase;
-        }
-
-        .tagline {
-            margin: 10px 0 0;
-            color: var(--muted);
-            font-size: clamp(18px, 3vw, 24px);
-        }
-
-        .animated-slate-svg {
-            width: clamp(76px, 10vw, 118px);
-            height: auto;
-            flex: 0 0 auto;
-        }
-
-        .clapper {
-            transform-origin: left bottom;
-            animation: clap 2.5s ease-in-out infinite;
-        }
-
-        @keyframes clap {
-            0%, 100% { transform: rotate(0deg); }
-            10% { transform: rotate(-15deg); }
-            20% { transform: rotate(0deg); }
-        }
-
-        .status-panel {
-            border: 1px solid var(--line);
-            border-radius: 6px;
-            padding: 10px 12px;
-            min-width: 158px;
-            background: rgba(17, 17, 34, 0.65);
-            color: var(--green);
-            font-size: 18px;
-            text-align: left;
-        }
-
-        .status-panel span {
-            display: block;
-            color: var(--muted);
-            font-size: 16px;
-            line-height: 1.2;
-        }
-
-        #main-nav {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin: 26px 0 18px;
-        }
-
-        .nav-btn,
-        .inline-btn {
-            padding: 10px 18px;
-            border: 2px solid var(--purple);
-            background-color: transparent;
-            color: var(--text);
-            font-family: 'Poppins', sans-serif;
-            font-size: 15px;
-            font-weight: 700;
-            cursor: none;
-            transition: all 0.2s ease-in-out;
-            border-radius: 5px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 44px;
-        }
-
-        .nav-btn:hover,
-        .nav-btn.active,
-        .inline-btn:hover {
-            background-color: var(--purple);
-            color: var(--ink);
-            border-bottom-color: var(--purple);
-        }
-
-        .ticker-wrap {
-            width: 100%;
-            overflow: hidden;
-            background-color: var(--sky);
-            padding: 10px 0;
-            box-sizing: border-box;
-            border-radius: 4px;
-        }
-
-        .ticker {
-            display: inline-block;
-            white-space: nowrap;
-            padding-left: 100%;
-            box-sizing: border-box;
-            animation: ticker-scroll 28s linear infinite;
-            color: var(--ink);
-            font-weight: bold;
-            font-size: 22px;
-        }
-
-        @keyframes ticker-scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-100%); }
-        }
-
-        hr {
-            border: 0;
-            height: 24px;
-            background:
-                linear-gradient(90deg, transparent 0 10px, var(--yellow) 10px 18px, transparent 18px 28px),
-                linear-gradient(90deg, var(--line), var(--purple), var(--sky), var(--line));
-            background-size: 28px 8px, 100% 2px;
-            background-repeat: repeat-x, no-repeat;
-            background-position: center, center;
-            margin: 32px 0;
-            opacity: 0.86;
-        }
-
-        .page-view { display: none; }
-        .page-view.active { display: block; }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
-            gap: 22px;
-            align-items: stretch;
-            margin-top: 26px;
-        }
-
-        .hero-copy {
-            border-left: 5px solid var(--sky);
-            padding: 6px 0 6px 18px;
-        }
-
-        .hero-copy p {
-            margin: 0 0 18px;
-            max-width: 68ch;
-        }
-
-        .quick-stats {
-            display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-        .stat-box,
-        .callout,
-        .resource-card,
-        .news-article,
-        .checklist-panel,
-        .directory-panel {
-            border: 1px solid var(--line);
-            border-radius: 6px;
-            background: rgba(17, 17, 34, 0.52);
-        }
-
-        .stat-box {
-            padding: 14px;
-            min-height: 96px;
-        }
-
-        .stat-box strong {
-            display: block;
-            color: var(--yellow);
-            font-family: 'Poppins', sans-serif;
-            font-size: 28px;
-            line-height: 1;
-        }
-
-        .stat-box span {
-            display: block;
-            color: var(--muted);
-            font-size: 17px;
-            line-height: 1.25;
-            margin-top: 8px;
-        }
-
-        .callout {
-            padding: 18px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 14px;
-        }
-
-        .callout .eyebrow,
-        .eyebrow {
-            color: var(--green);
-            font-family: 'Poppins', sans-serif;
-            font-size: 12px;
-            line-height: 1.3;
-            text-transform: uppercase;
-            letter-spacing: 0;
-            margin: 0 0 8px;
-        }
-
-        .callout p { margin: 0; }
-
-        h2 {
-            color: var(--sky);
-            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-            letter-spacing: 2px;
-            border-bottom: 3px solid var(--line);
-            padding-bottom: 8px;
-            margin: 36px 0 18px;
-            font-size: clamp(30px, 5vw, 42px);
-            line-height: 1.1;
-        }
-
-        h3 {
-            color: var(--purple);
-            font-weight: bold;
-            text-decoration: none;
-            margin: 0 0 10px;
-        }
-
-        p { margin-top: 0; }
-
-        a {
-            color: var(--sky);
-            text-decoration: none;
-            font-weight: bold;
-            border-bottom: 1px dotted var(--sky);
-            transition: all 0.2s ease-in-out;
-            cursor: none;
-        }
-
-        a:hover {
-            color: var(--ink);
-            background-color: var(--sky);
-            text-shadow: none;
-            border-bottom-color: transparent;
-        }
-
-        .text-content {
-            font-family: 'Roboto', sans-serif;
-            font-size: 17px;
-            line-height: 1.72;
-        }
-
-        .text-content h3 {
-            font-size: 23px;
-            font-family: 'Poppins', sans-serif;
-            line-height: 1.2;
-        }
-
-        .toolbelt {
-            display: grid;
-            grid-template-columns: 1fr auto;
-            gap: 14px;
-            align-items: end;
-            margin-bottom: 22px;
-            padding-bottom: 20px;
-            border-bottom: 2px dashed var(--line);
-        }
-
-        .filters {
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 14px;
-        }
-
-        .field label,
-        #filter-container label {
-            display: block;
-            font-size: 20px;
-            color: var(--purple);
-            margin-bottom: 6px;
-        }
-
-        input,
-        select {
-            width: 100%;
-            background-color: var(--midnight);
-            color: var(--text);
-            border: 2px solid var(--purple);
-            padding: 10px;
-            font-family: 'VT323', monospace;
-            font-size: 20px;
-            border-radius: 4px;
-            cursor: none;
-        }
-
-        input:focus,
-        select:focus,
-        button:focus-visible,
-        a:focus-visible {
-            outline: 3px solid var(--yellow);
-            outline-offset: 3px;
-        }
-
-        .result-count {
-            color: var(--green);
-            font-size: 20px;
-            text-align: right;
-            min-width: 180px;
-        }
-
-        .resource-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 14px;
-        }
-
-        .resource-section { margin-top: 24px; }
-
-        .resource-card {
-            padding: 16px;
-            min-height: 188px;
-            display: grid;
-            grid-template-rows: auto auto 1fr auto;
-            gap: 8px;
-            transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
-        }
-
-        .resource-card:hover {
-            transform: translateY(-2px);
-            background-color: rgba(74, 74, 104, 0.28);
-            border-color: var(--sky);
-        }
-
-        .resource-card h3 {
-            font-family: 'Poppins', sans-serif;
-            font-size: 20px;
-            line-height: 1.2;
-            margin: 0;
-        }
-
-        .resource-card p {
-            margin: 0;
-            color: var(--text);
-            font-family: 'Roboto', sans-serif;
-            font-size: 15px;
-            line-height: 1.5;
-        }
-
-        .meta-row {
-            display: flex;
-            gap: 8px;
-            flex-wrap: wrap;
-            align-items: center;
-        }
-
-        .chip {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            min-height: 24px;
-            border: 1px solid var(--line);
-            border-radius: 4px;
-            padding: 2px 7px;
-            color: var(--muted);
-            font-size: 16px;
-            line-height: 1.2;
-        }
-
-        .flag-icon {
-            width: 20px;
-            height: 12px;
-            flex: 0 0 auto;
-            border: 1px solid rgba(224, 224, 224, 0.42);
-            background: #fff;
-        }
-
-        .chip.ca { color: var(--green); border-color: rgba(155, 229, 100, 0.55); }
-        .chip.us { color: var(--yellow); border-color: rgba(255, 209, 102, 0.55); }
-        .chip.note { color: var(--sky); border-color: rgba(135, 206, 235, 0.55); }
-
-        .directory-grid,
-        .wiki-grid,
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
-        }
-
-        .directory-panel,
-        .checklist-panel,
-        .news-article {
-            padding: 18px;
-        }
-
-        .directory-panel ul,
-        .checklist-panel ul {
-            list-style-type: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .directory-panel li,
-        .checklist-panel li {
-            position: relative;
-            padding-left: 26px;
-            padding-bottom: 10px;
-        }
-
-        .directory-panel li::before,
-        .checklist-panel li::before {
-            content: ">>";
-            position: absolute;
-            left: 0;
-            top: 0;
-            color: var(--purple);
-        }
-
-        .timeline {
-            display: grid;
-            gap: 12px;
-            margin-top: 16px;
-        }
-
-        .timeline-item {
-            display: grid;
-            grid-template-columns: 110px 1fr;
-            gap: 14px;
-            border-top: 1px solid var(--line);
-            padding-top: 12px;
-        }
-
-        .timeline-item strong {
-            color: var(--yellow);
-            font-family: 'Poppins', sans-serif;
-            font-size: 14px;
-            line-height: 1.2;
-        }
-
-        .timeline-item p { margin: 0; }
-
-        .news-article {
-            transition: background-color 0.2s ease-in-out, border-color 0.2s ease;
-        }
-
-        .news-article:hover {
-            background-color: rgba(74, 74, 104, 0.3);
-            border-color: var(--sky);
-        }
-
-        .news-article h3 a {
-            font-family: 'Poppins', sans-serif;
-            font-size: 22px;
-            line-height: 1.2;
-            color: #ffffff;
-            border-bottom: none;
-        }
-
-        .news-article h3 a:hover {
-            background-color: transparent;
-            color: var(--sky);
-        }
-
-        .news-article .summary {
-            font-family: 'Roboto', sans-serif;
-            background-color: rgba(0,0,0,0.2);
-            border-left: 4px solid var(--purple);
-            padding: 13px;
-            margin: 14px 0 0;
-            font-style: italic;
-            font-size: 15px;
-        }
-
-        .ascii-box {
-            margin-top: 20px;
-            color: var(--green);
-            border: 1px dashed var(--line);
-            border-radius: 6px;
-            padding: 12px;
-            overflow-x: auto;
-            font-size: 16px;
-            line-height: 1.1;
-        }
-
-        .center-text { text-align: center; }
-
-        #footer {
-            margin-top: 28px;
-            font-size: 17px;
-            color: var(--muted);
-            border-top: 1px solid var(--line);
-            padding-top: 20px;
-        }
-
-        .footer-actions {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 12px;
-            margin-bottom: 22px;
-        }
-
-        .empty-state {
-            display: none;
-            border: 1px dashed var(--line);
-            border-radius: 6px;
-            color: var(--muted);
-            padding: 18px;
-            text-align: center;
-        }
-
-        .empty-state.visible { display: block; }
-
-        @media (prefers-reduced-motion: reduce) {
-            *,
-            *::before,
-            *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                scroll-behavior: auto !important;
-                transition-duration: 0.01ms !important;
-            }
-        }
-
-        @media (max-width: 860px) {
-            body { cursor: auto; }
-            body, a, button, select, input { cursor: auto; }
-            #custom-cursor { display: none; }
-            #main-container {
-                width: min(96%, 720px);
-                margin: 12px auto;
-                padding: 18px 14px;
-            }
-            .header-layout {
-                grid-template-columns: auto 1fr;
-            }
-            .status-panel {
-                grid-column: 1 / -1;
-            }
-            .hero-grid,
-            .toolbelt,
-            .filters,
-            .resource-grid,
-            .directory-grid,
-            .wiki-grid,
-            .news-grid {
-                grid-template-columns: 1fr;
-            }
-            .result-count { text-align: left; }
-            .quick-stats { grid-template-columns: 1fr; }
-            .timeline-item { grid-template-columns: 1fr; gap: 4px; }
-        }
-
-        @media (max-width: 520px) {
-            .header-layout {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .animated-slate-svg { margin: 0 auto; }
-            #main-nav { justify-content: stretch; }
-            .nav-btn { width: 100%; }
-            .footer-actions .nav-btn { width: 100%; }
-        }
-    </style>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DBSM2V8XBX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DBSM2V8XBX');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A free, open guide to the Vancouver film industry: unions, rentals, studios, vendors, permits, tax credits and set-life basics. No signup, no paywall.">
+  <meta name="color-scheme" content="light dark">
+  <title>Vancouver Film Dept</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231d4ed8'/><circle cx='50' cy='50' r='26' fill='none' stroke='white' stroke-width='9'/><circle cx='50' cy='50' r='9' fill='white'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f6f3;
+      --surface: #ffffff;
+      --surface-2: #f0f0ec;
+      --text: #16181d;
+      --muted: #5a5f6b;
+      --line: #e2e2dc;
+      --accent: #1d4ed8;
+      --accent-soft: #e6ecfd;
+      --free: #0f7a3d;
+      --free-soft: #e3f4e9;
+      --ca: #b42318;
+      --shadow: 0 1px 2px rgba(16, 24, 40, 0.05), 0 1px 3px rgba(16, 24, 40, 0.06);
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0e1014;
+        --surface: #161920;
+        --surface-2: #1d2129;
+        --text: #eceef2;
+        --muted: #9ba1ad;
+        --line: #292e38;
+        --accent: #7aa7ff;
+        --accent-soft: #1b2640;
+        --free: #5fd394;
+        --free-soft: #12281c;
+        --ca: #ff8a80;
+        --shadow: none;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent); text-underline-offset: 3px; }
+
+    h1, h2, h3 { line-height: 1.2; letter-spacing: -0.02em; margin: 0; }
+
+    .wrap {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 12px;
+      background: var(--accent);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      z-index: 100;
+    }
+
+    .skip-link:focus { left: 12px; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: saturate(180%) blur(10px);
+      -webkit-backdrop-filter: saturate(180%) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      height: 60px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      flex: none;
+    }
+
+    .site-nav {
+      display: flex;
+      gap: 4px;
+      margin-left: auto;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .site-nav::-webkit-scrollbar { display: none; }
+
+    .site-nav a {
+      padding: 7px 12px;
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .site-nav a:hover,
+    .site-nav a[aria-current="true"] {
+      color: var(--text);
+      background: var(--surface-2);
+    }
+
+    .ext::after {
+      content: "\2197";
+      margin-left: 3px;
+      font-size: 0.85em;
+      opacity: 0.7;
+    }
+
+    /* Hero */
+    .hero { padding: 64px 0 40px; }
+
+    .free-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--free-soft);
+      color: var(--free);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .free-pill svg { flex: none; }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 56px);
+      font-weight: 800;
+      margin: 18px 0 16px;
+      max-width: 16ch;
+    }
+
+    .lead {
+      font-size: clamp(17px, 2.2vw, 20px);
+      color: var(--muted);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 15px;
+      text-decoration: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .btn:hover { border-color: var(--muted); }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .btn-primary { color: #0b1020; }
+    }
+
+    .btn-primary:hover { filter: brightness(1.08); border-color: var(--accent); }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 40px;
+      max-width: 640px;
+    }
+
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 16px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat span { color: var(--muted); font-size: 13px; }
+
+    /* Sections */
+    section.block {
+      padding: 56px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-head { margin-bottom: 28px; max-width: 70ch; }
+
+    .eyebrow {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin: 0 0 8px;
+    }
+
+    .section-head h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 800; }
+
+    .section-head p { color: var(--muted); margin: 12px 0 0; }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+    }
+
+    .grid-2 {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      min-width: 0;
+    }
+
+    .card h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+
+    .card p { margin: 0; color: var(--muted); }
+
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+
+    .card li + li { margin-top: 8px; }
+
+    .card li strong { color: var(--text); }
+
+    .sub-head {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 40px 0 16px;
+    }
+
+    /* Resource directory */
+    .toolbar {
+      position: sticky;
+      top: 60px;
+      z-index: 10;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      padding: 12px 0;
+      margin-bottom: 8px;
+      background: var(--bg);
+    }
+
+    .search {
+      flex: 1 1 260px;
+      position: relative;
+      min-width: 0;
+    }
+
+    .search svg {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+
+    input[type="search"], select {
+      width: 100%;
+      font: inherit;
+      font-size: 15px;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 12px;
+      min-height: 44px;
+    }
+
+    input[type="search"] { padding-left: 38px; }
+
+    select { flex: 0 1 240px; width: auto; min-width: 0; }
+
+    input:focus-visible, select:focus-visible, a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .result-count {
+      color: var(--muted);
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .resource-group + .resource-group { margin-top: 32px; }
+
+    .resource-group h3 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 12px;
+    }
+
+    .resource-group h3 span { font-weight: 500; }
+
+    .resource-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .resource-card h4 {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .resource-card h4 a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .resource-card h4 a:hover { color: var(--accent); text-decoration: underline; }
+
+    .resource-card p { font-size: 15px; flex: 1; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      color: var(--muted);
+    }
+
+    .tag.ca { color: var(--ca); }
+
+    .flag { width: 16px; height: 8px; border-radius: 1px; }
+
+    .empty {
+      display: none;
+      text-align: center;
+      padding: 48px 20px;
+      color: var(--muted);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+    }
+
+    .empty.visible { display: block; }
+
+    .empty button {
+      font: inherit;
+      margin-top: 8px;
+      background: none;
+      border: 0;
+      color: var(--accent);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    /* Pulse */
+    .news-date {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      margin: 0 0 8px;
+    }
+
+    .card h3 a { color: var(--text); text-decoration: none; }
+
+    .card h3 a:hover { color: var(--accent); text-decoration: underline; }
+
+    .watch {
+      display: grid;
+      gap: 0;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .watch-item {
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      gap: 16px;
+      padding: 16px 20px;
+    }
+
+    .watch-item + .watch-item { border-top: 1px solid var(--line); }
+
+    .watch-item strong { font-weight: 700; }
+
+    .watch-item p { margin: 0; color: var(--muted); }
+
+    .note {
+      margin-top: 24px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      font-size: 15px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 48px 0 64px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 24px;
+      grid-template-columns: 1.4fr 1fr;
+      align-items: start;
+    }
+
+    footer h2 { font-size: 20px; color: var(--text); margin-bottom: 8px; }
+
+    footer p { margin: 0 0 12px; }
+
+    .footer-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+    .fine { font-size: 13px; }
+
+    @media (max-width: 720px) {
+      .header-row { gap: 12px; }
+      .site-nav { -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); padding-right: 24px; }
+      .brand-name { display: none; }
+      .hero { padding: 40px 0 28px; }
+      section.block { padding: 44px 0; }
+      .stats { gap: 8px; }
+      .stat { padding: 12px; }
+      .stat strong { font-size: 22px; }
+      .stat span { font-size: 12px; }
+      .toolbar select { flex: 1 1 auto; }
+      .watch-item { grid-template-columns: 1fr; gap: 4px; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 360px) {
+      .wrap { padding: 0 16px; }
+    }
+  </style>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
-    <div id="custom-cursor"></div>
+  <a class="skip-link" href="#resources">Skip to resources</a>
 
-    <div id="main-container">
-        <header class="header-layout">
-            <svg class="animated-slate-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <g class="clapper">
-                    <rect x="5" y="5" width="90" height="20" fill="#e0e0e0" />
-                    <rect x="8" y="8" width="15" height="14" fill="#1a1a2e" />
-                    <rect x="25" y="8" width="15" height="14" fill="#1a1a2e" />
-                    <rect x="42" y="8" width="15" height="14" fill="#1a1a2e" />
-                    <rect x="59" y="8" width="15" height="14" fill="#1a1a2e" />
-                    <rect x="76" y="8" width="15" height="14" fill="#1a1a2e" />
-                </g>
-                <rect x="5" y="25" width="90" height="70" fill="#1a1a2e" stroke="#e0e0e0" stroke-width="2" />
-                <text x="50" y="52" font-family="Poppins, sans-serif" font-size="12" fill="#e0e0e0" text-anchor="middle">VFD</text>
-                <text x="50" y="66" font-family="VT323, monospace" font-size="8" fill="#e0e0e0" text-anchor="middle">SCENE: 01</text>
-                <text x="50" y="79" font-family="VT323, monospace" font-size="8" fill="#e0e0e0" text-anchor="middle">TAKE: 02</text>
-            </svg>
-            <div class="header-copy">
-                <h1>Vancouver Film Dept</h1>
-                <p class="tagline">A practical dispatch board for the Lower Mainland screen industry.</p>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="Vancouver Film Dept, back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5" fill="none" stroke="#fff" stroke-width="2"/><circle cx="8" cy="8" r="2" fill="#fff"/></svg>
+        </span>
+        <span class="brand-name">Vancouver Film Dept</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#resources">Resources</a>
+        <a href="#guide">Field guide</a>
+        <a href="#pulse">Pulse</a>
+        <a class="ext" href="https://www.creativebc.com/services/provincial-film-commission/in-production/" target="_blank" rel="noopener">In production</a>
+        <a class="ext" href="https://old.reddit.com/r/VancouverFilmDept/" target="_blank" rel="noopener">Message board</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="hero-title">
+        <span class="free-pill">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Free for everyone. No signup, no paywall.
+        </span>
+        <h1 id="hero-title">Find the right door in Vancouver film, faster.</h1>
+        <p class="lead">A plain-language map of the Lower Mainland screen industry: unions, rental houses, studios, production services, permits and tax-credit starting points. Built for crew finding their feet, producers building a vendor shortlist, and anyone curious how the machine works.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">Browse the directory</a>
+          <a class="btn" href="#guide">Read the field guide</a>
+        </div>
+        <div class="stats" aria-label="Directory counts">
+          <div class="stat"><strong id="stat-resources">0</strong><span>resource links</span></div>
+          <div class="stat"><strong id="stat-categories">0</strong><span>categories</span></div>
+          <div class="stat"><strong id="stat-canadian">0</strong><span>Canadian-owned</span></div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="start-title">
+        <div class="section-head">
+          <p class="eyebrow">Start here</p>
+          <h2 id="start-title">Who this is for</h2>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Crew</h3>
+            <ul>
+              <li>Start with your union or guild's own page before trusting social posts.</li>
+              <li>Use the directory to find rentals, expendables, props, services and vendors.</li>
+              <li>Skim the field guide for first-week notes, vocabulary and etiquette.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Producers</h3>
+            <ul>
+              <li>Jump from official film commission pages straight into vendor shortlists.</li>
+              <li>Treat tax-credit links as a starting point, then confirm eligibility with qualified counsel or accountants.</li>
+              <li>Keep Pulse handy for big policy and infrastructure changes.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Official starting points</h3>
+            <p>The boring-but-crucial pages worth keeping open while you plan.</p>
+            <div class="tags" style="margin-top:14px">
+              <a class="btn ext" href="https://www.creativebc.com/services/provincial-film-commission/" target="_blank" rel="noopener">Creative BC</a>
+              <a class="btn ext" href="https://vancouver.ca/doing-business/filming-in-vancouver.aspx" target="_blank" rel="noopener">City film permits</a>
+              <a class="btn ext" href="https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services" target="_blank" rel="noopener">BC PSTC</a>
             </div>
-            <div class="status-panel" aria-label="Site status">
-                SYSTEM: ONLINE
-                <span id="local-clock">Loading local time...</span>
-            </div>
-        </header>
+          </div>
+        </div>
+      </section>
 
-        <nav id="main-nav" aria-label="Primary navigation">
-            <button class="nav-btn active" data-view="home-view">Start Here</button>
-            <button class="nav-btn" data-view="hub-view">Resource Hub</button>
-            <button class="nav-btn" data-view="wiki-view">Wiki</button>
-            <button class="nav-btn" data-view="news-view">Pulse</button>
-            <a href="https://www.creativebc.com/services/provincial-film-commission/in-production/" target="_blank" rel="noopener" class="nav-btn">In Production</a>
-            <a href="https://old.reddit.com/r/VancouverFilmDept/" target="_blank" rel="noopener" class="nav-btn">Message Board</a>
-        </nav>
-
-        <div class="ticker-wrap" aria-label="Scrolling site notice">
-            <div class="ticker">** YOUR GUIDE TO THE VANCOUVER FILM DEPARTMENT ** CREW LINKS ** VENDOR DIRECTORY ** TAX CREDIT NOTES ** SET-LIFE FIELD GUIDE **</div>
+      <section id="resources" class="block" aria-labelledby="resources-title">
+        <div class="section-head">
+          <p class="eyebrow">Directory</p>
+          <h2 id="resources-title">Resource directory</h2>
+          <p>Every listing, open to everyone. Search by name, department or tag, or narrow it by category.</p>
         </div>
 
-        <hr>
+        <div class="toolbar">
+          <label class="search">
+            <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13.5 13.5L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <input id="resource-search" type="search" placeholder="Camera, union, props, studio..." autocomplete="off" aria-label="Search resources">
+          </label>
+          <select id="filter-dropdown" aria-label="Filter by category"></select>
+          <span class="result-count" id="result-count" aria-live="polite"></span>
+        </div>
 
-        <main id="main-content">
-            <section id="home-view" class="page-view active" aria-labelledby="home-title">
-                <div class="hero-grid">
-                    <div class="hero-copy">
-                        <p class="eyebrow">CALL TIME: NOW</p>
-                        <h2 id="home-title">Find the right door faster.</h2>
-                        <p>Vancouver Film Dept is a scrappy, useful map of the local screen ecosystem: unions, rental houses, studios, production services, permits, tax-credit starting points, and the plain-language context people usually learn through a dozen hallway conversations.</p>
-                        <p>It is built for crew trying to orient themselves, producers building a vendor shortlist, and film-curious Vancouverites who want to understand how the machine actually works.</p>
-                        <div class="quick-stats" aria-label="Directory counts">
-                            <div class="stat-box">
-                                <strong id="stat-resources">0</strong>
-                                <span>resource links indexed</span>
-                            </div>
-                            <div class="stat-box">
-                                <strong id="stat-categories">0</strong>
-                                <span>departments and categories</span>
-                            </div>
-                            <div class="stat-box">
-                                <strong id="stat-canadian">0</strong>
-                                <span>Canadian-owned or Canadian org entries</span>
-                            </div>
-                        </div>
-                    </div>
-                    <aside class="callout" aria-labelledby="quick-links-title">
-                        <div>
-                            <p class="eyebrow">FAST LOAD-IN</p>
-                            <h3 id="quick-links-title">Quick Links</h3>
-                            <p>Need the boring-but-crucial stuff first? These are the official starting points worth keeping open while planning.</p>
-                        </div>
-                        <div class="meta-row">
-                            <a class="inline-btn" href="https://www.creativebc.com/services/provincial-film-commission/" target="_blank" rel="noopener">Creative BC</a>
-                            <a class="inline-btn" href="https://vancouver.ca/doing-business/filming-in-vancouver.aspx" target="_blank" rel="noopener">City Film Permits</a>
-                            <a class="inline-btn" href="https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services" target="_blank" rel="noopener">BC PSTC</a>
-                        </div>
-                    </aside>
-                </div>
+        <div id="section-container"></div>
+        <div id="empty-state" class="empty">
+          No matches for that search.<br>
+          <button type="button" id="reset-filters">Clear search and show everything</button>
+        </div>
+      </section>
 
-                <h2>What This Is</h2>
-                <div class="directory-grid text-content">
-                    <section class="directory-panel">
-                        <h3>For Crew</h3>
-                        <ul>
-                            <li>Start with the relevant union or guild page before trusting social posts.</li>
-                            <li>Use the hub to find rentals, expendables, props, production services, and local vendors.</li>
-                            <li>Check the wiki for first-week survival notes, vocabulary, and basic department etiquette.</li>
-                        </ul>
-                    </section>
-                    <section class="directory-panel">
-                        <h3>For Producers</h3>
-                        <ul>
-                            <li>Jump from official film commission pages into vendor shortlists.</li>
-                            <li>Use the tax-credit links as a starting point, then confirm eligibility with qualified counsel or accountants.</li>
-                            <li>Keep the Pulse page handy for big policy or infrastructure changes.</li>
-                        </ul>
-                    </section>
-                </div>
+      <section id="guide" class="block" aria-labelledby="guide-title">
+        <div class="section-head">
+          <p class="eyebrow">Field guide</p>
+          <h2 id="guide-title">How the Vancouver industry works</h2>
+          <p>Vancouver is one of North America's busiest production centres: experienced crew, studios, locations, deep VFX and post, and provincial incentives. It's also cyclical. Work swings with streaming budgets, exchange rates, labour negotiations, tax-credit rules, studio capacity and the global production calendar.</p>
+        </div>
 
-                <pre class="ascii-box" aria-label="Decorative terminal slate">
-VFD://LOWER_MAINLAND/RESOURCE_BOARD
-STATUS........... STANDING BY
-NEXT STEP........ OPEN RESOURCE HUB
-NOTE............. VERIFY LINKS BEFORE BOOKING
-                </pre>
-            </section>
+        <div class="grid-2">
+          <div class="card">
+            <h3>First week on set</h3>
+            <ul>
+              <li>Read the call sheet twice: parking, crew call, stage address, weather cover and department contacts.</li>
+              <li>Arrive early enough to be useful without creating parking or sign-in chaos.</li>
+              <li>Keep radio chatter short. Listen for your department channel and don't step on active calls.</li>
+              <li>Ask before taking photos. Many shows are strict about confidentiality and studio policy.</li>
+              <li>Track meal penalties, turnaround, kit rentals and mileage through the channels your department uses.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Producer preflight</h3>
+            <ul>
+              <li>Confirm whether the project is domestic, service, commercial, documentary, animation, or VFX/post-only.</li>
+              <li>Map union and guild jurisdiction before crewing assumptions harden into a budget.</li>
+              <li>Check municipal permits, park permissions, traffic plans, police/fire needs and neighbourhood notification.</li>
+              <li>Build rental quotes with pickup, prep, insurance, expendables, loss/damage and overtime included.</li>
+              <li>Treat tax-credit pages as a roadmap, then get project-specific advice before relying on a number.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Useful vocabulary</h3>
+            <ul>
+              <li><strong>Prep:</strong> department work before shoot days, where good days are made quietly.</li>
+              <li><strong>Wrap:</strong> the end of a shooting day, or returning a location or stage to order.</li>
+              <li><strong>Kit:</strong> personal or department-owned tools rented to the show under a kit agreement.</li>
+              <li><strong>Hold:</strong> a tentative booking that may or may not confirm.</li>
+              <li><strong>Tech scout:</strong> a department walk-through of locations before filming.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Where to verify</h3>
+            <ul>
+              <li>Union rates, permits and eligibility belong with the union, municipality or government program.</li>
+              <li>Production status belongs with Creative BC, the studio, or the production office.</li>
+              <li>Vendor availability belongs with the vendor. This directory is a starting list, not a booking system.</li>
+              <li>Safety procedure belongs with the show safety team, WorkSafeBC and department heads.</li>
+            </ul>
+          </div>
+        </div>
 
-            <section id="hub-view" class="page-view" aria-labelledby="hub-title">
-                <h2 id="hub-title">Resource Hub</h2>
-                <div class="toolbelt">
-                    <div class="filters">
-                        <div class="field">
-                            <label for="resource-search">Search resources</label>
-                            <input id="resource-search" type="search" placeholder="camera, union, prop, studio..." autocomplete="off">
-                        </div>
-                        <div class="field">
-                            <label for="filter-dropdown">Filter by</label>
-                            <select id="filter-dropdown"></select>
-                        </div>
-                    </div>
-                    <div class="result-count" id="result-count" aria-live="polite"></div>
-                </div>
-                <div id="section-container"></div>
-                <div id="empty-state" class="empty-state">No matches. Try a broader search or switch the filter back to All Departments.</div>
-            </section>
+        <h3 class="sub-head">Department map</h3>
+        <div class="grid-2">
+          <div class="card">
+            <h3>On the floor</h3>
+            <p>Camera, grip, electric, sound, script, hair, makeup, wardrobe, props, set dec, art, locations, transport, craft service, catering, security and production assistants. Most problems travel through department heads before they travel sideways.</p>
+          </div>
+          <div class="card">
+            <h3>Behind the office door</h3>
+            <p>Production management, accounting, payroll, clearances, legal, travel, post, VFX, publicity, studio operations and vendor relations. Paperwork isn't glamorous, but it's how people get paid and protected.</p>
+          </div>
+        </div>
 
-            <section id="wiki-view" class="page-view" aria-labelledby="wiki-title">
-                <h2 id="wiki-title">Vancouver Film Industry Field Wiki</h2>
-                <div class="text-content">
-                    <p>This is the plain-English version: Vancouver is one of North America's busiest production centres because it combines experienced crew, studios, locations, VFX/post depth, and provincial incentives. The local industry is also cyclical. Work can swing hard with streaming budgets, exchange rates, labour negotiations, tax-credit rules, studio capacity, and the global production calendar.</p>
-                    <p>Use this section as orientation, not legal, labour, accounting, or safety advice. When money, permits, contracts, or work eligibility are involved, confirm with the official body that owns the rule.</p>
-                </div>
+        <p class="note">This is orientation, not legal, labour, accounting or safety advice. When money, permits, contracts or work eligibility are involved, confirm with the body that owns the rule.</p>
+      </section>
 
-                <div class="wiki-grid text-content">
-                    <section class="checklist-panel">
-                        <h3>First Week On Set</h3>
-                        <ul>
-                            <li>Read the call sheet twice: parking, crew call, stage address, weather cover, and department contacts.</li>
-                            <li>Arrive early enough to be useful without creating parking or sign-in chaos.</li>
-                            <li>Keep radio chatter short. Listen for your department channel and avoid stepping on active calls.</li>
-                            <li>Ask before taking photos. Many shows are strict about confidentiality and studio policy.</li>
-                            <li>Track meal penalties, turnaround, kit rentals, and mileage through the channels your department uses.</li>
-                        </ul>
-                    </section>
-                    <section class="checklist-panel">
-                        <h3>Producer Preflight</h3>
-                        <ul>
-                            <li>Confirm whether the production is domestic, service, commercial, documentary, animation, or VFX/post-only.</li>
-                            <li>Map union/guild jurisdiction before crewing assumptions harden into a budget.</li>
-                            <li>Check municipal permits, park permissions, traffic plans, police/fire needs, and neighbourhood notification.</li>
-                            <li>Build rental quotes with pickup, prep, insurance, expendables, loss/damage, and overtime expectations included.</li>
-                            <li>Treat tax-credit pages as a roadmap, then get project-specific advice before relying on a number.</li>
-                        </ul>
-                    </section>
-                    <section class="checklist-panel">
-                        <h3>Useful Vocabulary</h3>
-                        <ul>
-                            <li><strong>Prep:</strong> Department work before shoot days, usually where good days are made quietly.</li>
-                            <li><strong>Wrap:</strong> End of a shooting day or the process of returning a location/stage to order.</li>
-                            <li><strong>Kit:</strong> Personal or department-owned tools rented to the show under a kit agreement.</li>
-                            <li><strong>Hold:</strong> A tentative booking that may or may not confirm.</li>
-                            <li><strong>Tech scout:</strong> A department walk-through of locations before filming.</li>
-                        </ul>
-                    </section>
-                    <section class="checklist-panel">
-                        <h3>Where To Verify</h3>
-                        <ul>
-                            <li>Union rates, permits, and eligibility belong with the union, municipality, or government program.</li>
-                            <li>Production status belongs with Creative BC, the relevant studio, or the production office.</li>
-                            <li>Vendor availability belongs with the vendor. The directory is a starting list, not a live booking system.</li>
-                            <li>Safety procedure belongs with the show safety team, WorkSafeBC, and department heads.</li>
-                        </ul>
-                    </section>
-                </div>
+      <section id="pulse" class="block" aria-labelledby="pulse-title">
+        <div class="section-head">
+          <p class="eyebrow">Pulse</p>
+          <h2 id="pulse-title">Industry briefing</h2>
+          <p>Policy shifts, business moves and local watch items. Dates are concrete, because relative time gets mushy fast.</p>
+        </div>
 
-                <h2>Department Map</h2>
-                <div class="directory-grid text-content">
-                    <section class="directory-panel">
-                        <h3>On The Floor</h3>
-                        <ul>
-                            <li>Camera, grip, electric, sound, script, hair, makeup, wardrobe, props, set dec, art, locations, transport, craft service, catering, security, and production assistants.</li>
-                            <li>Most problems travel through department heads before they travel sideways.</li>
-                        </ul>
-                    </section>
-                    <section class="directory-panel">
-                        <h3>Behind The Office Door</h3>
-                        <ul>
-                            <li>Production management, accounting, payroll, clearances, legal, travel, post, VFX, publicity, studio operations, and vendor relations.</li>
-                            <li>Paperwork is not glamorous, but it is how people get paid and protected.</li>
-                        </ul>
-                    </section>
-                </div>
-            </section>
+        <div class="grid-2">
+          <article class="card">
+            <p class="news-date">April 17, 2026</p>
+            <h3><a class="ext" href="https://creativebc.com/2026/04/2026-updates-to-b-c-s-motion-picture-tax-credit-programs-are-official/" target="_blank" rel="noopener">2026 motion picture tax credit updates are official</a></h3>
+            <p>Creative BC says Bill 2 received Royal Assent on April 16, 2026, making several motion-picture tax-credit changes official, including PSTC pre-certification changes, a filing-deadline extension and updated application fees.</p>
+          </article>
+          <article class="card">
+            <p class="news-date">Updated April 20, 2026</p>
+            <h3><a class="ext" href="https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services" target="_blank" rel="noopener">Production Services Tax Credit overview</a></h3>
+            <p>The Province describes PSTC as a refundable corporate income tax credit for accredited productions in B.C., open to domestic and foreign producers with no Canadian-content requirement.</p>
+          </article>
+          <article class="card">
+            <p class="news-date">Reference</p>
+            <h3><a class="ext" href="https://www.creativebc.com/services/provincial-film-commission/in-production/" target="_blank" rel="noopener">Creative BC: In Production list</a></h3>
+            <p>The fastest official check for what's currently filming or prepping in B.C. Useful for context, not a substitute for production-office confirmation.</p>
+          </article>
+          <article class="card">
+            <p class="news-date">Vendor market</p>
+            <h3><a class="ext" href="https://www.hercrentals.com/en-us/company/press-releases/herc-rentals-completes-acquisition-cinelease-inc" target="_blank" rel="noopener">Herc Rentals completes acquisition of Cinelease</a></h3>
+            <p>Consolidation among major rental suppliers matters locally: availability, pricing, service models and account relationships can ripple through production planning.</p>
+          </article>
+        </div>
 
-            <section id="news-view" class="page-view" aria-labelledby="pulse-title">
-                <h2 id="pulse-title">Industry Pulse</h2>
-                <div class="text-content">
-                    <p>A compact briefing board for policy shifts, business moves, and local watch items. Dates are concrete because relative time gets mushy fast.</p>
-                </div>
-
-                <div class="news-grid">
-                    <article class="news-article">
-                        <p class="eyebrow">April 17, 2026</p>
-                        <h3><a href="https://creativebc.com/2026/04/2026-updates-to-b-c-s-motion-picture-tax-credit-programs-are-official/" target="_blank" rel="noopener">Creative BC: 2026 motion picture tax credit updates are official</a></h3>
-                        <p class="summary"><strong>Summary:</strong> Creative BC says Bill 2 received Royal Assent on April 16, 2026, making several motion-picture tax-credit changes official. Key items include PSTC pre-certification changes, a filing-deadline extension, and updated application fees.</p>
-                    </article>
-                    <article class="news-article">
-                        <p class="eyebrow">Updated April 20, 2026</p>
-                        <h3><a href="https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services" target="_blank" rel="noopener">BC Government: Production Services Tax Credit overview</a></h3>
-                        <p class="summary"><strong>Summary:</strong> The province describes PSTC as a refundable corporate income tax credit for accredited productions in B.C., available to domestic and foreign producers with no Canadian-content requirement.</p>
-                    </article>
-                    <article class="news-article">
-                        <p class="eyebrow">Reference</p>
-                        <h3><a href="https://www.creativebc.com/services/provincial-film-commission/in-production/" target="_blank" rel="noopener">Creative BC: In Production list</a></h3>
-                        <p class="summary"><strong>Summary:</strong> The fastest official local check for what is currently listed as filming or preparing in B.C. Useful for context, not a substitute for production-office confirmation.</p>
-                    </article>
-                    <article class="news-article">
-                        <p class="eyebrow">Vendor Market</p>
-                        <h3><a href="https://www.hercrentals.com/en-us/company/press-releases/herc-rentals-completes-acquisition-cinelease-inc" target="_blank" rel="noopener">Herc Rentals completes acquisition of Cinelease</a></h3>
-                        <p class="summary"><strong>Summary:</strong> Consolidation among major rental suppliers matters locally because availability, pricing, service models, and account relationships can ripple through production planning.</p>
-                    </article>
-                </div>
-
-                <h2>Watch List</h2>
-                <div class="timeline text-content">
-                    <div class="timeline-item">
-                        <strong>Tax Credits</strong>
-                        <p>Follow Creative BC and the Province of B.C. for the authoritative version of PSTC and Film Incentive BC program rules.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <strong>Studio Capacity</strong>
-                        <p>Stage availability can shift quickly as series orders, pilots, MOWs, commercials, and hold periods move around.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <strong>Labour</strong>
-                        <p>Union and guild agreements shape rates, jurisdiction, safety practices, crewing, and work conditions.</p>
-                    </div>
-                    <div class="timeline-item">
-                        <strong>Locations</strong>
-                        <p>Permitting, neighbourhood fatigue, traffic control, weather, and civic events can all change the feasibility of a location.</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <hr>
-
-        <footer id="footer" class="center-text">
-            <div class="footer-actions">
-                <a href="https://vancouverfilmdept.beehiiv.com/" target="_blank" rel="noopener" class="nav-btn" style="border-color: #87ceeb; color: #87ceeb;">Subscribe to Newsletter</a>
-                <a href="mailto:vancouverfilmdept@gmail.com" class="nav-btn" style="border-color: #e0e0e0;">Contact Me</a>
-            </div>
-            <p>This page was last updated on: May 12, 2026</p>
-            <p>Thanks for visiting. Check your call sheet. Hydrate responsibly.</p>
-        </footer>
+        <h3 class="sub-head">Watch list</h3>
+        <div class="watch">
+          <div class="watch-item"><strong>Tax credits</strong><p>Follow Creative BC and the Province of B.C. for the authoritative version of PSTC and Film Incentive BC rules.</p></div>
+          <div class="watch-item"><strong>Studio capacity</strong><p>Stage availability shifts quickly as series orders, pilots, MOWs, commercials and hold periods move around.</p></div>
+          <div class="watch-item"><strong>Labour</strong><p>Union and guild agreements shape rates, jurisdiction, safety practice, crewing and working conditions.</p></div>
+          <div class="watch-item"><strong>Locations</strong><p>Permitting, neighbourhood fatigue, traffic control, weather and civic events can all change whether a location works.</p></div>
+        </div>
+      </section>
     </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <h2>Vancouver Film Dept</h2>
+        <p>Everything on this site is free and open to everyone. No account, no signup, no paywall, now or later.</p>
+        <p class="fine">Links are a starting point. Verify details with the vendor or official body before booking. Last updated September 26, 2026.</p>
+      </div>
+      <div>
+        <p>Want occasional updates in your inbox? The newsletter is optional and free too.</p>
+        <div class="footer-actions">
+          <a class="btn ext" href="https://vancouverfilmdept.beehiiv.com/" target="_blank" rel="noopener">Newsletter</a>
+          <a class="btn" href="mailto:vancouverfilmdept@gmail.com">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
 <script>
-    document.addEventListener('DOMContentLoaded', () => {
-        const resources = [
-            { id: 'creative-bc', name: 'Creative BC', category: 'Industry Orgs', url: 'https://www.creativebc.com/', description: 'Provincial agency supporting B.C. creative industries, including film commission services, production resources, and tax-credit program guidance.', origin: 'CA', tags: ['film commission', 'tax credits', 'official'] },
-            { id: 'creative-bc-in-production', name: 'Creative BC In Production', category: 'Industry Orgs', url: 'https://www.creativebc.com/services/provincial-film-commission/in-production/', description: 'Official public list of productions currently listed by Creative BC as in production or preparation in British Columbia.', origin: 'CA', tags: ['official', 'production list'] },
-            { id: 'bc-pstc', name: 'BC Production Services Tax Credit', category: 'Tax Credits & Permits', url: 'https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services', description: 'Province of B.C. overview of the refundable production services tax credit for accredited productions made in B.C.', origin: 'CA', tags: ['tax credits', 'official'] },
-            { id: 'creative-bc-pstc', name: 'Creative BC PSTC', category: 'Tax Credits & Permits', url: 'https://creativebc.com/motion-picture-tax-credits/production-services-tax-credit/', description: 'Creative BC program page for PSTC applications, calculators, forms, program notes, and staff contacts.', origin: 'CA', tags: ['tax credits', 'official'] },
-            { id: 'city-vancouver-filming', name: 'City of Vancouver Film Permits', category: 'Tax Credits & Permits', url: 'https://vancouver.ca/doing-business/filming-in-vancouver.aspx', description: 'City permitting starting point for filming on streets, parks, civic property, and other Vancouver locations.', origin: 'CA', tags: ['permits', 'locations'] },
-            { id: 'reel-green', name: 'Reel Green', category: 'Sustainability', url: 'https://www.creativebc.com/services/reel-green/', description: 'Creative BC initiative for sustainable production practices, training, carbon literacy, and greener production resources.', origin: 'CA', tags: ['sustainability', 'training'] },
+  document.addEventListener('DOMContentLoaded', () => {
+    const resources = [
+          { id: 'creative-bc', name: 'Creative BC', category: 'Industry Orgs', url: 'https://www.creativebc.com/', description: 'Provincial agency supporting B.C. creative industries, including film commission services, production resources, and tax-credit program guidance.', origin: 'CA', tags: ['film commission', 'tax credits', 'official'] },
+          { id: 'creative-bc-in-production', name: 'Creative BC In Production', category: 'Industry Orgs', url: 'https://www.creativebc.com/services/provincial-film-commission/in-production/', description: 'Official public list of productions currently listed by Creative BC as in production or preparation in British Columbia.', origin: 'CA', tags: ['official', 'production list'] },
+          { id: 'bc-pstc', name: 'BC Production Services Tax Credit', category: 'Tax Credits & Permits', url: 'https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services', description: 'Province of B.C. overview of the refundable production services tax credit for accredited productions made in B.C.', origin: 'CA', tags: ['tax credits', 'official'] },
+          { id: 'creative-bc-pstc', name: 'Creative BC PSTC', category: 'Tax Credits & Permits', url: 'https://creativebc.com/motion-picture-tax-credits/production-services-tax-credit/', description: 'Creative BC program page for PSTC applications, calculators, forms, program notes, and staff contacts.', origin: 'CA', tags: ['tax credits', 'official'] },
+          { id: 'city-vancouver-filming', name: 'City of Vancouver Film Permits', category: 'Tax Credits & Permits', url: 'https://vancouver.ca/doing-business/filming-in-vancouver.aspx', description: 'City permitting starting point for filming on streets, parks, civic property, and other Vancouver locations.', origin: 'CA', tags: ['permits', 'locations'] },
+          { id: 'reel-green', name: 'Reel Green', category: 'Sustainability', url: 'https://www.creativebc.com/services/reel-green/', description: 'Creative BC initiative for sustainable production practices, training, carbon literacy, and greener production resources.', origin: 'CA', tags: ['sustainability', 'training'] },
 
-            { id: 'iatse-891', name: 'IATSE 891', category: 'Unions & Guilds', url: 'https://www.iatse.com/', description: 'Represents motion picture technicians, artists, and craftspersons across many below-the-line departments in B.C.', origin: 'CA', tags: ['crew', 'labour'] },
-            { id: 'iatse-669', name: 'IATSE 669', category: 'Unions & Guilds', url: 'https://www.icg669.com/', description: 'International Cinematographers Guild local covering camera professionals in Western Canada.', origin: 'CA', tags: ['camera', 'labour'] },
-            { id: 'dgc-bc', name: 'DGC BC', category: 'Unions & Guilds', url: 'https://www.dgc.ca/en/british-columbia/', description: 'Directors Guild of Canada, British Columbia District Council, representing key creative and logistical roles.', origin: 'CA', tags: ['directing', 'production', 'locations'] },
-            { id: 'ubcp-actra', name: 'UBCP / ACTRA', category: 'Unions & Guilds', url: 'https://www.ubcpactra.ca/', description: 'Union of British Columbia Performers, a branch of ACTRA, representing performers in the province.', origin: 'CA', tags: ['performers', 'labour'] },
-            { id: 'teamsters-155', name: 'Teamsters 155', category: 'Unions & Guilds', url: 'https://www.teamsters155.org/', description: 'Represents drivers, transportation, security, catering, wrangling, dispatch, and related production roles.', origin: 'CA', tags: ['transport', 'security', 'catering'] },
-            { id: 'acfc-west', name: 'ACFC West Local 2020 Unifor', category: 'Unions & Guilds', url: 'https://www.acfcwest.com/', description: 'Film union representing technicians and craftspeople working in Western Canadian film and television.', origin: 'CA', tags: ['crew', 'labour'] },
+          { id: 'iatse-891', name: 'IATSE 891', category: 'Unions & Guilds', url: 'https://www.iatse.com/', description: 'Represents motion picture technicians, artists, and craftspersons across many below-the-line departments in B.C.', origin: 'CA', tags: ['crew', 'labour'] },
+          { id: 'iatse-669', name: 'IATSE 669', category: 'Unions & Guilds', url: 'https://www.icg669.com/', description: 'International Cinematographers Guild local covering camera professionals in Western Canada.', origin: 'CA', tags: ['camera', 'labour'] },
+          { id: 'dgc-bc', name: 'DGC BC', category: 'Unions & Guilds', url: 'https://www.dgc.ca/en/british-columbia/', description: 'Directors Guild of Canada, British Columbia District Council, representing key creative and logistical roles.', origin: 'CA', tags: ['directing', 'production', 'locations'] },
+          { id: 'ubcp-actra', name: 'UBCP / ACTRA', category: 'Unions & Guilds', url: 'https://www.ubcpactra.ca/', description: 'Union of British Columbia Performers, a branch of ACTRA, representing performers in the province.', origin: 'CA', tags: ['performers', 'labour'] },
+          { id: 'teamsters-155', name: 'Teamsters 155', category: 'Unions & Guilds', url: 'https://www.teamsters155.org/', description: 'Represents drivers, transportation, security, catering, wrangling, dispatch, and related production roles.', origin: 'CA', tags: ['transport', 'security', 'catering'] },
+          { id: 'acfc-west', name: 'ACFC West Local 2020 Unifor', category: 'Unions & Guilds', url: 'https://www.acfcwest.com/', description: 'Film union representing technicians and craftspeople working in Western Canadian film and television.', origin: 'CA', tags: ['crew', 'labour'] },
 
-            { id: 'brightside-cinema', name: 'Brightside Cinema', category: 'Camera & Lighting Rentals', url: 'https://brightsidecinema.com/', description: 'Vancouver camera rental house specializing in digital cinema cameras, lenses, and accessories.', origin: 'CA', tags: ['camera', 'lenses'] },
-            { id: 'enlarge-vision', name: 'Enlarge Vision Rentals', category: 'Camera & Lighting Rentals', url: 'https://www.enlargevision.ca/', description: 'Boutique rental house serving compact productions, social-first shoots, and vertical-format work.', origin: 'CA', tags: ['camera', 'boutique'] },
-            { id: 'inspired-image-rental', name: 'Inspired Image Picture Company', category: 'Camera & Lighting Rentals', url: 'https://inspiredimage.ca/', description: 'Full-service video production company with camera and production equipment rentals.', origin: 'CA', tags: ['camera', 'production'] },
-            { id: 'keslow-camera', name: 'Keslow Camera', category: 'Camera & Lighting Rentals', url: 'https://keslowcamera.com/', description: 'Major camera rental company serving film, television, and commercial productions.', origin: 'US', tags: ['camera', 'lenses'] },
-            { id: 'lorne-lapham-rental', name: 'Lorne Lapham Sales and Rentals', category: 'Camera & Lighting Rentals', url: 'https://llsr.com/', description: 'Vancouver sales and rental house for cameras, lenses, accessories, lighting, and production gear.', origin: 'CA', tags: ['camera', 'sales'] },
-            { id: 'mbse', name: 'MBS Equipment Company', category: 'Camera & Lighting Rentals', url: 'https://www.mbseco.com/', description: 'Large grip and lighting supplier with studio-scale inventory for film and television production.', origin: 'US', tags: ['lighting', 'grip'] },
-            { id: 'panavision-yvr', name: 'Panavision Vancouver', category: 'Camera & Lighting Rentals', url: 'https://www.panavision.com/', description: 'Vancouver branch of the international camera, lens, and production-equipment company.', origin: 'US', tags: ['camera', 'lenses'] },
-            { id: 'raw-camera', name: 'Raw Camera', category: 'Camera & Lighting Rentals', url: 'https://rawcamera.com/', description: 'Boutique cinema camera and lens rental house based in Vancouver.', origin: 'CA', tags: ['camera', 'lenses'] },
-            { id: 'red-eye-cinema', name: 'Red Eye Cinema', category: 'Camera & Lighting Rentals', url: 'http://redeyecinema.com/', description: 'Camera rental provider with ARRI, RED, lens, and accessory packages.', origin: 'CA', tags: ['camera'] },
-            { id: 'sparkys', name: "Sparky's Film Rentals", category: 'Camera & Lighting Rentals', url: 'https://sparkysrentals.ca/', description: 'Lighting and grip rentals for Vancouver-area productions.', origin: 'CA', tags: ['lighting', 'grip'] },
-            { id: 'sunbelt-rentals', name: 'Sunbelt Rentals Film & TV', category: 'Camera & Lighting Rentals', url: 'https://www.sunbeltrentals.com/film/', description: 'Film and television rental provider, formerly William F. White, covering grip, lighting, camera, and production support.', origin: 'US', tags: ['lighting', 'grip', 'camera'] },
+          { id: 'brightside-cinema', name: 'Brightside Cinema', category: 'Camera & Lighting Rentals', url: 'https://brightsidecinema.com/', description: 'Vancouver camera rental house specializing in digital cinema cameras, lenses, and accessories.', origin: 'CA', tags: ['camera', 'lenses'] },
+          { id: 'enlarge-vision', name: 'Enlarge Vision Rentals', category: 'Camera & Lighting Rentals', url: 'https://www.enlargevision.ca/', description: 'Boutique rental house serving compact productions, social-first shoots, and vertical-format work.', origin: 'CA', tags: ['camera', 'boutique'] },
+          { id: 'inspired-image-rental', name: 'Inspired Image Picture Company', category: 'Camera & Lighting Rentals', url: 'https://inspiredimage.ca/', description: 'Full-service video production company with camera and production equipment rentals.', origin: 'CA', tags: ['camera', 'production'] },
+          { id: 'keslow-camera', name: 'Keslow Camera', category: 'Camera & Lighting Rentals', url: 'https://keslowcamera.com/', description: 'Major camera rental company serving film, television, and commercial productions.', origin: 'US', tags: ['camera', 'lenses'] },
+          { id: 'lorne-lapham-rental', name: 'Lorne Lapham Sales and Rentals', category: 'Camera & Lighting Rentals', url: 'https://llsr.com/', description: 'Vancouver sales and rental house for cameras, lenses, accessories, lighting, and production gear.', origin: 'CA', tags: ['camera', 'sales'] },
+          { id: 'mbse', name: 'MBS Equipment Company', category: 'Camera & Lighting Rentals', url: 'https://www.mbseco.com/', description: 'Large grip and lighting supplier with studio-scale inventory for film and television production.', origin: 'US', tags: ['lighting', 'grip'] },
+          { id: 'panavision-yvr', name: 'Panavision Vancouver', category: 'Camera & Lighting Rentals', url: 'https://www.panavision.com/', description: 'Vancouver branch of the international camera, lens, and production-equipment company.', origin: 'US', tags: ['camera', 'lenses'] },
+          { id: 'raw-camera', name: 'Raw Camera', category: 'Camera & Lighting Rentals', url: 'https://rawcamera.com/', description: 'Boutique cinema camera and lens rental house based in Vancouver.', origin: 'CA', tags: ['camera', 'lenses'] },
+          { id: 'red-eye-cinema', name: 'Red Eye Cinema', category: 'Camera & Lighting Rentals', url: 'http://redeyecinema.com/', description: 'Camera rental provider with ARRI, RED, lens, and accessory packages.', origin: 'CA', tags: ['camera'] },
+          { id: 'sparkys', name: "Sparky's Film Rentals", category: 'Camera & Lighting Rentals', url: 'https://sparkysrentals.ca/', description: 'Lighting and grip rentals for Vancouver-area productions.', origin: 'CA', tags: ['lighting', 'grip'] },
+          { id: 'sunbelt-rentals', name: 'Sunbelt Rentals Film & TV', category: 'Camera & Lighting Rentals', url: 'https://www.sunbeltrentals.com/film/', description: 'Film and television rental provider, formerly William F. White, covering grip, lighting, camera, and production support.', origin: 'US', tags: ['lighting', 'grip', 'camera'] },
 
-            { id: 'lorne-lapham-sales', name: 'Lorne Lapham Sales and Rentals', category: 'Sales & Expendables', url: 'https://llsr.com/', description: 'Retail and rental source for professional cameras, lenses, accessories, and production gear.', origin: 'CA', tags: ['sales', 'camera'] },
-            { id: 'primegear', name: 'PrimeGear', category: 'Sales & Expendables', url: 'https://www.primegear.ca/', description: 'Vancouver-based retailer for new and used professional video equipment.', origin: 'CA', tags: ['sales', 'used gear'] },
-            { id: 'hollynorth', name: 'HollyNorth Supplies', category: 'Sales & Expendables', url: 'https://hollynorth.com/', description: 'Production-supply shop carrying expendables, set supplies, tools, adhesives, tapes, and location essentials.', origin: 'CA', tags: ['expendables', 'supplies'] },
-            { id: 'matrix-productions', name: 'Matrix Production Services', category: 'Sales & Expendables', url: 'https://www.matrixproductionservices.com/', description: 'Production supply, location gear, expendables, and equipment services for film and television.', origin: 'CA', tags: ['expendables', 'locations'] },
+          { id: 'lorne-lapham-sales', name: 'Lorne Lapham Sales and Rentals', category: 'Sales & Expendables', url: 'https://llsr.com/', description: 'Retail and rental source for professional cameras, lenses, accessories, and production gear.', origin: 'CA', tags: ['sales', 'camera'] },
+          { id: 'primegear', name: 'PrimeGear', category: 'Sales & Expendables', url: 'https://www.primegear.ca/', description: 'Vancouver-based retailer for new and used professional video equipment.', origin: 'CA', tags: ['sales', 'used gear'] },
+          { id: 'hollynorth', name: 'HollyNorth Supplies', category: 'Sales & Expendables', url: 'https://hollynorth.com/', description: 'Production-supply shop carrying expendables, set supplies, tools, adhesives, tapes, and location essentials.', origin: 'CA', tags: ['expendables', 'supplies'] },
+          { id: 'matrix-productions', name: 'Matrix Production Services', category: 'Sales & Expendables', url: 'https://www.matrixproductionservices.com/', description: 'Production supply, location gear, expendables, and equipment services for film and television.', origin: 'CA', tags: ['expendables', 'locations'] },
 
-            { id: 'vfs-studios', name: 'Vancouver Film Studios', category: 'Studios', url: 'https://vancouverfilmstudios.com/', description: 'Large production facility in Vancouver with stages, support space, and production infrastructure.', origin: 'CA', tags: ['stages', 'production'] },
-            { id: 'bridge-studios', name: 'Bridge Studios', category: 'Studios', url: 'https://bridgestudios.com/', description: 'Burnaby studio complex with stages and production support space.', origin: 'CA', tags: ['stages', 'burnaby'] },
-            { id: 'mammoth-studios', name: 'Mammoth Studios', category: 'Studios', url: 'https://mammothstudios.com/', description: 'Lower Mainland studio facility serving film and television productions.', origin: 'CA', tags: ['stages'] },
-            { id: 'north-shore-studios', name: 'North Shore Studios', category: 'Studios', url: 'https://northshorestudios.ca/', description: 'North Vancouver studio facility with stages and support spaces for screen production.', origin: 'CA', tags: ['stages', 'north shore'] },
+          { id: 'vfs-studios', name: 'Vancouver Film Studios', category: 'Studios', url: 'https://vancouverfilmstudios.com/', description: 'Large production facility in Vancouver with stages, support space, and production infrastructure.', origin: 'CA', tags: ['stages', 'production'] },
+          { id: 'bridge-studios', name: 'Bridge Studios', category: 'Studios', url: 'https://bridgestudios.com/', description: 'Burnaby studio complex with stages and production support space.', origin: 'CA', tags: ['stages', 'burnaby'] },
+          { id: 'mammoth-studios', name: 'Mammoth Studios', category: 'Studios', url: 'https://mammothstudios.com/', description: 'Lower Mainland studio facility serving film and television productions.', origin: 'CA', tags: ['stages'] },
+          { id: 'north-shore-studios', name: 'North Shore Studios', category: 'Studios', url: 'https://northshorestudios.ca/', description: 'North Vancouver studio facility with stages and support spaces for screen production.', origin: 'CA', tags: ['stages', 'north shore'] },
 
-            { id: 'omnifilm', name: 'Omnifilm Entertainment', category: 'Production Services', url: 'https://www.omnifilm.com/', description: 'Vancouver production company working across drama, comedy, factual, and lifestyle programming.', origin: 'CA', tags: ['production company'] },
-            { id: 'pink-buffalo', name: 'Pink Buffalo Films', category: 'Production Services', url: 'https://pinkbuffalofilms.com/', description: 'Production-services company experienced with film, television, branded content, and service production.', origin: 'CA', tags: ['production services'] },
-            { id: 'matrix-productions-services', name: 'Matrix Production Services', category: 'Production Services', url: 'https://www.matrixproductionservices.com/', description: 'Production services including location equipment, expendables, logistics support, and field supplies.', origin: 'CA', tags: ['locations', 'expendables'] },
-            { id: 'inspired-image', name: 'Inspired Image Picture Company', category: 'Production Services', url: 'https://inspiredimage.ca/', description: 'Full-service video production for commercials, corporate work, and branded content.', origin: 'CA', tags: ['commercials', 'corporate'] },
+          { id: 'omnifilm', name: 'Omnifilm Entertainment', category: 'Production Services', url: 'https://www.omnifilm.com/', description: 'Vancouver production company working across drama, comedy, factual, and lifestyle programming.', origin: 'CA', tags: ['production company'] },
+          { id: 'pink-buffalo', name: 'Pink Buffalo Films', category: 'Production Services', url: 'https://pinkbuffalofilms.com/', description: 'Production-services company experienced with film, television, branded content, and service production.', origin: 'CA', tags: ['production services'] },
+          { id: 'matrix-productions-services', name: 'Matrix Production Services', category: 'Production Services', url: 'https://www.matrixproductionservices.com/', description: 'Production services including location equipment, expendables, logistics support, and field supplies.', origin: 'CA', tags: ['locations', 'expendables'] },
+          { id: 'inspired-image', name: 'Inspired Image Picture Company', category: 'Production Services', url: 'https://inspiredimage.ca/', description: 'Full-service video production for commercials, corporate work, and branded content.', origin: 'CA', tags: ['commercials', 'corporate'] },
 
-            { id: 'antique-alley', name: 'Antique Alley', category: 'Props & Set Dec', url: 'https://antiquealleymovieprops.com/', description: 'Prop house focused on antiques, vintage items, furniture, and set dressing.', origin: 'CA', tags: ['props', 'antiques'] },
-            { id: 'big-baby', name: 'Big Baby Film Rentals', category: 'Props & Set Dec', url: 'https://bigbabyfilmrentals.com/', description: 'Props, set decoration, furniture, and characterful rental items for film production.', origin: 'CA', tags: ['props', 'set dec'] },
-            { id: 'super-props', name: 'Super Props', category: 'Props & Set Dec', url: 'http://superprops.ca/', description: 'Prop house with a large specialty inventory, including hospital and medical props.', origin: 'CA', tags: ['props', 'medical'] },
-            { id: 'reel-money', name: 'Reel Money', category: 'Props & Set Dec', url: 'https://www.reelmoney.ca/', description: 'Specialty prop-money supplier for film, television, and commercial production.', origin: 'CA', tags: ['prop money'] },
-            { id: 'gun-monkeys', name: 'Gun Monkeys', category: 'Specialty Props & Armourers', url: 'https://www.gunmonkeys.com/', description: 'Specialty prop firearms, weapons, and on-set armourer services.', origin: 'CA', tags: ['armourer', 'weapons'] },
+          { id: 'antique-alley', name: 'Antique Alley', category: 'Props & Set Dec', url: 'https://antiquealleymovieprops.com/', description: 'Prop house focused on antiques, vintage items, furniture, and set dressing.', origin: 'CA', tags: ['props', 'antiques'] },
+          { id: 'big-baby', name: 'Big Baby Film Rentals', category: 'Props & Set Dec', url: 'https://bigbabyfilmrentals.com/', description: 'Props, set decoration, furniture, and characterful rental items for film production.', origin: 'CA', tags: ['props', 'set dec'] },
+          { id: 'super-props', name: 'Super Props', category: 'Props & Set Dec', url: 'http://superprops.ca/', description: 'Prop house with a large specialty inventory, including hospital and medical props.', origin: 'CA', tags: ['props', 'medical'] },
+          { id: 'reel-money', name: 'Reel Money', category: 'Props & Set Dec', url: 'https://www.reelmoney.ca/', description: 'Specialty prop-money supplier for film, television, and commercial production.', origin: 'CA', tags: ['prop money'] },
+          { id: 'gun-monkeys', name: 'Gun Monkeys', category: 'Specialty Props & Armourers', url: 'https://www.gunmonkeys.com/', description: 'Specialty prop firearms, weapons, and on-set armourer services.', origin: 'CA', tags: ['armourer', 'weapons'] },
 
-            { id: 'movie-cars', name: 'Movie Cars Picture Vehicles', category: 'Picture Vehicles', url: 'https://www.moviecars.ca/', description: 'Picture vehicle supplier with a range of period, specialty, and production vehicles.', origin: 'CA', tags: ['vehicles'] },
-            { id: 'creative-animals', name: 'Creative Animal Talent', category: 'Animal Wranglers', url: 'https://www.creativeanimaltalent.com/', description: 'Animal actors, trainers, and wranglers for film, television, and commercial production.', origin: 'CA', tags: ['wranglers'] },
-            { id: 'kleen-scene', name: 'Kleen Scene', category: 'On-Set Cleaning', url: 'https://www.kleenscene.ca/', description: 'Cleaning services for film sets, production offices, trailers, and production spaces.', origin: 'CA', tags: ['cleaning'] },
+          { id: 'movie-cars', name: 'Movie Cars Picture Vehicles', category: 'Picture Vehicles', url: 'https://www.moviecars.ca/', description: 'Picture vehicle supplier with a range of period, specialty, and production vehicles.', origin: 'CA', tags: ['vehicles'] },
+          { id: 'creative-animals', name: 'Creative Animal Talent', category: 'Animal Wranglers', url: 'https://www.creativeanimaltalent.com/', description: 'Animal actors, trainers, and wranglers for film, television, and commercial production.', origin: 'CA', tags: ['wranglers'] },
+          { id: 'kleen-scene', name: 'Kleen Scene', category: 'On-Set Cleaning', url: 'https://www.kleenscene.ca/', description: 'Cleaning services for film sets, production offices, trailers, and production spaces.', origin: 'CA', tags: ['cleaning'] },
 
-            { id: 'trisko-talent', name: 'Trisko Talent', category: 'Casting & Talent', url: 'https://www.triskotalent.com/', description: 'Established Vancouver talent agency representing performers for film, television, and commercial work.', origin: 'CA', tags: ['talent'] },
-            { id: 'lucas-talent', name: 'Lucas Talent', category: 'Casting & Talent', url: 'https://www.lucastalent.com/', description: 'Vancouver literary and talent agency representing performers and creative professionals.', origin: 'CA', tags: ['talent'] },
-            { id: 'showbiz-management', name: 'Showbiz Management', category: 'Casting & Talent', url: 'https://showbizmanagement.com/', description: 'Agency specializing in background performers and related casting support.', origin: 'CA', tags: ['background'] }
-        ];
+          { id: 'trisko-talent', name: 'Trisko Talent', category: 'Casting & Talent', url: 'https://www.triskotalent.com/', description: 'Established Vancouver talent agency representing performers for film, television, and commercial work.', origin: 'CA', tags: ['talent'] },
+          { id: 'lucas-talent', name: 'Lucas Talent', category: 'Casting & Talent', url: 'https://www.lucastalent.com/', description: 'Vancouver literary and talent agency representing performers and creative professionals.', origin: 'CA', tags: ['talent'] },
+          { id: 'showbiz-management', name: 'Showbiz Management', category: 'Casting & Talent', url: 'https://showbizmanagement.com/', description: 'Agency specializing in background performers and related casting support.', origin: 'CA', tags: ['background'] }
+    ];
 
-        const sectionContainer = document.getElementById('section-container');
-        const filterDropdown = document.getElementById('filter-dropdown');
-        const resourceSearch = document.getElementById('resource-search');
-        const resultCount = document.getElementById('result-count');
-        const emptyState = document.getElementById('empty-state');
-        const mainNav = document.getElementById('main-nav');
-        const pageViews = document.querySelectorAll('.page-view');
-        const customCursor = document.getElementById('custom-cursor');
-        const localClock = document.getElementById('local-clock');
+    const sectionContainer = document.getElementById('section-container');
+    const filterDropdown = document.getElementById('filter-dropdown');
+    const resourceSearch = document.getElementById('resource-search');
+    const resultCount = document.getElementById('result-count');
+    const emptyState = document.getElementById('empty-state');
+    const resetButton = document.getElementById('reset-filters');
 
-        function normalize(value) {
-            return String(value || '').toLowerCase().trim();
-        }
+    const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => (
+      { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]
+    ));
 
-        function matchesSearch(resource, query) {
-            if (!query) return true;
-            const haystack = [
-                resource.name,
-                resource.category,
-                resource.description,
-                resource.origin,
-                ...(resource.tags || [])
-            ].join(' ').toLowerCase();
-            return haystack.includes(query);
-        }
+    const flag = '<svg class="flag" viewBox="0 0 40 20" aria-hidden="true"><rect width="40" height="20" fill="#fff"/><rect width="10" height="20" fill="#d52b1e"/><rect x="30" width="10" height="20" fill="#d52b1e"/><path d="M20 3.5l-1.7 3.2-3.5-.9 1.4 3.2-2.8 1.9 3.4.8-.4 3.6 3.6-2 3.6 2-.4-3.6 3.4-.8-2.8-1.9 1.4-3.2-3.5.9z" fill="#d52b1e"/></svg>';
 
-        function getFilteredResources() {
-            const selectedValue = filterDropdown ? filterDropdown.value : 'All';
-            const query = normalize(resourceSearch ? resourceSearch.value : '');
-            return resources.filter((resource) => {
-                const categoryMatch = selectedValue === 'All' ||
-                    (selectedValue === '--canadian--' && resource.origin === 'CA') ||
-                    resource.category === selectedValue;
-                return categoryMatch && matchesSearch(resource, query);
-            });
-        }
+    function matchesSearch(resource, query) {
+      if (!query) return true;
+      const haystack = [resource.name, resource.category, resource.description, ...(resource.tags || [])]
+        .join(' ')
+        .toLowerCase();
+      return query.split(/\s+/).every((word) => haystack.includes(word));
+    }
 
-        function applyAndRenderFilters() {
-            renderSections(getFilteredResources());
-        }
+    function getFilteredResources() {
+      const selected = filterDropdown.value;
+      const query = resourceSearch.value.toLowerCase().trim();
+      return resources.filter((resource) => {
+        const categoryMatch = selected === 'All' ||
+          (selected === '--canadian--' && resource.origin === 'CA') ||
+          resource.category === selected;
+        return categoryMatch && matchesSearch(resource, query);
+      });
+    }
 
-        function canadianFlag() {
-            return '<svg class="flag-icon" viewBox="0 0 40 20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="40" height="20" fill="#fff"/><rect width="10" height="20" fill="#d52b1e"/><rect x="30" width="10" height="20" fill="#d52b1e"/><path d="M20 3.5l-1.7 3.2-3.5-.9 1.4 3.2-2.8 1.9 3.4.8-.4 3.6 3.6-2 3.6 2-.4-3.6 3.4-.8-2.8-1.9 1.4-3.2-3.5.9z" fill="#d52b1e"/></svg>';
-        }
+    function renderCard(resource) {
+      const origin = resource.origin === 'CA'
+        ? `<span class="tag ca">${flag} Canadian</span>`
+        : resource.origin === 'US' ? '<span class="tag">US-owned</span>' : '';
+      const tags = (resource.tags || []).slice(0, 3).map((tag) => `<span class="tag">${escapeHtml(tag)}</span>`).join('');
+      return `
+        <article class="card resource-card">
+          <h4><a class="ext" href="${escapeHtml(resource.url)}" target="_blank" rel="noopener">${escapeHtml(resource.name)}</a></h4>
+          <p>${escapeHtml(resource.description)}</p>
+          <div class="tags">${origin}${tags}</div>
+        </article>`;
+    }
 
-        function originLabel(origin) {
-            if (origin === 'CA') return `<span class="chip ca">${canadianFlag()} Canadian owned / operated</span>`;
-            if (origin === 'US') return '<span class="chip us">US owned/org</span>';
-            return '';
-        }
+    function render() {
+      const items = getFilteredResources();
+      const grouped = items.reduce((acc, resource) => {
+        (acc[resource.category] = acc[resource.category] || []).push(resource);
+        return acc;
+      }, {});
 
-        function renderSections(itemsToRender) {
-            const groupedResources = itemsToRender.reduce((acc, resource) => {
-                (acc[resource.category] = acc[resource.category] || []).push(resource);
-                return acc;
-            }, {});
+      sectionContainer.innerHTML = Object.keys(grouped).sort().map((category) => `
+        <div class="resource-group">
+          <h3>${escapeHtml(category)} <span>&middot; ${grouped[category].length}</span></h3>
+          <div class="grid">
+            ${grouped[category].sort((a, b) => a.name.localeCompare(b.name)).map(renderCard).join('')}
+          </div>
+        </div>`).join('');
 
-            if (sectionContainer) {
-                sectionContainer.innerHTML = Object.keys(groupedResources).sort().map((category) => `
-                    <section class="resource-section" data-category="${category}">
-                        <h3>${category}</h3>
-                        <div class="resource-grid">
-                            ${groupedResources[category]
-                                .sort((a, b) => a.name.localeCompare(b.name))
-                                .map((resource) => `
-                                    <article class="resource-card">
-                                        <div class="meta-row">
-                                            <span class="chip">${resource.category}</span>
-                                            ${originLabel(resource.origin)}
-                                        </div>
-                                        <h3><a href="${resource.url}" target="_blank" rel="noopener">${resource.name}</a></h3>
-                                        <p>${resource.description}</p>
-                                        <div class="meta-row">
-                                            ${(resource.tags || []).slice(0, 3).map((tag) => `<span class="chip note">${tag}</span>`).join('')}
-                                        </div>
-                                    </article>
-                                `).join('')}
-                        </div>
-                    </section>
-                `).join('');
-            }
+      resultCount.textContent = `${items.length} of ${resources.length}`;
+      emptyState.classList.toggle('visible', items.length === 0);
+    }
 
-            if (resultCount) {
-                resultCount.textContent = `${itemsToRender.length} match${itemsToRender.length === 1 ? '' : 'es'}`;
-            }
+    function setupFilters() {
+      const categories = [...new Set(resources.map((resource) => resource.category))].sort();
+      filterDropdown.innerHTML = [
+        '<option value="All">All categories</option>',
+        '<option value="--canadian--">Canadian-owned only</option>',
+        ...categories.map((category) => `<option value="${escapeHtml(category)}">${escapeHtml(category)}</option>`)
+      ].join('');
+      filterDropdown.addEventListener('change', render);
+      resourceSearch.addEventListener('input', render);
+      resetButton.addEventListener('click', () => {
+        resourceSearch.value = '';
+        filterDropdown.value = 'All';
+        render();
+        resourceSearch.focus();
+      });
+    }
 
-            if (emptyState) {
-                emptyState.classList.toggle('visible', itemsToRender.length === 0);
-            }
-        }
+    function setupStats() {
+      document.getElementById('stat-resources').textContent = resources.length;
+      document.getElementById('stat-categories').textContent = new Set(resources.map((r) => r.category)).size;
+      document.getElementById('stat-canadian').textContent = resources.filter((r) => r.origin === 'CA').length;
+    }
 
-        function setupFilterListeners() {
-            if (!filterDropdown) return;
-            const categories = [...new Set(resources.map((resource) => resource.category))].sort();
-            filterDropdown.innerHTML = [
-                '<option value="All">All Departments</option>',
-                '<option value="--canadian--">Canadian Owned / Orgs</option>',
-                ...categories.map((category) => `<option value="${category}">${category}</option>`)
-            ].join('');
-            filterDropdown.addEventListener('change', applyAndRenderFilters);
-            if (resourceSearch) resourceSearch.addEventListener('input', applyAndRenderFilters);
-        }
+    function setupActiveNav() {
+      const links = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+      const sections = links.map((link) => document.querySelector(link.getAttribute('href')));
+      if (!('IntersectionObserver' in window)) return;
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          links.forEach((link) => {
+            if (link.getAttribute('href') === `#${entry.target.id}`) link.setAttribute('aria-current', 'true');
+            else link.removeAttribute('aria-current');
+          });
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      sections.forEach((section) => section && observer.observe(section));
+    }
 
-        function setupNavigation() {
-            if (!mainNav) return;
-            mainNav.addEventListener('click', (event) => {
-                const button = event.target.closest('button[data-view]');
-                if (!button) return;
-                const targetViewId = button.dataset.view;
-                mainNav.querySelectorAll('.nav-btn[data-view]').forEach((btn) => btn.classList.remove('active'));
-                button.classList.add('active');
-                pageViews.forEach((view) => {
-                    view.classList.toggle('active', view.id === targetViewId);
-                });
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-        }
-
-        function setupCustomCursor() {
-            if (!customCursor || window.matchMedia('(pointer: coarse)').matches) return;
-            document.addEventListener('mousemove', (event) => {
-                customCursor.style.left = `${event.clientX}px`;
-                customCursor.style.top = `${event.clientY}px`;
-            });
-            document.querySelectorAll('a, button, select, input').forEach((element) => {
-                element.addEventListener('mouseenter', () => customCursor.classList.add('grow'));
-                element.addEventListener('mouseleave', () => customCursor.classList.remove('grow'));
-            });
-        }
-
-        function setupStats() {
-            const statResources = document.getElementById('stat-resources');
-            const statCategories = document.getElementById('stat-categories');
-            const statCanadian = document.getElementById('stat-canadian');
-            if (statResources) statResources.textContent = resources.length;
-            if (statCategories) statCategories.textContent = new Set(resources.map((resource) => resource.category)).size;
-            if (statCanadian) statCanadian.textContent = resources.filter((resource) => resource.origin === 'CA').length;
-        }
-
-        function updateClock() {
-            if (!localClock) return;
-            const now = new Date();
-            localClock.textContent = now.toLocaleString('en-CA', {
-                timeZone: 'America/Vancouver',
-                weekday: 'short',
-                hour: '2-digit',
-                minute: '2-digit',
-                month: 'short',
-                day: 'numeric'
-            });
-        }
-
-        function init() {
-            setupStats();
-            setupFilterListeners();
-            setupNavigation();
-            setupCustomCursor();
-            updateClock();
-            setInterval(updateClock, 60000);
-            applyAndRenderFilters();
-        }
-
-        init();
-    });
+    setupStats();
+    setupFilters();
+    setupActiveNav();
+    render();
+  });
 </script>
 </body>
 </html>
