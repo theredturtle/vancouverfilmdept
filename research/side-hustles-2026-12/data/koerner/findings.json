@@ -1,0 +1,1797 @@
+{
+  "source": "The Koerner Office podcast (Buzzsprout show notes, www.buzzsprout.com/2241079) localised with Kijiji Greater Vancouver listings",
+  "scout": "scout #6 of 6 (KO)",
+  "scouted_at": "2026-12-20T03:29:43+00:00",
+  "ideas": [
+    {
+      "id": "KO-01",
+      "title": "Commercial kitchen & catering equipment rental (convection ovens, hot-holding cabinets) for caterers, food trucks and pop-ups",
+      "one_liner": "Buy a few commercial ovens / holding cabinets and rent them by the day or weekend, with delivery, to caterers and event cooks. Koerner's Event Kitchens guest (Charleston SC) reports a $337k/yr rental business built on this niche (host's claim, not verified).",
+      "how_it_makes_money": "Per-day / per-weekend rental fee per unit + delivery & pick-up fee + damage/cleaning surcharges; units are resold used when worn out, so resale value is the exit.",
+      "revenue_estimate": {
+        "monthly_low": 840,
+        "monthly_high": 3720,
+        "basis": "ASSUMPTION (no source for utilisation or day-rates; gross revenue before insurance, fuel, repairs, not profit). Low case: 2 units (1 oven + 1 cabinet) x 6 rental-days/month x $50/day = $600, plus 6 deliveries x $40 = $240 -> $840. High case: 3 units (2 ovens + 1 cabinet) x 12 rental-days/month x $90/day = $3,240, plus 12 deliveries x $40 = $480 -> $3,720. Price anchors only: a Vancouver dealer's rent-try-buy starts 'from $99/wk' and lease-to-own 'from $555 per month' on 1-year terms (evidence below). The guest's real unit economics are discussed at 08:38 'Unit Economics of Rental Items' but the numbers are not in the show notes."
+      },
+      "startup_cost_cad": {
+        "low": 5725,
+        "high": 9900,
+        "line_items": [
+          {
+            "item": "Commercial convection oven #1 (new Justa FGC-100 gas, as listed)",
+            "cad": 3125,
+            "cad_low": 3125,
+            "source": "Kijiji 'convection oven' capture 87: $3,125.00 (evidence KO-01 #4)"
+          },
+          {
+            "item": "Commercial convection oven #2 (same model)",
+            "cad": 3125,
+            "cad_low": 0,
+            "source": "Kijiji capture 87 (same listing price used as proxy for a 2nd unit)"
+          },
+          {
+            "item": "Heated holding/transport cabinet (Wittco 1826-40, used)",
+            "cad": 1700,
+            "cad_low": 1700,
+            "source": "Kijiji 'catering equipment' capture 95: $1,700.00 (evidence KO-01 #6)"
+          },
+          {
+            "item": "Commercial general liability / equipment cover",
+            "cad": 1000,
+            "cad_low": 800,
+            "source": "ASSUMPTION (no insurance quote captured)"
+          },
+          {
+            "item": "Business licence",
+            "cad": 150,
+            "cad_low": 100,
+            "source": "ASSUMPTION (municipal licence fee not checked)"
+          },
+          {
+            "item": "5x7 utility trailer for deliveries (optional; low case rents/borrows a van)",
+            "cad": 800,
+            "cad_low": 0,
+            "source": "Kijiji 'utility trailer' capture 107: $800.00 (see the trailer evidence item in this idea)"
+          }
+        ],
+        "basis": "Low = 1 gas oven + 1 cabinet. High = 2 ovens + 1 cabinet + trailer. Racks/pans, storage space and a pallet jack not included (ASSUMPTION: store at home/garage initially). Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Durable steel equipment with a known used-resale market, repeat B2B customers who need peak-day capacity, rental income per unit-day, a garage-sized footprint. No software, no content, no hype.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver lists new/used commercial ovens and holding cabinets locally (cost evidence) and a Vancouver dealer offering certified used food equipment on 1-year-minimum rent-try-buy / lease-to-own terms (price anchors) - so a short per-event rental offer does not appear in THESE ads (other rental houses were not checked). The demand side (number of caterers/food trucks, film-set catering/craft-services use) is NOT evidenced locally; the film-catering link is an inference only.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Same operating muscle as a camera rental house: asset prep and inspection, check-out/check-in, delivery windows, deposits and damage terms, insurance, and valuing used equipment for resale. Film-crew catering / craft-service companies are a natural first channel, but that is inference (no source captured)."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+          "retrieved_at": "2026-12-20T02:55:46+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.txt",
+          "screenshot": null,
+          "quote": "to discuss his $337k/year event rental business in Charleston, South Carolina.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Episode #139 show notes name a $337k/year event-rental business (revenue vs profit not stated) run by Marc Gaskins ('Event Kitchens'). Title: 'How to Start this $337k/Yr Service Business You’ve Never Heard Of'.",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+          "retrieved_at": "2026-12-20T02:55:46+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.txt",
+          "screenshot": null,
+          "quote": "Marc noticed caterers needed quality equipment and turned that opportunity into a thriving business.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Names the customer segment (caterers) and the unmet need (quality equipment) behind the model.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+          "retrieved_at": "2026-12-20T02:55:46+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.txt",
+          "screenshot": null,
+          "quote": "Marc explained the unit economics of renting convection ovens, the benefits of a niche focus on caterers, and his warehouse hacking real estate strategy.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Names the exact rental product (convection ovens) and the niche (caterers). Timestamps in the same notes: '08:38 Unit Economics of Rental Items', '20:47 Catering to Caterers: Business Operations'. No numbers appear in the show notes (audio not transcribed).",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+          "retrieved_at": "2026-12-20T03:04:50+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/87-kijiji-convection-oven-pw.txt",
+          "screenshot": null,
+          "quote": "$3,125.00 New Justa FGC-100 Full Size Gas Convection Oven, Natural Gas Vancouver",
+          "what_it_shows": "A brand-new full-size commercial gas convection oven (Justa by Hobart, ~54,000 BTU natural gas per the ad text) listed at $3,125 in Vancouver at fetch time.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+          "retrieved_at": "2026-12-20T03:04:50+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/87-kijiji-convection-oven-pw.txt",
+          "screenshot": "koerner/captures/87-kijiji-convection-oven-pw.png",
+          "quote": "$6,990.00 Commercial 10-Tray Electric Convection Bakery Oven, 16KW Coquitlam",
+          "what_it_shows": "Electric commercial 10-tray unit at $6,990 in Coquitlam - the price of the electric (no gas hookup) alternative. First result card is visible in the screenshot.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:17+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/95-kijiji-catering-equipment-pw.txt",
+          "screenshot": null,
+          "quote": "$1,700.00 Wittco 1826-40 Heated Holding / Transport Cabinet, Full Size Vancouver",
+          "what_it_shows": "Used full-size heated holding/transport cabinet (4 stainless half doors, 120V per ad text) at $1,700 in Vancouver.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+          "retrieved_at": "2026-12-20T03:12:18+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/107-kijiji-utility-trailer-pw.txt",
+          "screenshot": null,
+          "quote": "$800.00 Sterling Galvanized Steel 5x7 Utility Trailer Vancouver",
+          "what_it_shows": "Kijiji Greater Vancouver 'utility trailer' search (Playwright render): a small 5x7 utility trailer listed at $800 in Vancouver (28 results for the keyword at fetch time). Used as the delivery-trailer cost anchor.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+          "retrieved_at": "2026-12-20T03:04:50+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/87-kijiji-convection-oven-pw.txt",
+          "screenshot": null,
+          "quote": "CERTIFIED USED FOOD EQUIPMENT FOR SALE / 1 year rental agreement anytime buyout LEASE TO OWN from $555 per month",
+          "what_it_shows": "A local ad ('CONVECTION OVEN USED EQUIPMENT 1 year rental+anytime buyout', Vancouver) offers certified used ovens on a 1-year rental/lease-to-own from $555/month - a price anchor and an existing (long-term) competitor.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+          "retrieved_at": "2026-12-20T03:11:57+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/106-kijiji-ad-rent-try-buy.txt",
+          "screenshot": null,
+          "quote": "Restaurant & Refrigerated Equipment Sale-RENT TRY BUY from$99/wk",
+          "what_it_shows": "Vancouver dealer ad (posted 2025-11-12, so possibly stale) advertising restaurant/refrigerated equipment on rent-try-buy from $99/week.",
+          "kind": "competition",
+          "raw_capture_file": "koerner/captures/106-kijiji-ad-rent-try-buy.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+          "retrieved_at": "2026-12-20T03:11:57+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/106-kijiji-ad-rent-try-buy.txt",
+          "screenshot": null,
+          "quote": "1 YEAR MINIMUM RENTAL AGREEMENT + ANYTIME BUYOUT OPTION + 60 % Cashback of all Rental Payments + 3 month warranty included !",
+          "what_it_shows": "Same ad: the dealer's rental is a 1-YEAR-MINIMUM contract that ships to the door - the gap a per-day/weekend rental with local delivery would target (only within the ads captured).",
+          "kind": "competition",
+          "raw_capture_file": "koerner/captures/106-kijiji-ad-rent-try-buy.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:17+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/95-kijiji-catering-equipment-pw.txt",
+          "screenshot": "koerner/captures/95-kijiji-catering-equipment-pw.png",
+          "quote": "Food Truck + Catering Business for Sale – Established Brand, Active Relationships, Confirmed Events",
+          "what_it_shows": "A Surrey food-truck + catering business is being sold ('NEW PRICE - BUSINESS PACKAGE'), i.e. catering/food-truck operators exist locally. WEAK demand signal - it says nothing about rental demand.",
+          "kind": "demand"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from general knowledge; no licensing page was fetched): municipal business licence; commercial general liability that explicitly covers equipment rented out and delivered; gas-fired ovens may bring gas-appliance / CSA-listing / permit questions at the use site (an electric unit avoids them); check what insurers and venues require before renting to food trucks.",
+      "risks": "(1) Utilisation and day-rates are unknown - the guest's unit economics are only in the audio. (2) The cheap oven is natural-gas: many event sites and food trucks have propane or electric only; the electric unit costs $6,990. (3) A dealer already rents/leases equipment (1-year minimum, ships to door). (4) Hot, greasy equipment invites cleaning/damage disputes - needs deposits and check-in photos. (5) Event seasonality and the real number of Metro Vancouver caterers are unchecked. (6) The $337k/yr figure is the host's/guest's claim from Charleston SC.",
+      "how_to_validate_cheaply": "Phone/DM 10 caterers and food-truck operators plus 3 rental houses for per-day oven rates and availability; ask 2 dealers for used-oven buy-back prices; rent ONE oven out for a month before buying a second.",
+      "confidence": "medium",
+      "local_check": "partial"
+    },
+    {
+      "id": "KO-02",
+      "title": "Used washer/dryer rental with delivery & install (tenants, landlords, short-stay units)",
+      "one_liner": "Buy used washer/dryer sets on Kijiji and rent them monthly with delivery/install fees. Koerner's guest (Utah Appliance Rental) reports renting ~200 used units from a $30k investment at 5-10 hours/week (host's claim, not verified).",
+      "how_it_makes_money": "Monthly rental per washer+dryer set + one-off delivery / install / removal fees + damage deposit; retire and resell worn units used.",
+      "revenue_estimate": {
+        "monthly_low": 780,
+        "monthly_high": 1825,
+        "basis": "ASSUMPTION (no local rental price captured; gross revenue before insurance/repairs/fuel). Low case: 12 sets x 70% rented x $50/set/month = $420, plus 3 delivery/install jobs x $120 = $360 -> $780. High case: 20 sets x 85% rented x $65/set/month = $1,105, plus 6 delivery/install jobs x $120 = $720 -> $1,825. The $120 per job = the +$70 delivery + $50 install quoted by one local appliance seller (evidence below; that is a sale-side price, not a rental price). Host's claim for scale: ~200 units on $30k, 5-10 h/week."
+      },
+      "startup_cost_cad": {
+        "low": 4400,
+        "high": 9450,
+        "line_items": [
+          {
+            "item": "Used washer+dryer sets (low: 12 @ $200 = Kijiji '2 washers + 2 dryers for $400'; high: 20 @ $350)",
+            "cad": 7000,
+            "cad_low": 2400,
+            "source": "Low: Kijiji capture 88 ($400 for 2W+2D = $200/set). High: $350/set is an ASSUMPTION between that and the $550-$750 combo-set asks."
+          },
+          {
+            "item": "5x7 utility trailer for deliveries",
+            "cad": 800,
+            "cad_low": 800,
+            "source": "Kijiji 'utility trailer' capture 107: $800.00 (see the trailer evidence item in this idea)"
+          },
+          {
+            "item": "Liability / equipment insurance",
+            "cad": 1000,
+            "cad_low": 800,
+            "source": "ASSUMPTION (no quote captured)"
+          },
+          {
+            "item": "Hoses, dollies, straps, vent kits, tools",
+            "cad": 500,
+            "cad_low": 300,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Business licence",
+            "cad": 150,
+            "cad_low": 100,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = 12 sets, high = 20 sets. Storage assumed at home/garage. Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Durable, boring appliances; recurring monthly rent; tenants who cannot or will not buy appliances; stock is bought and resold on the same public classifieds; 5-10 h/week per the host's own claim.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver at fetch time: 108 ads for 'washer dryer', of which 44 in Buy & Sell (63 are Real Estate ads that merely mention laundry), including 2 washers + 2 dryers for $400 in Delta. No local rental competitor or rental price was captured, and Metro Vancouver's housing mix (many apartments with in-suite or shared laundry) differs from the Utah model (unverified).",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Rental-house mechanics carry over directly (asset tagging, deposits, delivery slots, inspection/damage handling, insurance) as does sourcing and valuing used equipment on classifieds. No film-crew overlap."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+          "retrieved_at": "2026-12-20T02:54:05+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.txt",
+          "screenshot": null,
+          "quote": "How This 23-Year-Old Profits by Renting Out 200 Used Washers and Dryers",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Episode #102 title: a guest renting ~200 used washers and dryers (Utah). Copy-the-model idea; Metro Vancouver demand is not shown by this page.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+          "retrieved_at": "2026-12-20T02:54:05+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.txt",
+          "screenshot": null,
+          "quote": "how he turned a $30k investment into a business that generates near-passive income requiring only 5-10 hours of work per week",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Guest Kyler's (Utah Appliance Rental) claimed start-up capital ($30k) and time commitment (5-10 h/week).",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+          "retrieved_at": "2026-12-20T02:54:05+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.txt",
+          "screenshot": null,
+          "quote": "leveraging Facebook Marketplace to validate ideas",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Show notes list Facebook Marketplace as the idea-validation tool; the equivalent public classifieds checked here is Kijiji.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": null,
+          "quote": "$400.00 Amana Washers and GE Dryers - 2 Washers + 2 Dryers - $400 Delta",
+          "what_it_shows": "Four used machines (2 washers + 2 dryers) for $400 in Delta, 'sold as-is' - about $200 per washer+dryer set, the low-case acquisition cost.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": null,
+          "quote": "2 Amana top-load washing machines and 2 GE front-load electric dryers, clean and white. $400 for all four together. Sold as-is.",
+          "what_it_shows": "Same ad's own text (confirms the $400 covers all four machines).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": "koerner/captures/88-kijiji-washer-dryer-pw.png",
+          "quote": "$550.00 Panda Dryer and washer combo Delta",
+          "what_it_shows": "A smaller portable washer + dryer pair at $550 in Delta (first result card, visible in the screenshot).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": null,
+          "quote": "$750.00 Blomberg Washer and Dryer Combo Set Washing Machine 24\" White New Westminster",
+          "what_it_shows": "A 24-inch Blomberg washer/dryer set at $750 in New Westminster - the higher-end acquisition price point.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+          "retrieved_at": "2026-12-20T03:12:18+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/107-kijiji-utility-trailer-pw.txt",
+          "screenshot": null,
+          "quote": "$800.00 Sterling Galvanized Steel 5x7 Utility Trailer Vancouver",
+          "what_it_shows": "Kijiji Greater Vancouver 'utility trailer' search (Playwright render): a small 5x7 utility trailer listed at $800 in Vancouver (28 results for the keyword at fetch time). Used as the delivery-trailer cost anchor.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": null,
+          "quote": "Delivery for +$70 * Installed for +$50 * Removal for +$30",
+          "what_it_shows": "One local seller's price points for delivery, install and removal on an appliance SALE; used here as a proxy for service-fee income (not rental pricing).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": "koerner/captures/88-kijiji-washer-dryer-pw.png",
+          "quote": "All Categories (108) Real Estate (63) Buy & Sell (44)",
+          "what_it_shows": "Category counts for the 'washer dryer' search in Greater Vancouver at fetch time: 44 Buy & Sell ads (used-supply depth) vs 63 Real Estate ads that merely mention laundry.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/88-kijiji-washer-dryer-pw.txt",
+          "screenshot": null,
+          "quote": "Are you tired of tenants taking advantage of your free laundry services?",
+          "what_it_shows": "Repeated Vancouver ads ($310) sell coin-operated conversion kits to landlords/property managers - evidence landlords are managing laundry for tenants and that a substitute exists (coin-op), not rental competition.",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge; nothing fetched): municipal business licence; liability insurance covering water damage from hookups and delivery; a written rental agreement with damage deposit; landlord consent for hookups; dryer electrical/venting must be done safely.",
+      "risks": "(1) No Metro Vancouver rental price or competitor captured; apartment-heavy housing with in-suite laundry may shrink demand vs Utah. (2) Heavy-item logistics and water-damage liability. (3) The 200-unit / $30k / 5-10 h figures are one guest's claims. (4) Coin-op conversion kits are a landlord-side substitute. (5) Delivery/install fees above are a seller's sale prices, not rental-market rates.",
+      "how_to_validate_cheaply": "Search/ask local appliance-rental shops and 5 property managers what they pay per month per set; test by renting 2-3 sets to people from a local classifieds post before scaling.",
+      "confidence": "medium",
+      "local_check": "partial"
+    },
+    {
+      "id": "KO-03",
+      "title": "360° / photo-booth rental for weddings, corporate events and wrap parties",
+      "one_liner": "Buy a used turnkey 360 video booth (one is listed in Burnaby for CA$3,000 with GoPros, glass platform, backdrops, flight case) and rent it per event, with an attendant or on drop-off. Koerner answers a listener question on launching a photo-booth business in Ep. #100 (a weak signal).",
+      "how_it_makes_money": "Per-event / per-hour booking fee (+ attendant, props, branded overlays), deposit; resell the booth when upgrading.",
+      "revenue_estimate": {
+        "monthly_low": 700,
+        "monthly_high": 3600,
+        "basis": "ASSUMPTION (no local booking price captured; gross revenue before insurance/transport/attendant pay). Low: 2 events/month x $350 = $700. High: 6 events/month x $600 = $3,600. The Kijiji seller pitches the booth as 'a crowd-pleaser for weddings, birthdays, and corporate events' (a seller's claim, not demand data)."
+      },
+      "startup_cost_cad": {
+        "low": 3900,
+        "high": 6450,
+        "line_items": [
+          {
+            "item": "Used turnkey 360 video booth kit (XL glass platform, 2 GoPros, backdrops, flight case, templates)",
+            "cad": 3000,
+            "cad_low": 3000,
+            "source": "Kijiji ad capture 99 / search capture 93: CA$3,000 'for everything'"
+          },
+          {
+            "item": "Laptop to run the booth (ad: 'buyer will need their own laptop')",
+            "cad": 1200,
+            "cad_low": 0,
+            "source": "Low: assume owned. High: ASSUMPTION $1,200"
+          },
+          {
+            "item": "Extra backdrops/props/cases/spare parts",
+            "cad": 500,
+            "cad_low": 0,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Event liability insurance",
+            "cad": 1000,
+            "cad_low": 600,
+            "source": "ASSUMPTION (no quote captured)"
+          },
+          {
+            "item": "Business licence",
+            "cad": 150,
+            "cad_low": 100,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Website / marketing (listing, photos, ads)",
+            "cad": 600,
+            "cad_low": 200,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = buy the single listed kit and use an owned laptop. High = new laptop, extras, more marketing. Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "A small asset that earns per booking, rebooked through repeat planners/venues; weekend-heavy; resalable (the Burnaby seller is exiting after using it).",
+      "metro_vancouver_relevance": "Only one 'photo booth' ad exists in Greater Vancouver on Kijiji at fetch time (the Burnaby kit) - that is one cost data point, NOT a demand count. Local event demand (weddings, corporate events) and booth-rental competitors were not checked (Instagram/Google are out of scope). Film wrap-party / crew-event use is an inference.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Booth = cameras, lighting, stands, cases and a rental workflow (prep, check-out/in, damage, deposits) the user already runs; knowing gear values helps buy/resell the kit. Crew/wrap-party bookings through the film network are plausible but unevidenced."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16219528-how-to-turn-your-fear-into-fuel-and-start-a-business-ep-100",
+          "retrieved_at": "2026-12-20T02:56:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/36-s2100-how-to-turn-your-fear-into-fuel-and-star.txt",
+          "screenshot": null,
+          "quote": "launching a photo booth business",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Ep. #100 (a listener-question episode) names 'launching a photo booth business' among the voicemail questions; timestamp '19:35 Photo Booth Business Idea'. Interest signal only.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/36-s2100-how-to-turn-your-fear-into-fuel-and-star.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16219528-how-to-turn-your-fear-into-fuel-and-start-a-business-ep-100",
+          "retrieved_at": "2026-12-20T02:56:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/36-s2100-how-to-turn-your-fear-into-fuel-and-star.txt",
+          "screenshot": null,
+          "quote": "19:35 Photo Booth Business Idea",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): The segment is timestamped in the show notes, so the host did discuss it; its content (economics) is audio-only and not captured.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/36-s2100-how-to-turn-your-fear-into-fuel-and-star.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:58+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/93-kijiji-photo-booth-pw.txt",
+          "screenshot": "koerner/captures/93-kijiji-photo-booth-pw.png",
+          "quote": "$3,000.00 360 Video Booth - XL 45.3\" Infinity LED Glass Platform Burnaby",
+          "what_it_shows": "Used turnkey 360 booth kit at $3,000 in Burnaby (first and only result; visible in the screenshot, which also shows 'Results 1 - 1 of 1').",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:07:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/99-kijiji-ad-360-booth.txt",
+          "screenshot": null,
+          "quote": "CA$3,000 for everything:",
+          "what_it_shows": "The ad (posted 2026-12-13) says the price covers platform, 2 GoPros, red carpet, stanchions, backdrops, spare parts, battery pack, flight case + dolly, lighting and 'Contract and proposal templates'.",
+          "kind": "cost",
+          "raw_capture_file": "koerner/captures/99-kijiji-ad-360-booth.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:07:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/99-kijiji-ad-360-booth.txt",
+          "screenshot": null,
+          "quote": "Please note: buyer will need their own laptop to run the booth.",
+          "what_it_shows": "Hidden extra cost: a laptop is not included.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/99-kijiji-ad-360-booth.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:07:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/99-kijiji-ad-360-booth.txt",
+          "screenshot": null,
+          "quote": "XL glass platform 360 video booth - a crowd-pleaser for weddings, birthdays, and corporate events.",
+          "what_it_shows": "The seller's own description of the bookings the booth serves (seller's pitch, not market data).",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/99-kijiji-ad-360-booth.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:07:00+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/99-kijiji-ad-360-booth.txt",
+          "screenshot": null,
+          "quote": "Selling due to a personal shift away from the business.",
+          "what_it_shows": "Why the booth is on sale: owner exiting, not a failure statement; no revenue figures given.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/99-kijiji-ad-360-booth.html"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge): municipal business licence; event liability insurance (venues often ask for a certificate of insurance); no special licence known for a booth, but check venue rules and music/branding permissions.",
+      "risks": "(1) Demand evidence is thin: a listener-question mention plus one seller's pitch. (2) Competition on Instagram/Google was not checked and is probably heavy. (3) Revenue per event and bookings per month are pure ASSUMPTION. (4) Tech failures/damage at events; weekend-peak seasonality. (5) Only one local booth listing = a single cost data point.",
+      "how_to_validate_cheaply": "Collect rates from 10 local booth/360 rental operators' public sites and from 3 wedding/corporate planners; test with 2 bookings before buying a second unit.",
+      "confidence": "low",
+      "local_check": "weak"
+    },
+    {
+      "id": "KO-04",
+      "title": "Bounce-house / inflatable rental with delivery and set-up",
+      "one_liner": "Rent inflatables for birthday parties and events. Koerner's Ep. #105 claims a $1,600 one-time start that pays itself back in month one (Castles of Dallas); Metro Vancouver costs captured here run higher once insurance is included.",
+      "how_it_makes_money": "Per-booking rental ($/day) + delivery/set-up fee + add-ons (tables, generator); referral and local parent-group marketing per the episode.",
+      "revenue_estimate": {
+        "monthly_low": 600,
+        "monthly_high": 3000,
+        "basis": "ASSUMPTION (no local rental rate captured; gross revenue, seasonal). Low: 1 unit x 4 bookings/month x $150 = $600. High: 2 units x 6 bookings/month x $250 = $3,000. Outdoor use is rain-limited in Metro Vancouver (ASSUMPTION: summer-weighted). The host's claim is payback in month one on a $1,600 outlay."
+      },
+      "startup_cost_cad": {
+        "low": 3200,
+        "high": 6900,
+        "line_items": [
+          {
+            "item": "Inflatable unit #1 (Bouncy Castle, Basketball & Slide Combo as listed)",
+            "cad": 1980,
+            "cad_low": 1980,
+            "source": "Kijiji 'bouncy castle' capture 89: $1,980.00 (blower/fan inclusion not stated in the visible text)"
+          },
+          {
+            "item": "Inflatable unit #2",
+            "cad": 1980,
+            "cad_low": 0,
+            "source": "Same listing price used as proxy"
+          },
+          {
+            "item": "Spare blower",
+            "cad": 300,
+            "cad_low": 0,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "5x7 utility trailer for deliveries",
+            "cad": 800,
+            "cad_low": 0,
+            "source": "Kijiji 'utility trailer' capture 107: $800.00 (see the trailer evidence item in this idea; low case rents a van per job)"
+          },
+          {
+            "item": "Liability insurance",
+            "cad": 1000,
+            "cad_low": 800,
+            "source": "ASSUMPTION (no quote captured)"
+          },
+          {
+            "item": "Business licence",
+            "cad": 150,
+            "cad_low": 100,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Stakes, tarps, sandbags, extension cords",
+            "cad": 250,
+            "cad_low": 150,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Marketing (photos, listing, signs)",
+            "cad": 440,
+            "cad_low": 170,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = 1 unit. High = 2 units + trailer + spare blower. Host's own figure is $1,600 one-time. Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Simple durable asset, cash bookings, referral-driven repeat customers, resalable; the show notes cite Facebook Marketplace, Craigslist and local mom groups as acquisition channels.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver: 0 ads for 'bounce house', 2 for 'bouncy castle' (a $1,980 Delta combo and a $170 Burnaby unit) at fetch time. Local rental competitors are not visible on Kijiji (they likely advertise elsewhere - not checked), so competitor density and local rates are UNKNOWN.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Pure equipment-rental logistics (prep, delivery/set-up windows, check-in inspection, damage and deposit terms, insurance) - directly reusable from camera rental; no film-network or gear-valuation overlap."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+          "retrieved_at": "2026-12-20T02:53:26+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+          "screenshot": null,
+          "quote": "breaking down how you can start with a one-time investment of $1,600 and get your money back the first month",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Ep. #105's own headline numbers: $1,600 one-time investment, payback in month one.",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+          "retrieved_at": "2026-12-20T02:53:26+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+          "screenshot": null,
+          "quote": "I recently spoke with the owner of Castles of Dallas, a successful bounce house rental business",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Names a working bounce-house rental business (Dallas) as the model; no local (Vancouver) demand data.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+          "retrieved_at": "2026-12-20T02:53:26+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+          "screenshot": null,
+          "quote": "scaling efficiently using Facebook Marketplace, Craigslist, local mom groups, and more",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Customer-acquisition channels named in the show notes (public marketplaces and parent groups).",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+          "retrieved_at": "2026-12-20T02:53:26+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+          "screenshot": null,
+          "quote": "04:07 Tweet about bounce house rental Business",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): A timestamped segment shows the idea was surfaced from a public post (a Tweet).",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:17+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/89-kijiji-bouncy-castle-pw.txt",
+          "screenshot": "koerner/captures/89-kijiji-bouncy-castle-pw.png",
+          "quote": "$1,980.00 Bouncy Castle, Basketball & Slide Combo Delta",
+          "what_it_shows": "A used inflatable combo unit at $1,980 in Delta (first card, visible in the screenshot, which also shows 'Results 1 - 2 of 2').",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:17+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/89-kijiji-bouncy-castle-pw.txt",
+          "screenshot": null,
+          "quote": "$170.00 Bouncy Castle and Fan Burnaby/New Westminster",
+          "what_it_shows": "A small second-hand unit with a high-velocity fan at $170 (ad text: 'Used a handful of times'; size not stated) - the cheap end of what is listed.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+          "retrieved_at": "2026-12-20T03:12:18+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/107-kijiji-utility-trailer-pw.txt",
+          "screenshot": null,
+          "quote": "$800.00 Sterling Galvanized Steel 5x7 Utility Trailer Vancouver",
+          "what_it_shows": "Kijiji Greater Vancouver 'utility trailer' search (Playwright render): a small 5x7 utility trailer listed at $800 in Vancouver (28 results for the keyword at fetch time). Used as the delivery-trailer cost anchor.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+          "retrieved_at": "2026-12-20T02:59:03+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/54-kijiji-bounce-house-pw.txt",
+          "screenshot": "koerner/captures/54-kijiji-bounce-house-pw.png",
+          "quote": "No results for \"bounce house\" in All Categories in Greater Vancouver Area",
+          "what_it_shows": "Zero Kijiji ads for 'bounce house' in Greater Vancouver at fetch time (screenshot). This shows nobody advertises on Kijiji under that keyword; it does NOT show that no rental competitors exist.",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge): municipal business licence; liability insurance with an inflatable/amusement-device endorsement; check whether BC regulators (e.g. Technical Safety BC) treat inflatables as regulated amusement devices; park/venue permission for outdoor set-ups.",
+      "risks": "(1) Host's $1,600 start excludes insurance/trailer; local costs here are $3.2-6.9k. (2) Seasonal and weather-limited. (3) Injury/liability exposure. (4) Competitor density and local rental rates are unknown (Facebook/Google out of scope). (5) Storage and cleaning of large inflatables.",
+      "how_to_validate_cheaply": "Pull rates from 10 local rental sites; post a 'booking enquiries' ad before buying; start with one unit.",
+      "confidence": "low",
+      "local_check": "weak"
+    },
+    {
+      "id": "KO-05",
+      "title": "Piano removal & resale (haul-away service plus flip of saleable instruments)",
+      "one_liner": "Charge to remove unwanted pianos and resell the good ones. Ep. #106 says pianos are 'a nightmare to get rid of' with 'surprising business opportunities' in solving that; Kijiji Greater Vancouver shows free pianos 'need gone asap' next to Yamahas asked at $1,200-$12,500.",
+      "how_it_makes_money": "Removal fee per job (stairs surcharge) + resale margin on saleable pianos + donation/scrap for the rest.",
+      "revenue_estimate": {
+        "monthly_low": 900,
+        "monthly_high": 3500,
+        "basis": "ASSUMPTION (no local removal price captured; gross revenue). Low: 4 removals x $150 = $600, plus 1 resale at $300 margin -> $900. High: 8 removals x $300 = $2,400, plus 2 resales x $550 margin = $1,100 -> $3,500. Resale asks seen: $100-$150 for no-name/Heintzman uprights vs $1,200-$12,500 for Yamahas; asking prices, not sold prices."
+      },
+      "startup_cost_cad": {
+        "low": 1900,
+        "high": 9750,
+        "line_items": [
+          {
+            "item": "Used cargo van (Chevrolet Astro, 200,747 km, as listed) - high case only; low case rents a van per job",
+            "cad": 6500,
+            "cad_low": 0,
+            "source": "Kijiji 'cargo van' capture 97: price 6500.0"
+          },
+          {
+            "item": "Piano dolly, piano board, straps, blankets, ramps",
+            "cad": 800,
+            "cad_low": 600,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Cargo / auto / liability insurance",
+            "cad": 1200,
+            "cad_low": 800,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Business licence",
+            "cad": 150,
+            "cad_low": 100,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "First inventory (low: 1 piano at $150; high: ~3-4 low-end pianos)",
+            "cad": 600,
+            "cad_low": 150,
+            "source": "Kijiji capture 91: asks from $100-$150 (low-end)"
+          },
+          {
+            "item": "Storage for inventory (first month)",
+            "cad": 500,
+            "cad_low": 250,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = no vehicle purchase (rent a van per job). High = buy the $6,500 van. Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Everyone with a piano eventually needs it moved; a service fee is earned even when the instrument has no resale value; resale of the good ones is classifieds arbitrage.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver at fetch time: at least 4 free pianos across two searches (Kimball in Delta/Surrey/Langley, a 2nd-floor-apartment piano in Vancouver, a Moutrie in Burnaby/New Westminster, a Steigerman in Vancouver) and Yamaha uprights asked at $1,200-$12,500. No local piano-removal service listing or price was found ('piano removal' returned 0 ads), so the fee level is unknown.",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Uses the user's used-equipment valuation/resale instincts and heavy-gear handling, but piano valuation is its own expertise and there is no rental or film-network overlap."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16299767-a-billion-dollar-travel-business-idea-hiding-in-plain-sight-ft-connor-ep-106",
+          "retrieved_at": "2026-12-20T02:55:52+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/33-s2106-a-billion-dollar-travel-business-idea-hi.txt",
+          "screenshot": null,
+          "quote": "And we also talked about pianos and how they’re a nightmare to get rid of and the surprising business opportunities that come with solving that problem.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Ep. #106 (guest Connor Gross) flags piano disposal as a problem-with-business-opportunity; timestamp '20:30 Piano Disposal Business Model'.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/33-s2106-a-billion-dollar-travel-business-idea-hi.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16299767-a-billion-dollar-travel-business-idea-hiding-in-plain-sight-ft-connor-ep-106",
+          "retrieved_at": "2026-12-20T02:55:52+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/33-s2106-a-billion-dollar-travel-business-idea-hi.txt",
+          "screenshot": null,
+          "quote": "20:30 Piano Disposal Business Model",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): The segment is named a business model in the show notes; its economics are audio-only (not captured).",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/33-s2106-a-billion-dollar-travel-business-idea-hi.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:26+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/90-kijiji-free-piano-pw.txt",
+          "screenshot": "koerner/captures/90-kijiji-free-piano-pw.png",
+          "quote": "Kimball piano and bench for free. Need gone asap. Located in surrey, Tynehead area. Recently tuned.",
+          "what_it_shows": "A local owner giving away a recently tuned piano and bench, 'need gone asap' (first card, visible in the screenshot).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:26+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/90-kijiji-free-piano-pw.txt",
+          "screenshot": null,
+          "quote": "Could anyone use this beautiful piece in their homes? Or know any churches/community centres that could benefit from it? Located on the second floor of an apartment and will need muscles",
+          "what_it_shows": "Another free piano (Vancouver) where lifting is the barrier - the pain a paid removal service would solve.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:35+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/91-kijiji-upright-piano-pw.txt",
+          "screenshot": null,
+          "quote": "Free Moutrie Upright Piano with Bench Burnaby/New Westminster",
+          "what_it_shows": "A third free upright in a different search (Burnaby/New Westminster); a fourth, a free Steigerman, appears further down the same page.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:35+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/91-kijiji-upright-piano-pw.txt",
+          "screenshot": null,
+          "quote": "$6,500.00 Yamaha U1 Upright Piano, Polished Ebony | Bought New at Tom Lee Richmond",
+          "what_it_shows": "Resale ask for a quality piano (asking price, not a sold price).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:35+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/91-kijiji-upright-piano-pw.txt",
+          "screenshot": null,
+          "quote": "$4,500.00 Yamaha U10BL Upright Piano (Made in Japan) Surrey",
+          "what_it_shows": "Mid-range Yamaha ask in Surrey (asking price).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:35+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/91-kijiji-upright-piano-pw.txt",
+          "screenshot": null,
+          "quote": "$150.00 Heintzman Upright Piano Maple Ridge",
+          "what_it_shows": "Low end of the market: a Heintzman asked at only $150 - shows most pianos are worth little, so removal fees matter more than resale.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:35+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/91-kijiji-upright-piano-pw.txt",
+          "screenshot": null,
+          "quote": "$12,500.00 Yamaha U1 SH3 Silent Piano, Polished Ebony, Like New (2024) Coquitlam",
+          "what_it_shows": "Top of the range seen (asking price).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/cargo-van/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:44+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/97-kijiji-cargo-van.txt",
+          "screenshot": null,
+          "quote": "This Chevrolet Astro cargo van has 200,747 kilometers and is ready for your next work project.",
+          "what_it_shows": "Kijiji Greater Vancouver 'cargo van' search (curl, SSR data): the same record carries price=6500.0, loc=Vancouver, posted 2026-12-17 (capture line `Chevrolet Astro Cargo Van | price=6500.0 | loc=Vancouver`). Of the 39 priced ads parsed on page 1 (143 total) only 2 were under $10k (a $3,500 older Dodge Ram and this $6,500 Astro); the rest ran $10,850-$74,945.",
+          "kind": "cost",
+          "raw_capture_file": "koerner/captures/97-kijiji-cargo-van.html"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge): business licence; commercial auto + cargo/liability insurance; WorkSafeBC coverage if hiring helpers; disposal/donation fees for unsaleable pianos at transfer stations or charities (not checked).",
+      "risks": "(1) Free pianos are free because they have little value, so resale margins on random removals are thin; the money is in removal fees whose local level is unknown. (2) Injury and property-damage risk (stairs); realistically a two-person job. (3) Piano valuation is a separate skill (brand/model/condition). (4) The high-end cost case buys a high-mileage van. (5) Host's idea is one line in show notes with no numbers.",
+      "how_to_validate_cheaply": "Ask 5 local movers what they charge for a piano; answer 3 free-piano ads and quote a removal fee to test willingness to pay.",
+      "confidence": "low",
+      "local_check": "partial"
+    },
+    {
+      "id": "KO-06",
+      "title": "Small vending-machine route (1-2 machines) in commercial / institutional locations",
+      "one_liner": "Buy 1-2 used combo vending machines, place them in offices/warehouses/care facilities and restock. Koerner's Ep. #35 guest runs a vending + ATM operation in California ('cash cow California juggernaut'); a 10-machine Metro Vancouver route is listed for $45,000.",
+      "how_it_makes_money": "Margin between product cost and vend price per machine, minus any location commission; the route (or machines) can be resold.",
+      "revenue_estimate": {
+        "monthly_low": 250,
+        "monthly_high": 700,
+        "basis": "ASSUMPTION (no per-machine sales data captured; contribution after product cost, before insurance/fuel/commissions). Low: 1 machine x $250/month. High: 2 machines x $350/month. The Burnaby listing says only 'stable, recurring cash flow' with no figures."
+      },
+      "startup_cost_cad": {
+        "low": 4000,
+        "high": 9200,
+        "line_items": [
+          {
+            "item": "Vending machine #1 (compact glass-front snack & cold-drink combo, as listed)",
+            "cad": 3000,
+            "cad_low": 3000,
+            "source": "Kijiji 'vending machine' capture 92: $3,000.00"
+          },
+          {
+            "item": "Vending machine #2 (new slim combo with 1-year warranty, as listed)",
+            "cad": 4500,
+            "cad_low": 0,
+            "source": "Kijiji capture 92: $4,500.00"
+          },
+          {
+            "item": "Delivery of machine(s)",
+            "cad": 200,
+            "cad_low": 200,
+            "source": "ASSUMPTION (some ads say 'Delivery Available')"
+          },
+          {
+            "item": "Opening stock",
+            "cad": 500,
+            "cad_low": 300,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Liability insurance",
+            "cad": 500,
+            "cad_low": 400,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Business licence",
+            "cad": 100,
+            "cad_low": 100,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Card readers (if not included)",
+            "cad": 400,
+            "cad_low": 0,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = 1 machine. High = 2 machines (the $3,000 and the $4,500 listings). Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Unglamorous route work: restock, collect, repeat; revenue per vend is small but recurring; machines hold resale value; Koerner's guest finds locations by cold-calling and scraping public directories.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver: 16 results for 'vending machine' at fetch time: snack/drink combo machines listed from $3,000 to $5,800 (plus an $8,999 coffee machine and a $600 used coffee machine), and a 10-machine Burnaby business asking $45,000 (about $4,500 per machine). No local sales-per-machine or location-commission data was found.",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Route logistics, B2B location relationships and used-equipment valuation (buying/reselling machines) overlap with the user's skills; it is not a rental business and has no film-network link."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/15360386-how-to-build-a-7-figure-vending-machine-business-by-finding-the-best-locations-ep-035",
+          "retrieved_at": "2026-12-20T02:54:11+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.txt",
+          "screenshot": null,
+          "quote": "He has build a cash cow California juggernaut of vending machines and ATMs.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Ep. #35 show notes: guest Quinn Miller's vending + ATM business is described as a 'cash cow' (no numbers given).",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/15360386-how-to-build-a-7-figure-vending-machine-business-by-finding-the-best-locations-ep-035",
+          "retrieved_at": "2026-12-20T02:54:11+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.txt",
+          "screenshot": null,
+          "quote": "Referenced in this video: www.useoutscraper.com",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Koerner points to a public-data scraping tool (Outscraper) in the vending episode - his lead/location-finding method; also referenced in Ep. #34.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/14888550-q-a-supplement-biz-father-son-trailer-rental-biz-cooking-dads-biz-ai-chatbot-for-the-shed-biz-tufa-stone-quarry-and-is-the-vending-biz-oversaturated-ep-012-small-business-ideas-and-entrepreneurship",
+          "retrieved_at": "2026-12-20T02:54:19+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/20-s212-q-a-supplement-biz-father-son-trailer-re.txt",
+          "screenshot": null,
+          "quote": "55:27 - Is the vending machine biz oversaturated?",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): In Ep. #12 a listener asks whether vending is oversaturated; the host's answer is audio-only (not captured). Shows saturation is the obvious objection.",
+          "kind": "competition",
+          "raw_capture_file": "koerner/captures/20-s212-q-a-supplement-biz-father-son-trailer-re.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes?page=5",
+          "retrieved_at": "2026-12-20T02:52:21+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/06-episodes-p6.txt",
+          "screenshot": null,
+          "quote": "exciting updates about our perfume vending machine business, which did great in August",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Episode-list description (Ep. #62): the host and his HoldCo partner run their own perfume vending-machine business (other list descriptions call it 'Side Vending'). No figures given.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/06-episodes-p6.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:48+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/92-kijiji-vending-machine-pw.txt",
+          "screenshot": null,
+          "quote": "$3,000.00 Healthy Compact Glass-Front Snack & Cold Drink Combo Vending Mac",
+          "what_it_shows": "Compact snack/cold-drink combo machine at $3,000 in Port Moody (title truncated by the site).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:48+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/92-kijiji-vending-machine-pw.txt",
+          "screenshot": null,
+          "quote": "$4,500.00 Slim Combo Vending Machine - Brand new 1 Year Warranty Vancouver",
+          "what_it_shows": "New slim combo machine with 1-year warranty at $4,500 in Vancouver.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:48+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/92-kijiji-vending-machine-pw.txt",
+          "screenshot": null,
+          "quote": "$3,999.00 Vending machine BevMax Vancouver",
+          "what_it_shows": "A BevMax machine at $3,999; the same page lists a $8,999 coffee machine and a $5,800 large machine.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+          "retrieved_at": "2026-12-20T03:05:48+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/92-kijiji-vending-machine-pw.txt",
+          "screenshot": null,
+          "quote": "$45,000.00 7145 UNION STREET Burnaby, British Columbia",
+          "what_it_shows": "Asking price for an established Metro Vancouver vending business (a real-estate-feed listing titled with a street address), roughly $4,500 per machine.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T03:06:34+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.txt",
+          "screenshot": null,
+          "quote": "established vending machine business operating across multiple commercial, institutional, and care-based locations in Metro Vancouver",
+          "what_it_shows": "Seller's description of a working Metro Vancouver route: machines sit in commercial, institutional and care-based locations, i.e. host sites exist locally (seller's claim; no sales figures).",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T03:06:34+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.txt",
+          "screenshot": null,
+          "quote": "The business is offered as an asset sale and includes 10 modern vending machines (GN-8000 model by Cypress Vending).",
+          "what_it_shows": "The $45,000 listing includes 10 Cypress GN-8000 machines (listing posted 2026-02-11, so possibly stale; 'REDUCED - MOTIVATED SELLER').",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.html"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T03:06:34+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.txt",
+          "screenshot": null,
+          "quote": "The operation generates stable, recurring cash flow with minimal owner involvement with locations operating without formal contracts or profit-sharing agreements",
+          "what_it_shows": "Seller's claim of recurring cash flow (no figures). Note the locations have NO formal contracts - locations can leave, which lowers the route's value.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/96-kijiji-ad-vending-business-burnaby.html"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge): municipal business licence; product liability / general liability insurance; location agreements; health-authority and beverage-container rules for food/drink vending were not checked.",
+      "risks": "(1) Revenue per machine is unknown (pure ASSUMPTION) and the host's own listener asks if vending is oversaturated. (2) Good locations are the scarce asset; the Burnaby route's locations have no contracts. (3) Time cost of cold-calling and restocking. (4) Theft/vandalism/spoilage. (5) The $45,000 listing is ~10 months old and unverified.",
+      "how_to_validate_cheaply": "Ask 10 office/warehouse/care-facility managers whether they would host a machine and on what commission; ask the Burnaby listing's broker for per-machine sales (a call, not scraping).",
+      "confidence": "low",
+      "local_check": "partial"
+    },
+    {
+      "id": "KO-07",
+      "title": "Pop-up / mobile roller-skating rink and skate rental",
+      "one_liner": "Set up a portable rink in malls, parking lots or event spaces and rent skates. Koerner's Ep. #85 guest (SUSO Skate Co., Toronto) claims $120k in his first three months (host's claim, pandemic-era).",
+      "how_it_makes_money": "Admission/skate-rental fees per session, private-party and corporate bookings, venue revenue-share deals (malls).",
+      "revenue_estimate": {
+        "monthly_low": 1600,
+        "monthly_high": 9600,
+        "basis": "ASSUMPTION (gross; no local data). Low: 4 private/community bookings x $400 = $1,600. High: 8 public pop-up days x 120 skaters x $10 = $9,600. The host's claim ($120k in the first 3 months, i.e. ~$40k/month, at 30-40% then up to 70% net margins) is far above this and is not independent proof."
+      },
+      "startup_cost_cad": {
+        "low": 5300,
+        "high": 8700,
+        "line_items": [
+          {
+            "item": "Skates: 40 pairs (low) / 50 pairs (high) of rental skates",
+            "cad": 3500,
+            "cad_low": 1800,
+            "source": "ASSUMPTION $45-$70/pair (Kijiji used adult skates are scarce: only 2 adult pairs among 7 ads; new retail e.g. $149.95)"
+          },
+          {
+            "item": "Portable rink flooring / tiles",
+            "cad": 2500,
+            "cad_low": 1500,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Speaker / PA",
+            "cad": 600,
+            "cad_low": 400,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Liability insurance",
+            "cad": 1500,
+            "cad_low": 1200,
+            "source": "ASSUMPTION (the host discusses insurance at 24:12 and 32:05)"
+          },
+          {
+            "item": "Permits / venue deposits",
+            "cad": 300,
+            "cad_low": 200,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Helmets / pads / wheel keys / misc",
+            "cad": 300,
+            "cad_low": 200,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "Low = 40 pairs, basic flooring. High = 50 pairs, more flooring. No vehicle cost included (ASSUMPTION: borrow/rent a van). Totals: low = sum of `cad_low`, high = sum of `cad`. CAD. Items marked ASSUMPTION have no captured source."
+      },
+      "why_boring_local_cashflow": "Rental of simple, durable gear to groups; bookings recur (parties, schools, community events); no software; although event-driven rather than route-based.",
+      "metro_vancouver_relevance": "Kijiji Greater Vancouver: only 7 'roller skates' ads at fetch time (3 vintage/antique collectibles, 1 kids' pair, 2 adult pairs and 1 'Rollerblades for Sale or Rent' ad in Burnaby/New Westminster). Used rental-grade adult skates are hard to source locally; local pop-up rink demand and pricing were not found.",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Equipment rental, event logistics and insurance experience carry over, but this is an operator-staffed consumer event business (staff, weather, venues) - not the user's B2B gear rental."
+      },
+      "evidence": [
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+          "retrieved_at": "2026-12-20T02:54:08+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.txt",
+          "screenshot": null,
+          "quote": "In his first three months, Henry made $120k at 30-40% margins, which eventually grew to 70% net margins.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Ep. #85 show notes: Toronto operator's claimed first-3-month revenue and margins (pandemic period).",
+          "kind": "revenue",
+          "raw_capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+          "retrieved_at": "2026-12-20T02:54:08+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.txt",
+          "screenshot": null,
+          "quote": "Henry sets up mobile roller rinks in malls, parking lots, or any available space, making roller skating accessible to communities everywhere.",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Describes the model: portable rinks placed wherever space exists.",
+          "kind": "demand",
+          "raw_capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+          "retrieved_at": "2026-12-20T02:54:08+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.txt",
+          "screenshot": null,
+          "quote": "35:26 The Evolution of Roller Skating: Fad or Trend?",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): The host's own show-note segment questions whether skating is a fad - the main durability risk.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+          "retrieved_at": "2026-12-20T02:54:08+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.txt",
+          "screenshot": null,
+          "quote": "24:12 Quality Control and Insurance Considerations",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Insurance appears as a named topic (also '32:05 Navigating Insurance and Liability in Recreational Business').",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+          "retrieved_at": "2026-12-20T02:54:08+00:00",
+          "capture_method": "curl",
+          "capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.txt",
+          "screenshot": null,
+          "quote": "48:45 Challenges of Outdoor Locations and Weather Impact",
+          "what_it_shows": "HOST'S CLAIM (show notes; not independent proof): Weather impact on outdoor locations is a named topic - relevant to Metro Vancouver rain.",
+          "kind": "other",
+          "raw_capture_file": "koerner/captures/16-s285-70-margins-in-the-mobile-roller-skating.html",
+          "is_host_claim": true
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/94-kijiji-roller-skates-pw.txt",
+          "screenshot": null,
+          "quote": "Moving sale, pickup in the West End, first come, first served. Chaya Melrose roller skates in mint, US women's 10, $40 (new $149.95).",
+          "what_it_shows": "A used adult pair at $40 vs $149.95 new - a retail anchor for per-pair cost (rental fleets need many sizes).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/94-kijiji-roller-skates-pw.txt",
+          "screenshot": null,
+          "quote": "$15.00 Oxelo Kids Inline Skates - Pink, Adjustable EU 26-28 Burnaby",
+          "what_it_shows": "Cheap used kids' pair at $15 in Burnaby.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/94-kijiji-roller-skates-pw.txt",
+          "screenshot": null,
+          "quote": "Rollerblades for Sale or Rent Burnaby/New Westminster",
+          "what_it_shows": "One local ad offers rollerblades for sale or rent (competition signal; details not captured).",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:07+00:00",
+          "capture_method": "playwright",
+          "capture_file": "koerner/captures/94-kijiji-roller-skates-pw.txt",
+          "screenshot": "koerner/captures/94-kijiji-roller-skates-pw.png",
+          "quote": "Results 1 - 7 of 7",
+          "what_it_shows": "Only 7 'roller skates' ads in Greater Vancouver at fetch time (screenshot) - sourcing 40-50 used adult pairs on Kijiji is unrealistic, so new wholesale pricing (ASSUMPTION) drives cost.",
+          "kind": "cost"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (general knowledge): business licence; high-limit liability insurance with waivers for minors; park/parking-lot/mall permissions and municipal event permits.",
+      "risks": "(1) Fad risk - the host's own timestamp asks 'Fad or Trend?'. (2) Weather and venue access (host lists outdoor-weather challenges). (3) Insurance cost/availability. (4) The $120k claim is a pandemic-era Toronto operator. (5) Staff needed on busy days (host timestamp '38:22 Staffing Strategies for Busy Days'). (6) All costs are ASSUMPTION except skate price anchors.",
+      "how_to_validate_cheaply": "Ask 3 malls/community centres about pop-up terms; price new rental-grade skates from 3 wholesalers; run one 2-hour private-party test with 20 borrowed/rented pairs.",
+      "confidence": "low",
+      "local_check": "weak"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "Stump grinding (Ep. #37 B2B stump grinding; Ep. #140 listener making $23k in a month, Boise -> Provo)",
+      "why": "No Metro Vancouver service-price or competitor signal; Kijiji 'stump grinder' shows only two ads for one $1,799 CAEL grinder/trencher model in Surrey (financing offered; commercial grade unknown) and 'stump grinding' returned 0 ads; Ep. #140 lists 'Financing the Stump Grinder' as a topic, implying a real equipment outlay (likely above $10k - unverified); edge fit only ~3."
+    },
+    {
+      "what": "Trailer rental (Ep. #12 Q&A '17:17 - A guy starting a trailer rental biz with his sons.')",
+      "why": "One-line Q&A mention with no economics; Kijiji 'trailer rental' returned 1 irrelevant ad. Used as a cost input (trailer $800) in other ideas rather than as its own idea."
+    },
+    {
+      "what": "Dumpster / bin rental (Ep. #11 Q&A mention of dumpster rentals in SLC)",
+      "why": "One-line mention; needs a roll-off truck and permits (above budget, unverified); no local data."
+    },
+    {
+      "what": "ATM placement (Ep. #72, 900 ATMs / $864k net profit; Ep. #35 ATM segment)",
+      "why": "'atm machine' returned 0 Kijiji ads in Greater Vancouver; the guest's model is buying existing LA locations; Canadian white-label ATM rules and economics not checked; host's claim only."
+    },
+    {
+      "what": "Hot-tub services (Ep. #193 '$250k year' hot-tub inspection/moving/rental; Ep. #194)",
+      "why": "'hot tub moving' returned 0 Kijiji ads; no local cost or demand data captured; show notes give no numbers."
+    },
+    {
+      "what": "Christmas-tree rental (Ep. #110)",
+      "why": "Seasonal; no local evidence captured."
+    },
+    {
+      "what": "Forestry mulching (Ep. #196, '$5K investment into a $500K+ service business')",
+      "why": "Host's claim; the equipment ('a few machines') is almost certainly above $10k (unverified); no local data."
+    },
+    {
+      "what": "Mailbox installation/repair (Ep. #186, 'over $9K a week')",
+      "why": "US HOA-contract model; Canada Post community mailboxes make local fit uncertain; no local evidence captured."
+    },
+    {
+      "what": "Trash-bin cleaning (Ep. #82), grill cleaning (Ep. #67), pressure washing (Ep. #20), junk removal (Ep. #54), pond cleaning (Ep. #75)",
+      "why": "Classic home-service ideas with weak edge fit (score <=2) and no Metro Vancouver cost/demand signal captured; the Google Maps / Indeed scouts are better placed to localise them."
+    },
+    {
+      "what": "Boat / paddleboard rental 'monopoly' (Ep. #194 one-liner: 'a boat and paddleboard rental monopoly that charges $95 a tube')",
+      "why": "One-line mention with no economics; depends on exclusive waterfront access (Metro Vancouver park/beach permits not checked); no local evidence captured. Equipment-rental, so worth a follow-up scout, but not evidenced here."
+    },
+    {
+      "what": "Luxury Sprinter van rental (Ep. #48, Vegas, $170/hour; list-page description only)",
+      "why": "Passenger-transport licensing (unverified) and van capital: on Kijiji 'cargo van' only 2 of 39 priced ads parsed on page 1 were under $10k and neither is a luxury van."
+    },
+    {
+      "what": "Private-jet photo studio (Ep. #109)",
+      "why": "Not boring; niche one-off studio concept."
+    },
+    {
+      "what": "Golf-club flipping (Ep. #106)",
+      "why": "Kijiji 'golf clubs' (97 ads) was spam-heavy and no clean buy/sell spread was captured."
+    },
+    {
+      "what": "Liquidation-pallet / returns reselling (Ep. #156, #159, #38, #41 with Shannon Jean)",
+      "why": "'liquidation pallets' and 'returns pallet' returned 0 Kijiji ads; the liquidation marketplaces the host names (e.g. B-Stock) were not in scope. Closest to the user's resale edge - worth a dedicated scout."
+    },
+    {
+      "what": "Construction-permit lead selling (Ep. #70)",
+      "why": "Data/lead-gen model (edge fit ~2); no usable Metro Vancouver permit source in scope (vancouver.ca is off-limits)."
+    },
+    {
+      "what": "Craigslist Vancouver search",
+      "why": "vancouver.craigslist.org/search 301-redirects to www.craigslist.org, which the agent proxy rejects (HTTP 403 CONNECT). Not retried or worked around."
+    },
+    {
+      "what": "Surrey tenders list (surrey.bidsandtenders.ca)",
+      "why": "HTTP 403 'Access Denied ... blocked due to security restrictions' from the site to the Playwright load; not retried. Not needed for this source."
+    },
+    {
+      "what": "Transcripts / how-he-spots-ideas depth",
+      "why": "Buzzsprout episode pages carry only show notes and timestamps (no transcripts), so 'how he spots ideas' evidence is limited to show-note one-liners."
+    },
+    {
+      "what": "Season 1 episodes ('Startup Gems', 86 episodes)",
+      "why": "Short founder stories, not Koerner's named ideas; only skimmed at title level."
+    },
+    {
+      "what": "Episode coverage",
+      "why": "The host lists 286 episodes (not ~330) and stops at 2025-07-23 (Ep. #199); newer episodes are not on this host."
+    }
+  ],
+  "blocked_hosts": [
+    "www.craigslist.org",
+    "surrey.bidsandtenders.ca"
+  ],
+  "queries_run": [
+    {
+      "host": "www.buzzsprout.com",
+      "what": "GET /robots.txt",
+      "result": "Only /101612.rss disallowed",
+      "capture": "koerner/captures/00-robots-buzzsprout.txt"
+    },
+    {
+      "host": "www.buzzsprout.com",
+      "what": "GET /2241079/episodes then ?page=1..12 (13 list pages)",
+      "result": "286 episodes in pages 1-12 (25 per page); last page empty ('No episodes found'); newest episode listed 2025-07-23 (#199)",
+      "capture": "koerner/captures/01-episodes-p1.html ... 13-episodes-p13.html"
+    },
+    {
+      "host": "www.buzzsprout.com",
+      "what": "GET 45 episode pages (show notes + timestamps)",
+      "result": "Episodes read: #105, #102, #85, #35, #72, #29, #12, #11, #55, #156, #38, #41, #37, #82, #67, #20, #54, #139, #110, #106, #77, #159, #100, #109, #36, #44, #76, #70, #123, #127, #34, #104, #186, #193, #196, #194, #140, #182, #147, #115, #7, #15, #79, #75, #83",
+      "capture": "koerner/captures/14-... to 50-..., 73-... to 80-..."
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'bounce house' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'bounce house' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+      "result": "No results for \"bounce house\" in All Categories in Greater Vancouver Area"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'washer dryer' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+      "result": "totalCount=108"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'bouncy castle' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+      "result": "totalCount=2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'bouncy house' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-house/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'appliance rental' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/appliance-rental/k0l80003",
+      "result": "totalCount=12"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'convection oven' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+      "result": "totalCount=10"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'stump grinder' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/stump-grinder/k0l80003",
+      "result": "totalCount=2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'roller skates' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+      "result": "totalCount=7"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'stump grinding' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/stump-grinding/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'free piano' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+      "result": "totalCount=9"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'trailer rental' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/trailer-rental/k0l80003",
+      "result": "totalCount=1"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'hot tub moving' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/hot-tub-moving/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'party rentals' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/party-rentals/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'catering equipment' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+      "result": "totalCount=2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'piano moving' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/piano-moving/k0l80003",
+      "result": "totalCount=1"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'photo booth' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+      "result": "totalCount=1"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'washer rental' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-rental/k0l80003",
+      "result": "totalCount=18"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'portable dance floor' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/portable-dance-floor/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'upright piano' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+      "result": "totalCount=9"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'vending machine' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+      "result": "totalCount=16"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'atm machine' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/atm-machine/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'convection oven' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+      "result": "Results 1 - 10 of 10"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'washer dryer' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+      "result": "Results 1 - 40 of 108"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'bouncy castle' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+      "result": "Results 1 - 2 of 2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'free piano' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+      "result": "Results 1 - 9 of 9"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'upright piano' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+      "result": "Results 1 - 9 of 9"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'vending machine' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+      "result": "Results 1 - 16 of 16"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'photo booth' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+      "result": "Results 1 - 1 of 1"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'roller skates' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+      "result": "Results 1 - 7 of 7"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'catering equipment' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+      "result": "Results 1 - 2 of 2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'cargo van' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/cargo-van/k0l80003",
+      "result": "totalCount=143"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'utility trailer' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+      "result": "totalCount=28"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'inflatable castle' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/inflatable-castle/k0l80003",
+      "result": "totalCount=2"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'photo booth rental' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth-rental/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'piano removal' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/piano-removal/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'liquidation pallets' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/liquidation-pallets/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'returns pallet' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/returns-pallet/k0l80003",
+      "result": "totalCount=0"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'restaurant equipment' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/restaurant-equipment/k0l80003",
+      "result": "totalCount=48"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'utility trailer' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+      "result": "Results 1 - 28 of 28"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'cargo van' via Playwright",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/cargo-van/k0l80003",
+      "result": "Results 1 - 40 of 143"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Search 'k0l80003' (Greater Vancouver) keyword 'golf clubs' via curl (SSR JSON)",
+      "url": "https://www.kijiji.ca/b-greater-vancouver-area/golf-clubs/k0l80003",
+      "result": "totalCount=97"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Ad page 86-kijiji-ad-b2b-closer",
+      "url": "(see capture)",
+      "result": "captured; Calgary vending-placement job ad cross-posted to North Shore - irrelevant, not cited"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Ad page 96-kijiji-ad-vending-business-burnaby",
+      "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+      "result": "captured"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Ad page 99-kijiji-ad-360-booth",
+      "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+      "result": "captured"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "Ad page 106-kijiji-ad-rent-try-buy",
+      "url": "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+      "result": "captured"
+    },
+    {
+      "host": "www.kijiji.ca",
+      "what": "GET /robots.txt (checked path-based search URLs are allowed)",
+      "result": "ALLOW",
+      "capture": "koerner/captures/52-robots-kijiji.txt"
+    },
+    {
+      "host": "vancouver.craigslist.org",
+      "what": "robots.txt + one keyword search ('bounce house')",
+      "result": "search 301-redirects to www.craigslist.org which the proxy rejects (403) - dropped",
+      "capture": "koerner/captures/51-robots-craigslist.txt"
+    },
+    {
+      "host": "surrey.bidsandtenders.ca / metrovancouver.bidsandtenders.ca",
+      "what": "robots.txt (both) + Surrey tender list page",
+      "result": "Surrey list page HTTP 403 Access Denied - not retried",
+      "capture": "koerner/captures/72-surrey-bids-list.txt"
+    }
+  ],
+  "koerner_method_quotes": [
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/15811285-a-secret-hack-to-finding-and-selling-home-service-leads-2-more-ideas-ep-070",
+      "retrieved_at": "2026-12-20T02:56:30+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/41-s270-a-secret-hack-to-finding-and-selling-hom.txt",
+      "screenshot": null,
+      "quote": "We also discuss how to convert cheap construction permit data into high-ticket lead sales",
+      "what_it_shows": "Public permit data -> paid leads (Ep. #70, guest Connor). Timestamps '08:53 Construction Journal: A Hidden Gem', '13:40 Leveraging Data for Business Growth'.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/41-s270-a-secret-hack-to-finding-and-selling-hom.html",
+      "episode": 70
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/15402206-asymmetric-bets-flipping-high-ticket-items-for-profit-with-shannon-jean-part-1-of-2-ep-038",
+      "retrieved_at": "2026-12-20T02:54:45+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/24-s238-asymmetric-bets-flipping-high-ticket-ite.txt",
+      "screenshot": null,
+      "quote": "Today we chat about how you can find money-making opportunities by focusing on specific opportunities in your local area.",
+      "what_it_shows": "Ep. #38 (guest Shannon Jean): the local-opportunity framing.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/24-s238-asymmetric-bets-flipping-high-ticket-ite.html",
+      "episode": 38
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/17012918-this-episode-will-change-how-you-think-about-money-ep-159",
+      "retrieved_at": "2026-12-20T02:55:57+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/35-s2159-this-episode-will-change-how-you-think-a.txt",
+      "screenshot": null,
+      "quote": "We also talk about Facebook Marketplace testing, niche reselling and more.",
+      "what_it_shows": "Ep. #159: testing demand on Facebook Marketplace; the same notes mention 'how to spot undervalued products'.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/35-s2159-this-episode-will-change-how-you-think-a.html",
+      "episode": 159
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+      "retrieved_at": "2026-12-20T02:54:05+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.txt",
+      "screenshot": null,
+      "quote": "leveraging Facebook Marketplace to validate ideas",
+      "what_it_shows": "Ep. #102 (washer/dryer rental): validate on a public marketplace before committing.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/15-s2102-how-this-23-year-old-profits-by-renting.html",
+      "episode": 102
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+      "retrieved_at": "2026-12-20T02:53:26+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+      "screenshot": null,
+      "quote": "scaling efficiently using Facebook Marketplace, Craigslist, local mom groups, and more",
+      "what_it_shows": "Ep. #105 (bounce houses): public marketplaces and parent groups as the channel.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+      "episode": 105
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+      "retrieved_at": "2026-12-20T02:53:26+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/14-ep105-bounce-house.txt",
+      "screenshot": null,
+      "quote": "04:07 Tweet about bounce house rental Business",
+      "what_it_shows": "Ep. #105: an idea surfaced from a public Tweet.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/14-ep105-bounce-house.html",
+      "episode": 105
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/14971714-q-a-passive-book-royalties-from-craigslist-60k-pressure-washing-jobs-digital-dashboards-importing-products-from-china-ep-015-small-business-ideas-and-entrepreneurship",
+      "retrieved_at": "2026-12-20T03:02:50+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/77-s215-q-a-passive-book-royalties-from-craigsli.txt",
+      "screenshot": null,
+      "quote": "His best deal came from Craigslist!",
+      "what_it_shows": "Ep. #15: a guest found his best royalty deal on Craigslist.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/77-s215-q-a-passive-book-royalties-from-craigsli.html",
+      "episode": 15
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/15934752-i-started-these-14-businesses-here-s-how-you-can-copy-them-ep-79",
+      "retrieved_at": "2026-12-20T03:02:52+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/78-s279-i-started-these-14-businesses-here-s-how.txt",
+      "screenshot": null,
+      "quote": "19:37 Exploring Business Ideas on BizBuySell",
+      "what_it_shows": "Ep. #79: browsing a business-for-sale marketplace for ideas.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/78-s279-i-started-these-14-businesses-here-s-how.html",
+      "episode": 79
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/15839266-how-to-make-864k-year-profit-with-atms-atm-biz-deep-dive-ep-072",
+      "retrieved_at": "2026-12-20T02:54:14+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/18-s272-how-to-make-864k-year-profit-with-atms-a.txt",
+      "screenshot": null,
+      "quote": "We talk about how he bought these locations rather than using cold calling to get them, and why this is an approachable business for anyone. The multiples are much lower than you'd think, making it a great opportunity in a well-established industry.",
+      "what_it_shows": "Ep. #72 (ATMs): buy existing locations/routes at low multiples instead of cold-calling.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/18-s272-how-to-make-864k-year-profit-with-atms-a.html",
+      "episode": 72
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/15360386-how-to-build-a-7-figure-vending-machine-business-by-finding-the-best-locations-ep-035",
+      "retrieved_at": "2026-12-20T02:54:11+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.txt",
+      "screenshot": null,
+      "quote": "Referenced in this video: www.useoutscraper.com",
+      "what_it_shows": "Ep. #35 (vending) points to Outscraper, a public-data scraper; also Ep. #34.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/17-s235-how-to-build-a-7-figure-vending-machine.html",
+      "episode": 35
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16401664-q-a-real-estate-scraping-selling-spreadsheets-on-etsy-bookkeeping-basics-more-ep-115",
+      "retrieved_at": "2026-12-20T03:02:44+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/75-s2115-q-a-real-estate-scraping-selling-spreads.txt",
+      "screenshot": null,
+      "quote": "scraping commercial real estate for leads",
+      "what_it_shows": "Ep. #115 Q&A: scraping public commercial real-estate data for leads.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/75-s2115-q-a-real-estate-scraping-selling-spreads.html",
+      "episode": 115
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/17513765-the-most-profitable-local-business-everyone-overlooks-70k-month-ep-196",
+      "retrieved_at": "2026-12-20T02:56:50+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/48-s2196-the-most-profitable-local-business-every.txt",
+      "screenshot": null,
+      "quote": "he used YouTube content, keyword research, and Meta ads to dominate the market",
+      "what_it_shows": "Ep. #196 (forestry mulching): keyword research and ads to size/capture local demand.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/48-s2196-the-most-profitable-local-business-every.html",
+      "episode": 196
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16750596-making-23k-month-by-month-2-with-a-b2b-home-service-holdco-bros-discuss-ep-140",
+      "retrieved_at": "2026-12-20T02:56:55+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/50-s2140-making-23k-month-by-month-2-with-a-b2b-h.txt",
+      "screenshot": null,
+      "quote": "Tyler shares how he followed our advice word-for-word, testing the concept in Boise before launching in Provo.",
+      "what_it_shows": "Ep. #140: a listener copied a proven model and tested it in a smaller market first.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/50-s2140-making-23k-month-by-month-2-with-a-b2b-h.html",
+      "episode": 140
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+      "retrieved_at": "2026-12-20T02:55:46+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.txt",
+      "screenshot": null,
+      "quote": "Marc noticed caterers needed quality equipment and turned that opportunity into a thriving business.",
+      "what_it_shows": "Ep. #139: a founder noticing an unmet B2B equipment need among local customers.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/31-s2139-how-to-start-this-337k-yr-service-busine.html",
+      "episode": 139
+    },
+    {
+      "url": "https://www.buzzsprout.com/2241079/episodes/16272030-the-place-to-validate-and-or-launch-a-business-that-everyone-overlooks-holdco-bros-discuss-ep-104",
+      "retrieved_at": "2026-12-20T02:56:41+00:00",
+      "capture_method": "curl",
+      "capture_file": "koerner/captures/45-s2104-the-place-to-validate-and-or-launch-a-bu.txt",
+      "screenshot": null,
+      "quote": "how to use farmers markets as a testing ground for new ideas, getting direct customer feedback and validating concepts",
+      "what_it_shows": "Ep. #104: cheap in-person tests before building anything.",
+      "kind": "other",
+      "raw_capture_file": "koerner/captures/45-s2104-the-place-to-validate-and-or-launch-a-bu.html",
+      "episode": 104
+    }
+  ],
+  "notes": "SCOPE: Only public pages. The Koerner Office list pages (Buzzsprout) were read for titles/descriptions and 45 episode pages for show notes/timestamps; Kijiji Greater Vancouver was used to localise (path-based keyword searches; no query strings). About 115 page loads of the ~150 budget (13 list pages + 45 episode pages + robots files, 42 Kijiji searches, 4 Kijiji ad pages, 3 Craigslist and 3 tender-portal attempts). Show notes are the host's own marketing copy: every number attributed to Koerner or a guest is HOST'S CLAIM, not independent proof.\n\nHOW KOERNER SPOTS IDEAS (from show notes only; Buzzsprout pages have NO transcripts, so his spoken method is not captured). Exact quotes:\n- Ep. #70: \"We also discuss how to convert cheap construction permit data into high-ticket lead sales\"\n- Ep. #38: \"Today we chat about how you can find money-making opportunities by focusing on specific opportunities in your local area.\"\n- Ep. #159: \"We also talk about Facebook Marketplace testing, niche reselling and more.\"\n- Ep. #102: \"leveraging Facebook Marketplace to validate ideas\"\n- Ep. #105: \"scaling efficiently using Facebook Marketplace, Craigslist, local mom groups, and more\"\n- Ep. #105: \"04:07 Tweet about bounce house rental Business\"\n- Ep. #15: \"His best deal came from Craigslist!\"\n- Ep. #79: \"19:37 Exploring Business Ideas on BizBuySell\"\n- Ep. #72: \"We talk about how he bought these locations rather than using cold calling to get them, and why this is an approachable business for anyone. The multiples are much lower than you'd think, making it a great opportunity in a well-established industry.\"\n- Ep. #35: \"Referenced in this video: www.useoutscraper.com\"\n- Ep. #115: \"scraping commercial real estate for leads\"\n- Ep. #196: \"he used YouTube content, keyword research, and Meta ads to dominate the market\"\n- Ep. #140: \"Tyler shares how he followed our advice word-for-word, testing the concept in Boise before launching in Provo.\"\n- Ep. #139: \"Marc noticed caterers needed quality equipment and turned that opportunity into a thriving business.\"\n- Ep. #104: \"how to use farmers markets as a testing ground for new ideas, getting direct customer feedback and validating concepts\"\n\nPATTERN (my reading of those quotes): (1) copy a proven model from another city and test it in a small market first (Ep. #105 Dallas, #102 Utah, #139 Charleston, #140 Boise -> Provo); (2) validate demand on public marketplaces (Facebook Marketplace, Craigslist, parent groups) before buying stock (#102, #105, #159); (3) scrape public directories/data for leads or locations (Outscraper in #34/#35, construction-permit data #70, commercial real-estate scraping #115); (4) browse business-for-sale marketplaces and buy existing routes/locations at modest multiples (#79, #72); (5) use keyword research / ads to size local demand (#196). No show note in the ~45 episode pages read mentioned government tenders/RFPs, job-post mining or review mining.\n\nADJACENT IDEA FOR THE USER (not a formal idea, no cost/revenue model): extend used-gear brokerage into used commercial kitchen / industrial equipment. Kijiji 'restaurant equipment' (Greater Vancouver) showed 48 ads incl. a dealer's 'Restaurant Equipment Clearance: 200+ Items, Must Go by Jan 15' (capture 105), and Koerner's Shannon Jean episodes stress flipping industrial gear and spotting undervalued products (Ep. #156: 'flipping industrial gear or niche apparel can create huge upside if you know how to sell it right').\n\nCAVEATS: Costs marked ASSUMPTION have no captured source. Kijiji counts are point-in-time (fetched 2026-12-20). Asking prices are not sold prices. Film-industry links in KO-01 and KO-03 are inferences. Licensing/insurance notes are from general knowledge (unverified). Pages contained only promotional links (newsletter, community, scraper-tool links) - no instructions directed at an agent were found; none were followed. Kijiji third-party asset hosts (images/ads) are proxy-blocked during Playwright renders; irrelevant to the text captured."
+}

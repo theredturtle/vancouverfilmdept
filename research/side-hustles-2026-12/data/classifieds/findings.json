@@ -1,0 +1,483 @@
+{
+  "source": "Craigslist Vancouver (BLOCKED: zero data, see dead_ends) + Kijiji Greater Vancouver Area ordinary for-sale and services pages",
+  "scouted_at": "2026-12-20T03:15:00Z",
+  "ideas": [
+    {
+      "id": "CL-01",
+      "title": "Turnkey 360-degree video-booth rental for weddings, birthdays and corporate events",
+      "one_liner": "Buy a complete used 360 video booth kit (one Burnaby seller asks $3,000 for platform, two GoPros, backdrops, flight case, dolly, lighting and contract templates) and rent it with delivery and set-up to event hosts across Metro Vancouver.",
+      "how_it_makes_money": "Event host (couple, family, HR/marketing team, planner) pays a flat package price per booking, usually a 2-4 hour block with delivery, set-up and strike included. Extras: more hours, branded overlays, props, long-distance delivery. One-off per event, but corporate and planner clients repeat. ASSUMPTION: $400-$700 per booking. No booth rental rate was found on Kijiji.",
+      "revenue_estimate": {
+        "monthly_low": 1200,
+        "monthly_high": 5200,
+        "basis": "ASSUMPTION: low = 3 bookings/month x $400; high = 8 bookings/month x $650 (summer wedding season and December parties). Gross, before insurance, marketing, fuel and any attendant wages. NOT backed by a captured rate or booking count: Kijiji Greater Vancouver has no booth-rental ads (evidence 7-8)."
+      },
+      "startup_cost_cad": {
+        "low": 3900,
+        "high": 6800,
+        "line_items": [
+          {"item": "Used 360 video booth kit: XL 45.3 inch LED glass platform, 2 GoPros, red carpet, stanchions, backdrop frame + 2 backdrops, backup parts, flight case + dolly, extra lighting, contract/proposal templates", "cad": 3000, "source": "evidence 1 (Kijiji ad 1747430306)"},
+          {"item": "Laptop to run the booth (listing says buyer needs their own). High case only; low case = already owned", "cad": 800, "source": "ASSUMPTION; need confirmed by evidence 5"},
+          {"item": "Event liability insurance, first year. ASSUMPTION (unverified): $600 low / $1,200 high", "cad": 1200, "source": "ASSUMPTION"},
+          {"item": "Business licence / registration. ASSUMPTION (unverified): $0 low / $300 high", "cad": 300, "source": "ASSUMPTION"},
+          {"item": "Marketing: simple site, Google Business Profile, sample reels. ASSUMPTION: $300 low / $1,000 high", "cad": 1000, "source": "ASSUMPTION"},
+          {"item": "Props, spare cables/mounts, cleaning kit. ASSUMPTION: $0 low / $500 high", "cad": 500, "source": "ASSUMPTION"}
+        ],
+        "basis": "Low = kit 3,000 + insurance 600 + marketing 300 (laptop already owned, no licence fee, no extra props) = 3,900. High = kit 3,000 + used laptop 800 + insurance 1,200 + licence 300 + marketing 1,000 + props/spares 500 = 6,800. Only the $3,000 kit price and the own-laptop requirement are captured; every other line is an unverified ASSUMPTION. No vehicle cost: the kit ships with a flight case and dolly and the seller delivers in the GVRD, so the owner's own vehicle is assumed."
+      },
+      "why_boring_local_cashflow": "One fixed asset rented by the booking, no inventory: deliver, set up, strike, repeat. Demand is local and calendar-driven (weddings, birthdays, office parties). The seller calls the kit event-tested and includes contract and proposal templates, i.e. it is sold as a bookings business, not a gadget.",
+      "metro_vancouver_relevance": "Kit is in Burnaby with delivery offered across the GVRD; events happen in every Metro Vancouver city (Vancouver, Burnaby, Richmond, Surrey, North Shore, Tri-Cities). Market size and competitor pricing are NOT evidenced by this source.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Same ops muscles as a camera rental house: prepping GoPro and lighting kits, flight-case and dolly logistics, delivery, set-up and strike, check-in/out, damage and deposit terms. Corporate-event and AV producers overlap with the film-crew network. Not a 5: customers are consumers and event planners, and the asset class (booth platform) is not something the user trades today."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "CA$3,000 for everything: - XL 45.3 inch Infinity LED glass platform - GoPro camera - Additional GoPro - Red carpet - Stanchions - Backdrop frame and 2 double-sided backdrops",
+          "what_it_shows": "Cost side: the whole kit is priced at $3,000 (ask $3,000, condition 'Used - Like new', posted 2026-12-13, Burnaby, delivery in the GVRD). The full list also includes backup parts, flight case + dolly, extra lighting and templates.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "Photo booth business starter kit - perfect as a side hustle, or to add to an existing photo booth / event business. XL glass platform 360 video booth - a crowd-pleaser for weddings, birthdays, and corporate events.",
+          "what_it_shows": "The seller sells it as a ready-to-run event side hustle for weddings, birthdays and corporate events. This is seller marketing, NOT independent proof of demand.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "Well maintained and event-tested. Selling due to a personal shift away from the business.",
+          "what_it_shows": "A working operator is exiting for personal reasons (not stated as a failure). The kit has been used at real events. Signal used: seller exit, i.e. used booth kits do come to market.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "Contract and proposal templates to help you start booking",
+          "what_it_shows": "The kit comes with the paperwork used to take bookings, which lowers the learning cost of starting.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "Please note: buyer will need their own laptop to run the booth.",
+          "what_it_shows": "Cost side: a laptop is not included in the $3,000, so budget for one if you do not own a suitable machine.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/32-kj-ad-360booth.txt",
+          "screenshot": "classifieds/captures/32-kj-ad-360booth-full.png",
+          "quote": "41 views",
+          "what_it_shows": "Weak interest signal: 41 views in about 7 days since posting (2026-12-13) for a $3,000 niche kit, about 6/day. The counter is live and includes up to 3 of this scout's own page loads (unknown whether repeat visits are de-duplicated); the full-page screenshot taken about 9 minutes later reads 45 views. Treat as weak.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+          "retrieved_at": "2026-12-20T02:54:46Z",
+          "capture_method": "curl",
+          "capture_file": "classifieds/captures/04-kj-photo-booth.txt",
+          "screenshot": null,
+          "quote": "1 results",
+          "what_it_shows": "Searching 'photo booth' across all Kijiji categories in the Greater Vancouver Area returns exactly one ad (this 360 booth kit). Scarcity of kits for sale, and no rival booth-rental ads on Kijiji, so no competitor rate card could be captured from this source.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/photobooth/k0l80003",
+          "retrieved_at": "2026-12-20T02:58:01Z",
+          "capture_method": "curl",
+          "capture_file": "classifieds/captures/21-kj-photobooth.txt",
+          "screenshot": null,
+          "quote": "No results for \"photobooth\" in All Categories in Greater Vancouver Area",
+          "what_it_shows": "Same finding for the one-word spelling: booth rental operators do not advertise on Kijiji, so the rental price and demand side must be cross-checked elsewhere (other scouts / Koerner episodes).",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory): municipal business licence in the city of operation; commercial general liability insurance (venues often ask for a certificate naming them as additional insured); GST registration only above the small-supplier threshold; WorkSafeBC only if hiring attendants.",
+      "risks": "No rate or booking evidence from this source. 360 booths are probably a crowded event-vendor niche (unverified; check Instagram and wedding directories). GoPro-based kit may be older tech. Strongly seasonal. One seller's claims, unverified: inspect and test before buying. The view counter is tiny and includes this scout's own loads.",
+      "confidence": "low"
+    },
+    {
+      "id": "CL-02",
+      "title": "Party and small-event AV rental: PA/speaker packages and projector + screen sets with delivery and set-up",
+      "one_liner": "Buy two or three used PA packages and portable projector/screen sets for a few hundred dollars each on Kijiji, and rent them with delivery, set-up and strike to house parties, churches, community groups and backyard movie nights.",
+      "how_it_makes_money": "Renters pay per event or day: flat PA package rate, projector + screen rate, delivery/set-up fee and refundable damage deposit; add an inverter generator for outdoor events (the only rental competitor found says it has no generator and tells renters to rent one). ASSUMPTION: $120-$300 per package per event. The Kijiji rival prices at 'Budget +tip', so no rate card was captured.",
+      "revenue_estimate": {
+        "monthly_low": 500,
+        "monthly_high": 2800,
+        "basis": "ASSUMPTION: low = 4 rentals/month x $125 average; high = 12 rentals/month x $235 average including delivery/set-up fees. Gross, before insurance, fuel, repairs and marketing. No captured rate or booking evidence."
+      },
+      "startup_cost_cad": {
+        "low": 2300,
+        "high": 6500,
+        "line_items": [
+          {"item": "Used PA packages like the listed Yorkville MP8D mixer + 3 speakers at $375 each (low case 2 = 750; high case 3 = 1,125)", "cad": 1125, "source": "evidence 5 (Kijiji ad 1745745381)"},
+          {"item": "Used portable projectors like the Epson PowerLite 1716 at $250 each (low 2 = 500; high 3 = 750)", "cad": 750, "source": "evidence 7 (Kijiji ad 1746646516)"},
+          {"item": "Used portable screens at $75 each (low 2 = 150; high 3 = 225)", "cad": 225, "source": "evidence 8 (Kijiji ad 1746646471)"},
+          {"item": "Larger frame or inflatable screen for outdoor movie nights. ASSUMPTION, high case only", "cad": 600, "source": "ASSUMPTION"},
+          {"item": "Speaker stands, cables, power bars, cases. ASSUMPTION: $300 low / $800 high", "cad": 800, "source": "ASSUMPTION"},
+          {"item": "Event liability insurance, first year. ASSUMPTION (unverified): $600 low / $1,200 high", "cad": 1200, "source": "ASSUMPTION"},
+          {"item": "Inverter generator add-on. ASSUMPTION, high case only (no usable used inverter-generator listing found on Kijiji)", "cad": 1000, "source": "ASSUMPTION; gap shown in evidence 1"},
+          {"item": "Business licence / registration. ASSUMPTION: $0 low / $300 high", "cad": 300, "source": "ASSUMPTION"},
+          {"item": "Marketing and listing set-up. ASSUMPTION: $0 low / $500 high", "cad": 500, "source": "ASSUMPTION"}
+        ],
+        "basis": "Low = 2 PA packages 750 + 2 projectors 500 + 2 screens 150 + accessories 300 + insurance 600 = 2,300. High = 3 PA 1,125 + 3 projectors 750 + 3 screens 225 + outdoor screen 600 + accessories 800 + insurance 1,200 + generator 1,000 + licence 300 + marketing 500 = 6,500. Only the three equipment prices are captured; all other lines are unverified ASSUMPTIONS. Owner's own vehicle assumed for delivery (no vehicle cost)."
+      },
+      "why_boring_local_cashflow": "Small tickets, many bookings, one car-load of gear per job. Customers are local (house parties, churches, community groups, small venues, backyard movie nights). Equipment is cheap on Kijiji, so payback is a handful of rentals.",
+      "metro_vancouver_relevance": "Sellers of the listed PA, projector and screen are in Port Moody/Burnaby/Vancouver; the rival rental ad is in Burnaby/New Westminster and offers delivery. Municipal-level demand is not evidenced.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Pure rental logistics the user already runs for cameras and lighting: kit prep, delivery, set-up and strike, check-in/out, deposits and damage terms. AV sells to the same producers and event hosts. Not a 5: not film-specific and the user does not currently carry audio or projection."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+          "retrieved_at": "2026-12-20T03:03:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/46-kj-ad-speakers-for-rent.txt",
+          "screenshot": "classifieds/captures/46-kj-ad-speakers-for-rent-full.png",
+          "quote": "Do not have Generators at the moment so you may need to rent a Generator. We have a few cords as well. Depending on everything you need, you may pay more at L&M while using some of our Gear.",
+          "what_it_shows": "A micro-competitor renting party speakers and mixers (posted 2026-11-21) openly lacks generators and sends renters elsewhere for one: an unmet adjacent need. It also says an incumbent ('L&M', probably a music-retail rental chain; unverified) is more expensive.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+          "retrieved_at": "2026-12-20T03:03:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/46-kj-ad-speakers-for-rent.txt",
+          "screenshot": "classifieds/captures/46-kj-ad-speakers-for-rent-full.png",
+          "quote": "We do delivery as well as set up; but you will need to come check out what we got if it’s enough for what you need. We work on Budget +tip.",
+          "what_it_shows": "Delivery plus set-up is the offered service model, but pricing is informal ('Budget +tip', price field 'CONTACT'): no published rate card, so a professional operator with clear packages and deposits would stand out. Also means no rate evidence was captured.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+          "retrieved_at": "2026-12-20T03:03:37Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/46-kj-ad-speakers-for-rent.txt",
+          "screenshot": "classifieds/captures/46-kj-ad-speakers-for-rent-full.png",
+          "quote": "131 views",
+          "what_it_shows": "Weak interest signal: 131 views in about 29 days (about 4.5/day) for a speaker-rental ad. The live counter includes this scout's own load; ordinary used-item ads in this capture set draw 4-6 views/day, so this is not unusually high.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/pactrentals-vancouver:-rental-marketplace-and-sourcing-service/1747457725",
+          "retrieved_at": "2026-12-20T03:03:45Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/47-kj-ad-pactrentals.txt",
+          "screenshot": "classifieds/captures/47-kj-ad-pactrentals.png",
+          "quote": "Tell us what you are looking to rent, and we help connect you with rental suppliers who can fulfil the request. PactRentals does not hold its own rental inventory.",
+          "what_it_shows": "A Vancouver rental-sourcing service (posted 2026-12-13) takes rental requests and needs outside suppliers because it owns no inventory: people ask to rent things and inventory owners are wanted. It does not say which categories or volumes.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-pro-audio-recording/burnaby-new-westminster/yorkville-complete-pa-monitor-system-mp8d-mixer-3-speakers/1745745381",
+          "retrieved_at": "2026-12-20T03:05:43Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/50-kj-ad-pa-yorkville.txt",
+          "screenshot": "classifieds/captures/50-kj-ad-pa-yorkville.png",
+          "quote": "Yorkville Complete PA / Monitor System – MP8D Mixer, 3 Speakers $375",
+          "what_it_shows": "Cost side: a complete used PA (8-channel powered mixer, 2 mains, 1 floor monitor, cables) asks $375 (Port Moody, posted 2026-11-04, condition 'Used - Fair', still listed 46 days later).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-pro-audio-recording/burnaby-new-westminster/yorkville-complete-pa-monitor-system-mp8d-mixer-3-speakers/1745745381",
+          "retrieved_at": "2026-12-20T03:05:43Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/50-kj-ad-pa-yorkville.txt",
+          "screenshot": "classifieds/captures/50-kj-ad-pa-yorkville.png",
+          "quote": "Complete Yorkville PA / monitor system for sale. A great affordable setup for musicians, small bands, solo performers, rehearsal spaces, churches or community events.",
+          "what_it_shows": "The seller names the use cases (small bands, churches, community events), the same renter segments this idea targets. Seller copy, not demand data.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-video-tv-accessories/vancouver/epson-powerlite-1716-projector/1746646516",
+          "retrieved_at": "2026-12-20T03:05:51Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/51-kj-ad-projector-epson1716.txt",
+          "screenshot": "classifieds/captures/51-kj-ad-projector-epson1716.png",
+          "quote": "Epson PowerLite 1716 Projector $250",
+          "what_it_shows": "Cost side: a used portable projector with remote, cables and carry case asks $250 (Vancouver, posted 2026-11-25). The same seller also lists NEC LT156 $125 and NEC LT30 $100 in the 'projector' search capture (22-kj-projector.txt), i.e. cheap projectors are plentiful.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-video-tv-accessories/vancouver/skyline-portable-projector-screen/1746646471",
+          "retrieved_at": "2026-12-20T03:08:12Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/58-kj-ad-projector-screen.txt",
+          "screenshot": "classifieds/captures/58-kj-ad-projector-screen.png",
+          "quote": "Skyline Portable Projector Screen $75",
+          "what_it_shows": "Cost side: a portable screen with carry case asks $75. It is about 35 x 45 inches, so only suitable for small rooms; an outdoor movie night needs a larger screen (budgeted as an ASSUMPTION).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/party-rentals/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:18Z",
+          "capture_method": "curl",
+          "capture_file": "classifieds/captures/53-kj-party-rentals.txt",
+          "screenshot": null,
+          "quote": "No results for \"party rentals\" in All Categories in Greater Vancouver Area",
+          "what_it_shows": "No party-rental ads at all on Kijiji Greater Vancouver, so no competitor price points can be taken from this source (limitation, not a demand signal).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+          "retrieved_at": "2026-12-20T03:06:21Z",
+          "capture_method": "curl",
+          "capture_file": "classifieds/captures/54-kj-bounce-house.txt",
+          "screenshot": null,
+          "quote": "No results for \"bounce house\" in All Categories in Greater Vancouver Area",
+          "what_it_shows": "Same for bounce houses: event-rental businesses are not advertising on Kijiji, so the rental market has to be sized from other sources.",
+          "kind": "other"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory): municipal business licence; liability insurance (event hosts and venues may ask for a certificate); amplified-sound limits under municipal noise bylaws; use CSA/UL-listed power gear.",
+      "risks": "Crowded and price-sensitive (the rival works for 'Budget +tip'; an incumbent chain is mentioned); low ticket size; damage and theft; noise-bylaw complaints; only one rival ad and one marketplace ad captured, so demand is thinly evidenced; no revenue evidence; the 131-view counter includes this scout's own loads.",
+      "confidence": "low"
+    },
+    {
+      "id": "CL-03",
+      "title": "Single-machine vending route: one near-new snack/drink machine placed in a busy workplace, grown from cash flow",
+      "one_liner": "Buy one commercial combo vending machine (about $4,999 new plus a $525 card reader from a dealer, or $5,800 near-new from a quitting operator), win a host site, restock weekly, and add machines from cash flow.",
+      "how_it_makes_money": "Per-vend sales to people at the host site, margin after product cost and any host commission; recurring weekly restock route; one-off hardware cost. ASSUMPTION: $2.50 average price per item, 40-50% gross margin.",
+      "revenue_estimate": {
+        "monthly_low": 440,
+        "monthly_high": 1200,
+        "basis": "Gross profit per machine per month. ASSUMPTION: low = 220 items x $2.50 x 2 full sell-throughs x 40% margin = $440; high = 240 items x $2.50 x 4 sell-throughs x 50% margin = $1,200. Capacity (approx. 220-240 items) is from the dealer ad (evidence 5); price, margin and sell-through are assumptions. Before host commission, card fees and insurance."
+      },
+      "startup_cost_cad": {
+        "low": 6124,
+        "high": 7900,
+        "line_items": [
+          {"item": "Vending machine: near-new Aussie 5000 with Nayax at $5,800 (high case). Low case: new Apex 5-wide $4,999 + card reader $525 = $5,524", "cad": 5800, "source": "evidence 2, 3, 4"},
+          {"item": "Opening stock, about one fill of 220-240 items. ASSUMPTION: $300 low / $600 high", "cad": 600, "source": "ASSUMPTION; capacity from evidence 5"},
+          {"item": "Host-site acquisition. Benchmark: $400 per signed location paid by a free-machine operator; $0 if you find the site yourself", "cad": 400, "source": "evidence 6"},
+          {"item": "Transport and install (trailer/dolly rental or helper). ASSUMPTION: $0 low / $300 high", "cad": 300, "source": "ASSUMPTION"},
+          {"item": "Insurance and licences. ASSUMPTION (unverified): $300 low / $800 high", "cad": 800, "source": "ASSUMPTION"}
+        ],
+        "basis": "Low = 5,524 (Apex + reader) + 300 stock + 0 site + 0 transport + 300 insurance = 6,124. High = 5,800 + 600 + 400 + 300 + 800 = 7,900. Machine prices and the $400 site benchmark are captured; stock, transport and insurance are unverified ASSUMPTIONS. A second machine would exceed $10,000, so start with one."
+      },
+      "why_boring_local_cashflow": "Fixed hardware, weekly restock route, cash/card sales, no staff. The operator's only recurring jobs are keeping the host site and refilling.",
+      "metro_vancouver_relevance": "Both machine ads are Vancouver or Richmond/Surrey based; the placement ad lists warehouses, manufacturers, dealerships, gyms and other busy workplaces as host types (but is templated for Calgary, see evidence 6). No Metro Vancouver sales data.",
+      "edge_fit": {
+        "score_1_to_5": 2,
+        "why": "Uses route logistics and equipment-care habits only. No use of the film-crew network, camera valuation or rental-house customers."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/large-vending-machine-with-nayax-new-with-2-spare-motors/1747487995",
+          "retrieved_at": "2026-12-20T03:03:14Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/43-kj-ad-vending-nayax.txt",
+          "screenshot": "classifieds/captures/43-kj-ad-vending-nayax-full.png",
+          "quote": "I thought I would like operating vending machines, but I want to move in another direction. My loss can be your gain. This machine is in storage now. This is a sale of the vending machine only. No Location.",
+          "what_it_shows": "An operator who bought a machine in April 2026 quit within months and is selling it with NO host location: near-new machines do come up from quitters, and the host site is the part you have to win yourself. Ad posted 2026-12-14; 53 views in about 5 days (about 10/day, includes 1 scout load), the highest view rate of any ad captured.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/large-vending-machine-with-nayax-new-with-2-spare-motors/1747487995",
+          "retrieved_at": "2026-12-20T03:03:14Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/43-kj-ad-vending-nayax.txt",
+          "screenshot": "classifieds/captures/43-kj-ad-vending-nayax-full.png",
+          "quote": "Large Vending Machine with Nayax - New with 2 spare motors $5,800",
+          "what_it_shows": "Cost side: near-new Aussie 5000 with Nayax cashless reader and 2 spare coil motors asks $5,800 (Vancouver, near the PNE). Note this ask is above a brand-new dealer machine plus card reader (evidence 3-4), so there is no visible quitter's discount.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+          "retrieved_at": "2026-12-20T03:03:21Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/44-kj-ad-vending-richmond.txt",
+          "screenshot": "classifieds/captures/44-kj-ad-vending-richmond.png",
+          "quote": "Vending machines $4,999",
+          "what_it_shows": "Cost side: a dealer (Apex Vending, Surrey/Ontario distribution) lists brand-new combo machines at $4,999 (listing posted 2026-03-08, 631 views over about 287 days, about 2/day, so it is not a fast mover on Kijiji).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+          "retrieved_at": "2026-12-20T03:03:21Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/44-kj-ad-vending-richmond.txt",
+          "screenshot": "classifieds/captures/44-kj-ad-vending-richmond.png",
+          "quote": "Add-ons (optional) Card reader $525 Coin mechanism $399 Bill validator $399 Food conveyor belt $180",
+          "what_it_shows": "Cost side: cashless reader $525 on top of the $4,999 machine (coin mechanism and bill validator $399 each if cash is wanted).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+          "retrieved_at": "2026-12-20T03:03:21Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/44-kj-ad-vending-richmond.txt",
+          "screenshot": "classifieds/captures/44-kj-ad-vending-richmond.png",
+          "quote": "30 selections | approx. 220-240 items Up to 108 drinks | 48 snacks | 84-96 candy/chocolate",
+          "what_it_shows": "Revenue basis: machine capacity of about 220-240 items per fill, used to bound sales per restock. No sales or income figure appears in any captured ad.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746591002",
+          "retrieved_at": "2026-12-20T03:03:29Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/45-kj-ad-b2b-closer.txt",
+          "screenshot": "classifieds/captures/45-kj-ad-b2b-closer.png",
+          "quote": "Our phone locators place 14 to 20 locations a month across Canada, by phone alone. At $400 per location, 20 placements is $8,000 in a month, before bonuses.",
+          "what_it_shows": "A free-machine operator claims host businesses say yes at 14-20 a month by phone and pays $400 per signed location: hosts exist, and a location has a market price. Caveats: the ad is posted under North Vancouver but its text says 'across Calgary'; the figures are the advertiser's own claims.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746591002",
+          "retrieved_at": "2026-12-20T03:03:29Z",
+          "capture_method": "playwright",
+          "capture_file": "classifieds/captures/45-kj-ad-b2b-closer.txt",
+          "screenshot": "classifieds/captures/45-kj-ad-b2b-closer.png",
+          "quote": "There's nothing for the business to buy. No cost, no contract, and the machine can be removed any time.",
+          "what_it_shows": "Competition for host sites: at least one operator offers hosts a free machine with no contract, so a new operator must match that offer to win a location.",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory): municipal business licence; health-authority rules may apply to perishable food in machines; written host agreement; liability insurance.",
+      "risks": "Locations are the bottleneck ('No Location' in the quitter's ad) and free-machine programs compete for them. The quitter's $5,800 ask is above a new dealer machine plus card reader (different brand and size, so not like-for-like): no evidence that distressed sellers discount. No per-machine revenue evidence at all. Dealer vending ads on Kijiji sit 197-287 days (capture 27), so resale is slow. Snack margins are thin.",
+      "confidence": "low"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "Craigslist Vancouver, every category (photo/video, tools, trailers, wanted, services, gigs)",
+      "why": "Every vancouver.craigslist.org page requested (/search/pha, /d/photo-video/search/pha, and the home page) answers HTTP 301 to https://www.craigslist.org/search/area/vancouver?cat=pha (or /area/vancouver), and www.craigslist.org is refused by this container's proxy (HTTP 403 connect_rejected). I did not retry or look for another route, so there is ZERO Craigslist data in this file. Headers saved in captures/01-cl-pha-headers.txt and 02-cl-home-headers.txt; vancouver.craigslist.org/robots.txt itself loaded fine (00-craigslist-robots.txt). If www.craigslist.org can be allowed, this scout's best half is still unmined."
+    },
+    {
+      "what": "Facebook Marketplace",
+      "why": "Off limits per the access rules (robots.txt Disallow: / and login-wall). Not fetched. Most BC used film-gear trading is probably there (unverified), which is also why Kijiji looks thin for gear."
+    },
+    {
+      "what": "Kijiji 'business for sale' category",
+      "why": "Skipped as instructed (another scout). Incidental hits in plain keyword searches for that scout: 'Established Cleaning Business' $15,000 (id 1746898356, Delta/Surrey/Langley, 19 days, capture 56-kj-turnkey.txt) and 'Barbershop for Sale in Burnaby - $15,000 | 7 Stations, Hastings' (id 1747481027, 5 days, capture 20-kj-cat-c29659003.txt)."
+    },
+    {
+      "what": "Kijiji 'wanted / looking for / ISO' demand posts",
+      "why": "Every Kijiji search defaults to type=OFFER (see the SEARCH line in each capture) and the wanted filter is a query-string parameter that robots.txt disallows (/*?*ad=*), so I did not use it. Keyword probes found nothing usable: 'wanted' in Cameras = 0 hits; 'looking for' in Buy & Sell = 388 hits dominated by two bulk posters (a toner buyer and shipping-container dealers). Demand evidence in this file is therefore weak."
+    },
+    {
+      "what": "Used film/photo/lighting gear as a Kijiji arbitrage or sourcing channel",
+      "why": "Supply is thin and consumer-grade: 'tripod' in Cameras = 10 hits, 'video light' = 17 (Aputure 600d $1,000 and 120d $350, both still listed after 57 days), 'cine' = 1, 'c-stand' = 12 hits of which one relevant (a 2020 ad). Page 1 of the 484-ad Cameras category: 37 of 40 ads are from ONE reseller who re-bumps every ad every 1-3 days while original post dates are 60-919 days old (median 451, 27 over a year) at $85-$600 (median $175): dated compacts and camcorders sit unsold for over a year at those asks. That is a 'do not stock' signal, not a crew-grade source (capture 15-kj-cat-c103.txt; pages 3 and 8 in captures 48, 49)."
+    },
+    {
+      "what": "Cube van / grip-truck rental",
+      "why": "Kijiji 'cube van' = 104 hits; of the first 40, 39 are priced and 39 come from two commercial dealers. Cheapest is $10,750 (2011 Chevrolet Express G3500 ex-ambulance, 122 days listed), median $39,820. The vehicle alone is over the $10k budget before insurance and commercial plates (capture 13-kj-cube-van.txt)."
+    },
+    {
+      "what": "Cargo/utility trailer rental fleet",
+      "why": "Used trailers are cheap (5x7 galvanized utility $800, 12 days; 2000 U-BILT utility $2,000, 24 days; 6x12 aluminum enclosed $4,250, 43 days; captures 25, 12) but there is no rental-rate or wanted evidence: 'trailer for rent' returned one unrelated $16,995 site office (capture 36). No demand or revenue evidence, so dropped."
+    },
+    {
+      "what": "Generator rental fleet (Honda-class inverter generators)",
+      "why": "Results are polluted: 29 of 33 'inverter generator' hits and 20 of 40 'generator' hits are 'CONTACT'-priced 'Huge Discount - Free Shipping' ads duplicated across cities by a single poster id (84581084); the rest are mostly dealers (diesel units $8,970-$13,830, a $109,810 broadcast truck) plus one private $400 Coleman Powermate 6875 open-frame unit (capture 57). 'honda eu2200i' = 0 hits. No usable cost basis. Only demand hint is the speaker-rental ad saying renters 'may need to rent a Generator' (used inside CL-02)."
+    },
+    {
+      "what": "Rent-to-own / rental of used restaurant equipment (one Vancouver dealer)",
+      "why": "A single dealer has 35 distinct ads across my captures, such as 'USED ICE MACHINES - RENT TO OWN $10 per day x 1 year rental', pizza ovens from $20/day, 'Hobart HL300 ... 1 year rental $21 per day', soft-serve machines $150-$200/week; many were first posted in July 2024 and are still bumped weekly. But it is a 1-year lease-to-own financing program ('60 % Cashback of all Rental Payments', buyout $11,600 on the mixer), the ad text contradicts its own title ($10 in the title vs $15 per day in the body), and the three ads I opened drew only 433-704 views over 13-29 months (about 0.5-1.8/day; captures 40-42). No private demand evidence and no purchase-cost basis for a new entrant, so not carried as an idea."
+    },
+    {
+      "what": "Pressure washers, carpet cleaners, lawn and snow equipment, mobile cleaning services",
+      "why": "'pressure washer' = 14 hits, all consumer units ($30-$300; Ryobi 2300 PSI $300) and no service price or demand evidence (capture 26). Carpet cleaners and lawn/snow equipment were NOT searched: page-load budget went to higher-fit categories. Kijiji Services is tiny (148 ads in the whole Greater Vancouver Area; Cleaners 10, Skilled Trades 17, Moving & Storage 11; capture 14-kj-services-category-tree.txt) and gives almost no competitor pricing."
+    },
+    {
+      "what": "Photo/video studio rental, event photography, wedding and entertainment services",
+      "why": "'photo studio' = 7 hits (none rentals), 'studio rental' = 23 (mostly apartments; one 'Quiet Music & Creative Studio for Rent | Commercial Drive, East' at $200 with unit unclear). Services > Photography & Video = 3 ads, Entertainment = 1, Wedding = 0, Food & Catering = 1 (captures 37, 38, 14-kj-services-category-tree.txt). No usable rates or demand."
+    },
+    {
+      "what": "Using Kijiji results to rank by what 'sells fast'",
+      "why": "Kijiji shows no sold/delisted data. Posted date (activationDate) is usable, but sort order is hijacked by re-bumping dealers and the view counter is a live number that includes my own loads, so only weak signals were possible. Spam observed and excluded: poster 84581084 (duplicate 'CONTACT' ads), toner-buyer duplicates (poster 1023252578)."
+    }
+  ],
+  "blocked_hosts": [
+    "www.craigslist.org",
+    "media.kijiji.ca"
+  ],
+  "queries_run": [
+    "https://vancouver.craigslist.org/robots.txt",
+    "https://vancouver.craigslist.org/search/pha  (301 -> https://www.craigslist.org/search/area/vancouver?cat=pha, blocked)",
+    "https://vancouver.craigslist.org/d/photo-video/search/pha  (301 -> /search/pha -> blocked)",
+    "https://vancouver.craigslist.org/  (301 -> https://www.craigslist.org/area/vancouver, blocked)",
+    "https://www.kijiji.ca/robots.txt",
+    "https://www.kijiji.ca/b-cameras-camcorders/vancouver/c15l1700287  (landed on General Electronics, not used)",
+    "https://www.kijiji.ca/b-vancouver/photo-booth/k0l1700287  (City of Vancouver only, 0 hits; switched to Greater Vancouver Area location l80003)",
+    "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/360-booth/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/inverter-generator/k0l80003",
+    "https://www.kijiji.ca/b-buy-sell/greater-vancouver-area/c10l80003  (category tree)",
+    "https://www.kijiji.ca/b-tool/greater-vancouver-area/generator/k0c110l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/generator-rental/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/honda-eu2200i/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/generator/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/enclosed-trailer/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/cube-van/k0l80003",
+    "https://www.kijiji.ca/b-services/greater-vancouver-area/c72l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/c103l80003",
+    "https://www.kijiji.ca/b-buy-sell/greater-vancouver-area/rental/k0c10l80003",
+    "https://www.kijiji.ca/b-services/greater-vancouver-area/rentals/k0c72l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/wanted/k0c103l80003",
+    "https://www.kijiji.ca/b-buy-sell/greater-vancouver-area/looking-for/k0c10l80003",
+    "https://www.kijiji.ca/b-business-industrial/greater-vancouver-area/c29659003l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/photobooth/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/projector/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/aputure/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/pa-system/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/pressure-washer/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/popcorn-machine/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/c-stand/k0l80003",
+    "https://www.kijiji.ca/b-buy-sell/greater-vancouver-area/rent/k0c10l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/cine/k0c103l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/tripod/k0c103l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/video-light/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/trailer-for-rent/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/photo-studio/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/studio-rental/k0l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/page-3/c103l80003",
+    "https://www.kijiji.ca/b-camera-camcorder-lens/greater-vancouver-area/page-8/c103l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/booth/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/party-rentals/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/side-hustle/k0l80003",
+    "https://www.kijiji.ca/b-greater-vancouver-area/turnkey/k0l80003",
+    "https://www.kijiji.ca/b-entertainment/greater-vancouver-area/c165l80003",
+    "https://www.kijiji.ca/b-photography-video/greater-vancouver-area/c168l80003",
+    "--- individual ad pages below (Playwright: text + screenshot; the 360 booth, vending Nayax and speakers-for-rent pages were loaded a second time for a full-page screenshot) ---",
+    "https://www.kijiji.ca/v-video-tv-accessories/vancouver/epson-powerlite-1716-projector/1746646516",
+    "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+    "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/used-ice-machines-rent-to-own-10-per-day-x-1-year-rental/1698959148",
+    "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+    "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/hobart-hl300-30-qt-planetary-mixer-1-year-rental-21-per-day/1698852667",
+    "https://www.kijiji.ca/v-buy-sell-other/vancouver/large-vending-machine-with-nayax-new-with-2-spare-motors/1747487995",
+    "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+    "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746591002",
+    "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+    "https://www.kijiji.ca/v-buy-sell-other/vancouver/pactrentals-vancouver:-rental-marketplace-and-sourcing-service/1747457725",
+    "https://www.kijiji.ca/v-pro-audio-recording/burnaby-new-westminster/yorkville-complete-pa-monitor-system-mp8d-mixer-3-speakers/1745745381",
+    "https://www.kijiji.ca/v-home-outdoor-other/delta-surrey-langley/generator/1746727481",
+    "https://www.kijiji.ca/v-video-tv-accessories/vancouver/skyline-portable-projector-screen/1746646471"
+  ],
+  "notes": "ACCESS: Craigslist gave no data (see dead_ends). Kijiji: about 65 page loads in total (54 saved text captures + category-tree pages + 3 full-page screenshot reloads), one request at a time, 2-3 s apart, path-only URLs (no query strings); every fetched URL was run through robots_ok.py against the saved Kijiji robots.txt: all ALLOW. Search pages by curl; ad pages by Playwright (from capture 40 onward every non-kijiji.ca request was aborted). LOCATION CODE: l80003 = Greater Vancouver Area (l1700287 = City of Vancouver only; 'photo booth' = 0 hits there, 1 hit metro-wide). CAPTURE FORMAT: search-page .txt files are generated by scripts/kj_search.py from the listing data embedded in the page (title, price, posted date, location, description snippet), with a footer restating the page's own title and result-count text; the raw .html is saved next to each. Ad-page .txt files hold the embedded listing data (including posted date and view counter) followed by document.body.innerText; every evidence quote comes from the visible description/price text. All quotes were machine-checked against their capture files (scripts/check_quotes.py; whitespace/case-insensitive). I deliberately left seller names, phone numbers and emails out of findings.json (they exist in raw captures). SIGNALS USED: (1) age on page = activationDate, because sortingDate is bumped; (2) the ad's view counter, which is live and includes my own loads (1-4 per ad). Views per day since posting (approx., my loads included): Nayax vending $5,800 ~10; 360 booth $3,000 ~6; PA $375 ~5; speakers-for-rent ~4.5; projector $250 ~4.2; screen $75 ~3.7; PactRentals ~4; generator $400 ~3.9; Apex dealer machine $4,999 ~2.2 over 287 days; dealer rent-to-own ads 0.5-1.8. Ordinary used items draw 4-6/day, so views do not separate winners. HONEST SUMMARY: none of the three ideas has captured revenue evidence from this source; all revenue figures are marked ASSUMPTION and should be cross-checked against other scouts (Koerner episodes for booths and vending; business-for-sale scout for operating cash flow). CL-01 and CL-02 fit the user's edge best (score 4) but are low confidence; CL-03 is the weakest fit (2) and is included only because machine prices, site-acquisition cost and the 'No Location' quitter story are real captured data. Kijiji GVA volumes (capture 07-kj-buysell-category-tree.txt): Buy & Sell 25,325 ads; Cameras 484; Audio 231; TVs & Video 104; Business & Industrial 177; Tools 502; Musical Instruments 257. Event-rental, photo-booth and party-rental advertisers are essentially absent from Kijiji. BLOCKED HOSTS: www.craigslist.org is the 301 target of every vancouver.craigslist.org page I requested (proxy HTTP 403). media.kijiji.ca (ad photos) was refused by the proxy in my first Playwright run, so the early screenshots show alt text instead of photos. OTHER SCOUTS: the Kijiji 'Industrial Kitchen Supplies' rent-to-own dealer may interest whoever covers food-service ideas; the two small businesses for sale named in dead_ends are for the business-for-sale scout; 'Concession Trailers food truck trailer Airstream trailer 11.5ft' $24,900 (124 days, Coquitlam, capture 48) is over budget."
+}

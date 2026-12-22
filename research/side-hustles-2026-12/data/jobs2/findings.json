@@ -1,0 +1,927 @@
+{
+  "source": "Indeed (Indeed connector: mcp__Indeed__search_jobs / get_job_details), Metro Vancouver, 2026-12-22 re-run (scout JB)",
+  "scouted_at": "2026-12-22T04:33Z",
+  "ideas": [
+    {
+      "id": "JB-01",
+      "title": "Rental prep and turnaround crew: overflow warehouse / yard labour for lighting, AV, event and equipment rental houses",
+      "one_liner": "Sell trained, flexible hourly labour to rental businesses: pull-and-prep orders against pull sheets, inspect and check returns for damage, test, clean and de-prep, stage for the next rental, and run local cargo-van deliveries, so they can cover peaks and gaps without a hire.",
+      "how_it_makes_money": "Hourly (or per-order) billing to rental businesses that already advertise staff for these tasks. Between Nov 23 and Nov 27, 2026, three different Metro Vancouver rental employers posted prep / turnaround roles: Luma Sphere Lighting (Burnaby; about 20 h/week plus on-call; $22-28/h), Cooper Equipment Rentals (Surrey; yard coordinator; $21-24/h) and Red Rentals (Surrey; warehouse associate and driver; $19-24/h). A fourth rental employer (confidential, Burnaby, Nov 16) wanted a senior rental specialist / dispatcher (details not fetched). Recurring if one or two houses sign a standing weekly block; otherwise one-off peak cover. Per hour the contractor is dearer than the hire, so the pitch is flexibility (surge cover, no payroll or WorkSafeBC overhead), not a lower hourly rate.",
+      "revenue_estimate": {
+        "monthly_low": 2500,
+        "monthly_high": 7800,
+        "basis": "Hire-cost benchmarks from captures: $22-28/h (Luma Sphere, capture 11), $21-24/h (Cooper, capture 40), $19-24/h (Red Rentals, capture 10). ASSUMPTION: contract rate of $38-45/h (about 1.4-2x the advertised wages, to cover payroll burden, supervision, insurance and idle time); not validated against any captured price. ASSUMPTION: 15-40 billable hours/week across 1-3 client houses (Luma Sphere's own posting is 16-24 h/week per capture 11). Low = 15 h x 4.33 weeks x $38 = $2,468 (rounded to 2,500). High = 40 h x 4.33 x $45 = $7,794 (rounded to 7,800)."
+      },
+      "startup_cost_cad": {
+        "low": 2000,
+        "high": 4800,
+        "line_items": [
+          {
+            "item": "General liability plus bailee / care-custody-control cover for other people's gear (first year)",
+            "cad": "1200-2500",
+            "source": "ASSUMPTION: not sourced from any capture; get quotes"
+          },
+          {
+            "item": "Business licence(s) and WorkSafeBC registration if helpers are hired",
+            "cad": "200-600",
+            "source": "ASSUMPTION: not sourced from any capture"
+          },
+          {
+            "item": "Handheld barcode scanner, label printer, rental-software seat or spreadsheet set-up",
+            "cad": "300-1000",
+            "source": "ASSUMPTION: not sourced from any capture (capture 11 says the employer wants spreadsheet / rental-software skills)"
+          },
+          {
+            "item": "Test and repair kit (multimeter, cable tester, spare lamps / fuses / connectors)",
+            "cad": "300-700",
+            "source": "ASSUMPTION: not sourced; capture 11 lists lamp and fuse swaps, connector and cable repairs as duties"
+          },
+          {
+            "item": "Cargo-van rental by the day",
+            "cad": "0 (pass-through to client)",
+            "source": "ASSUMPTION: capture 11 shows the client expects the worker to 'drive rental trucks and cargo vans' - the client's own or rented vans"
+          }
+        ],
+        "basis": "Sum of the line-item ranges: low 1200+200+300+300 = 2,000; high 2500+600+1000+700 = 4,800. No vehicle purchase assumed (client vans / day rentals). The user already runs a rental warehouse, so real marginal cost may be lower. Every number is an unsourced ASSUMPTION; only the wages are captured."
+      },
+      "why_boring_local_cashflow": "Back-of-house prep, check-in, inspection and testing are invoice-driven, repeat tasks tied to the show and rental calendar; no inventory purchase and no marketing hype. Cash comes from weekly or monthly labour invoices.",
+      "metro_vancouver_relevance": "Luma Sphere's warehouse is in Burnaby, Red Rentals is at Port Kells (Surrey) and Cooper's yard is at 132nd St in Surrey (captures 10, 11, 40); the unnamed fourth employer is in Burnaby (capture 39). Delivery runs are 'around the Lower Mainland' per capture 11.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "It is exactly the ops muscle the user already has (prep, check-in/out, damage inspection, testing, van delivery) but sold to other rental houses rather than as a new gear-rental business. Not a 5 because it does not use the used-gear brokerage, film-crew network or equipment valuation."
+      },
+      "evidence": [
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Pull, prep and pack lighting fixtures, cable, truss and accessories for upcoming shows",
+          "what_it_shows": "Demand: a boutique lighting rental house advertises show-prep labour (pull, prep, pack).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Warehouse & Operations Assistant, Luma Sphere Lighting Design & Management, Burnaby, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Receive orders back from shows and rentals, and check them in against what went out",
+          "what_it_shows": "Demand: check-in against what went out - the same return routine as a camera rental house.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Luma Sphere, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Keep our rental system up to date: check-outs, returns, inventory counts and damage notes",
+          "what_it_shows": "Demand: rental-system admin (check-outs, returns, counts, damage notes).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Luma Sphere, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Part-time, 20 hours/week, Monday to Friday, roughly 9:30am to 1:30pm, plus additional on-call work as shows require",
+          "what_it_shows": "Demand is fractional: the employer needs about half a job plus on-call peaks - the kind of need a contractor could fill instead of a hire.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Luma Sphere, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Pay: $22.00-$28.00 per hour",
+          "what_it_shows": "Cost side: the hire a contractor would be flexing around ($22-28/h).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Luma Sphere, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa6h7tqfgd2n",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/11-details-JOBSEARCH_169-luma-sphere-lighting.txt",
+          "screenshot": null,
+          "quote": "Expected hours: 16.0 – 24.0 per week",
+          "what_it_shows": "Volume of one client house: 16-24 h/week (used in the revenue formula).",
+          "kind": "revenue",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_169') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Luma Sphere, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aad44y66mkmy",
+          "retrieved_at": "2026-12-22T04:31Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt",
+          "screenshot": null,
+          "quote": "Inspect equipment as it is returned to the yard, identify and report visible damage or maintenance concerns, and complete service tags as required.",
+          "what_it_shows": "Demand at a second, different rental employer (Cooper Equipment Rentals): return inspection with damage reporting.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_248') (id from search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA')) -> Yard Coordinator, Cooper Equipment Rentals, Surrey, posted November 26, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aad44y66mkmy",
+          "retrieved_at": "2026-12-22T04:31Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt",
+          "screenshot": null,
+          "quote": "Wash, dry, and detail rental equipment using pressure washers, vacuums, and appropriate cleaning products.",
+          "what_it_shows": "Demand: the clean-and-detail step of turnaround (Cooper).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_248') (id from search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA')) -> Cooper Equipment Rentals, posted November 26, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aad44y66mkmy",
+          "retrieved_at": "2026-12-22T04:31Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt",
+          "screenshot": null,
+          "quote": "$21.00 - $24.00 per hour",
+          "what_it_shows": "Cost side at Cooper ($21-24/h).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_248') (id from search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA')) -> Cooper Equipment Rentals, posted November 26, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa8rf9zt764j",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/10-details-JOBSEARCH_168-red-rentals.txt",
+          "screenshot": null,
+          "quote": "Inspecting inventory, including equipment returning from site, for damage and faults.",
+          "what_it_shows": "Demand at a third rental employer (Red Rentals): return inspection for damage and faults.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_168') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Warehouse Associate/Class 5 Delivery Driver - Dayshift M-F, Red Rentals, Surrey, posted November 27, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa8rf9zt764j",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/10-details-JOBSEARCH_168-red-rentals.txt",
+          "screenshot": null,
+          "quote": "Pay: $19.00-$24.00 per hour",
+          "what_it_shows": "Cost side at Red Rentals ($19-24/h).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_168') (id from search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA')) -> Red Rentals, posted November 27, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aad6hzjdzqkh",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/09-search-rental-delivery-driver-warehouse.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Warehouse & Operations Assistant **Job Id:** JOBSEARCH_169 **Company:** Luma Sphere Lighting Design & Management **Location:** Burnaby, BC **Posted on:** November 23, 2026",
+          "what_it_shows": "Search listing showing the Luma Sphere posting with employer, location and posted date (reproducible).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA') -> Warehouse & Operations Assistant, Luma Sphere, Burnaby, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aac989prrthn",
+          "retrieved_at": "2026-12-22T04:30Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/39-search-equipment-rental-surrey.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Yard Coordinator **Job Id:** JOBSEARCH_248 **Company:** Cooper Equipment Rentals **Location:** Surrey, BC **Posted on:** November 26, 2026",
+          "what_it_shows": "Search listing for the Cooper posting (distinct employer 2).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA') -> Yard Coordinator, Cooper Equipment Rentals, Surrey, posted November 26, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aadbwtvrd7sb",
+          "retrieved_at": "2026-12-22T04:15Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/09-search-rental-delivery-driver-warehouse.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Warehouse Associate/Class 5 Delivery Driver - Dayshift M-F **Job Id:** JOBSEARCH_168 **Company:** Red Rentals **Location:** Surrey, BC **Posted on:** November 27, 2026",
+          "what_it_shows": "Search listing for the Red Rentals posting (distinct employer 3).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA') -> Warehouse Associate/Class 5 Delivery Driver, Red Rentals, Surrey, posted November 27, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aamr2gglbkgr",
+          "retrieved_at": "2026-12-22T04:30Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/39-search-equipment-rental-surrey.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Senior Equipment Rental Specialist/Dispatcher **Job Id:** JOBSEARCH_251 **Company:** Confidential **Location:** Burnaby, BC **Posted on:** November 16, 2026",
+          "what_it_shows": "A fourth rental employer hiring rental operations staff (details not fetched, so not counted as the same task).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA') -> Senior Equipment Rental Specialist/Dispatcher, Confidential, Burnaby, posted November 16, 2026"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory, not captured): municipal business licence in each city; commercial general liability plus bailee / care-custody-control cover for third-party gear (rental houses will likely ask for a certificate); WorkSafeBC account if helpers are hired; a Class 5 licence covers cargo vans (captures 10 and 40 ask for a Class 5 licence).",
+      "risks": "Outsourcing is not shown: all four postings are for employees, and two of the three (Cooper, Red Rentals) are construction-equipment rental yards large enough to keep their own staff - only Luma Sphere is a small boutique house of the kind most likely to buy flexible labour. Only 3 rental employers show tasks in detail, all posted within five days of each other, and searches such as 'film equipment rental' and 'rental warehouse assistant' returned just Luma Sphere again (captures 05, 13), so 'keeps hiring' is not proven. At $38-45/h the contractor is dearer per hour than a $22-28/h hire; it only wins on flexibility or when the need is under about half a job. Third-party gear liability is real. Calling 5-10 small rental houses would validate this faster than any job board.",
+      "confidence": "medium"
+    },
+    {
+      "id": "JB-02",
+      "title": "Low-voltage, IP-camera and boardroom-AV installs: one-person subcontractor to Lower Mainland integrators, plus small commercial clients",
+      "one_liner": "Install and service IP security cameras, structured cabling and boardroom AV (displays, mounts, video bars, audio) for small offices, shops and stratas, and take overflow installs from the integrators who keep advertising for technicians.",
+      "how_it_makes_money": "Hourly or per-drop / per-camera billing to (a) low-voltage and security integrators and electrical contractors short of installers (they advertise technicians at $20-30/h junior to $34-42/h senior) and (b) small commercial and strata clients who need cameras or boardroom AV installed or serviced. One-off installs plus recurring service calls, adds and moves. ASSUMPTION: a subcontractor bills roughly 1.5-2x the wage employers advertise because he or she carries own tools, vehicle, insurance and non-billable time.",
+      "revenue_estimate": {
+        "monthly_low": 3300,
+        "monthly_high": 8000,
+        "basis": "Wages quoted in captures: $22-26/h (Secure Defence, capture 17), $20-30/h (Baudcom, capture 24), $34-42/h senior low-voltage lead (NDS Integration, capture 38; mid-point $38). ASSUMPTION: billing rate $55-80/h (about 1.4-2.1x the $38 senior mid-point; not validated against any captured price list). ASSUMPTION: 60-100 billable hours/month while building the book. Low = 60 h x $55 = $3,300. High = 100 h x $80 = $8,000."
+      },
+      "startup_cost_cad": {
+        "low": 2900,
+        "high": 8500,
+        "line_items": [
+          {
+            "item": "Hand tools and test gear (crimpers, punch-down, cable tester, fish rods, drill, ladders)",
+            "cad": "1200-2500",
+            "source": "ASSUMPTION on price; capture 24 shows techs are expected to bring 'Your own hand tools'"
+          },
+          {
+            "item": "PoE tester, commissioning laptop, demo IP camera / NVR",
+            "cad": "500-1500",
+            "source": "ASSUMPTION: not sourced from any capture"
+          },
+          {
+            "item": "Commercial general liability insurance (first year)",
+            "cad": "900-2000",
+            "source": "ASSUMPTION: not sourced from any capture"
+          },
+          {
+            "item": "Vehicle",
+            "cad": "0 (owner's existing vehicle)",
+            "source": "ASSUMPTION: capture 24 requires 'your own reliable vehicle'; buying a van would break the $10k budget"
+          },
+          {
+            "item": "Certification / training / BC security worker licence for the CCTV part (e.g. BICSI or manufacturer course)",
+            "cad": "0-1500",
+            "source": "ASSUMPTION on price; capture 24 lists 'BICSI, Corning, Panduit or similar certifications are an asset'; capture 38 names a BC security worker licence (CCTV or alarm installer)"
+          },
+          {
+            "item": "Business licence(s), website, cards",
+            "cad": "300-1000",
+            "source": "ASSUMPTION: not sourced from any capture"
+          }
+        ],
+        "basis": "Sum of the line-item ranges: low 1200+500+900+0+0+300 = 2,900; high 2500+1500+2000+0+1500+1000 = 8,500. Only the requirement to bring own tools and vehicle and the existence of the security worker licence are captured; every price is an unsourced ASSUMPTION."
+      },
+      "why_boring_local_cashflow": "Commercial cabling, camera and AV installs are invoice-driven B2B work with repeat service calls, adds and moves; the demand signal is plain job ads from at least 7 different companies, no hype.",
+      "metro_vancouver_relevance": "The employers are in Vancouver, Richmond, Surrey and Langley (captures 16, 23, 24); NDS says its technician work is local ('No out-of-town travel') on Lower Mainland projects (capture 38).",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Camera and AV gear handling, cabling, rigging, testing and checking equipment specs carry over from a rental house, and boardroom AV is close to AV rental. It is a trade service with different customers (offices, integrators) rather than rental or resale, so it is not higher."
+      },
+      "evidence": [
+        {
+          "url": "https://to.indeed.com/aaq424shpqyr",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Camera Equipment Service and Installation Technician **Job Id:** JOBSEARCH_181 **Company:** Secure Defence Corporation **Location:** Richmond, BC **Posted on:** December 08, 2026",
+          "what_it_shows": "Demand: employer 1 of 6 in one search - a camera install/service technician.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Camera Equipment Service and Installation Technician, Secure Defence Corporation, Richmond, posted December 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa4bzv9tkrmf",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Security Systems Technician (3+ years experience) **Job Id:** JOBSEARCH_180 **Company:** Phantom Security **Location:** Surrey, BC **Posted on:** October 16, 2026",
+          "what_it_shows": "Demand: employer 2 (different company and city, 7 weeks earlier).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Security Systems Technician (3+ years experience), Phantom Security, Surrey, posted October 16, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aahhqvvsslxs",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Security Installation & Service Technician **Job Id:** JOBSEARCH_179 **Company:** CBA Electrical & Security Systems Ltd. **Location:** Vancouver, BC **Posted on:** September 29, 2026",
+          "what_it_shows": "Demand: employer 3.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Security Installation & Service Technician, CBA Electrical & Security Systems Ltd., Vancouver, posted September 29, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aadspmywg7jx",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Telecom & Security Technician - TELUS Telecom Installer Team **Job Id:** JOBSEARCH_177 **Company:** Canadian Network Installations **Location:** Vancouver, BC **Posted on:** December 15, 2026",
+          "what_it_shows": "Demand: employer 4.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Telecom & Security Technician - TELUS Telecom Installer Team, Canadian Network Installations, Vancouver, posted December 15, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aabhydrhry44",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Senior Low Voltage Technician (Security & Structured Cabling) – NDS Integration (Surrey, BC) **Job Id:** JOBSEARCH_182 **Company:** NDS Integration **Location:** Surrey, BC **Posted on:** December 02, 2026",
+          "what_it_shows": "Demand: employer 5 (security and structured cabling).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Senior Low Voltage Technician (Security & Structured Cabling) - NDS Integration (Surrey, BC), NDS Integration, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaxf2mbqgqfs",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/16-search-security-camera-installer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Low-Voltage Installer / Technician (Access Control and Cameras) **Job Id:** JOBSEARCH_178 **Company:** WOW Electrical Corporation **Location:** Richmond, BC **Posted on:** April 08, 2026",
+          "what_it_shows": "Demand: employer 6; posted April 2026, so the trade has been advertising across about 8 months (posted dates only; reposts cannot be told apart).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> Low-Voltage Installer / Technician (Access Control and Cameras), WOW Electrical Corporation, Richmond, posted April 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafgt4mt7849",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/24-details-JOBSEARCH_202-baudcom.txt",
+          "screenshot": null,
+          "quote": "Baudcom is a Lower Mainland low-voltage contractor. We do structured cabling, data racks, security cameras and boardroom AV for commercial clients.",
+          "what_it_shows": "Demand: employer 7, a low-voltage contractor selling exactly the camera + boardroom AV + cabling bundle (posted December 08, 2026).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_202') (id from search_jobs(search='camera technician', location='Vancouver, BC', country_code='CA')) -> AV, Structured Cabling & Fibre Optic Technician, Baudcom Communications Ltd., Langley, posted December 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaxfxqdqwgld",
+          "retrieved_at": "2026-12-22T04:30Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/38-details-JOBSEARCH_182-nds-integration.txt",
+          "screenshot": null,
+          "quote": "As we bring more cabling and security work in-house, you'll set the standard for how it's done and help train the junior techs who work with you.",
+          "what_it_shows": "Outsourcing signal and threat: an integrator says it is moving cabling and security work in-house, which implies some is done by others today - but also that the window may close.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_182') (id from search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA')) -> Senior Low Voltage Technician (Security & Structured Cabling), NDS Integration, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa4m82bs2cmh",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/17-details-JOBSEARCH_181-secure-defence-cctv.txt",
+          "screenshot": null,
+          "quote": "Pay: $22.00-$26.00 per hour",
+          "what_it_shows": "Cost side: hourly wage for a camera install technician.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_181') (id from search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA')) -> Camera Equipment Service and Installation Technician, Secure Defence Corporation, Richmond, posted December 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafgt4mt7849",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/24-details-JOBSEARCH_202-baudcom.txt",
+          "screenshot": null,
+          "quote": "Pay: $20.00-$30.00 per hour",
+          "what_it_shows": "Cost side: wage range for the camera + AV + cabling technician.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_202') (id from search_jobs(search='camera technician', location='Vancouver, BC', country_code='CA')) -> Baudcom Communications Ltd., Langley, posted December 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaxfxqdqwgld",
+          "retrieved_at": "2026-12-22T04:30Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/38-details-JOBSEARCH_182-nds-integration.txt",
+          "screenshot": null,
+          "quote": "Pay: $34.00-$42.00 per hour",
+          "what_it_shows": "Cost side: wage for a senior lead who installs cameras, access control and cabling (basis for the billing-rate assumption).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_182') (id from search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA')) -> Senior Low Voltage Technician (Security & Structured Cabling), NDS Integration, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafgt4mt7849",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/24-details-JOBSEARCH_202-baudcom.txt",
+          "screenshot": null,
+          "quote": "Your own hand tools, plus the ability to work at heights and lift 50 lb",
+          "what_it_shows": "Cost side: install techs bring their own hand tools (and, per the same posting, their own vehicle), so the startup kit is worker-supplied.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_202') (id from search_jobs(search='camera technician', location='Vancouver, BC', country_code='CA')) -> Baudcom Communications Ltd., Langley, posted December 08, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaxfxqdqwgld",
+          "retrieved_at": "2026-12-22T04:30Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/38-details-JOBSEARCH_182-nds-integration.txt",
+          "screenshot": null,
+          "quote": "BC security worker licence (CCTV or alarm installer), or able to get one",
+          "what_it_shows": "Licensing: BC requires a security worker licence for CCTV / alarm installation, named in the employer's own requirements.",
+          "kind": "other",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_182') (id from search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA')) -> Senior Low Voltage Technician (Security & Structured Cabling), NDS Integration, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaycz7ktbx6q",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/37-search-security-camera-installer-jobtype-contract.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Camera Equipment Service and Installation Technician **Job Id:** JOBSEARCH_240 **Company:** Secure Defence Corporation **Location:** Richmond, BC **Posted on:** December 08, 2026 **Job Type:** Permanent",
+          "what_it_shows": "Limit: a search with the job_type filter set to 'contract' still returned only Permanent postings (all 3 results), so no contract-type install work was found.",
+          "kind": "other",
+          "reproduce": "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA', job_type='contract') -> Camera Equipment Service and Installation Technician, Secure Defence Corporation, Richmond, posted December 08, 2026 (1 of 3 results, all Permanent)"
+        }
+      ],
+      "licensing_insurance_notes": "PARTLY VERIFIED: NDS Integration's posting requires a 'BC security worker licence (CCTV or alarm installer)' (capture 38), so the CCTV / alarm part of this work needs that licence; how a one-person business gets it, what it costs and whether a security business licence is also needed is UNVERIFIED (from memory, not captured) - check with BC's security licensing office. Anything touching mains power needs a licensed electrical contractor (UNVERIFIED). Municipal business licences and commercial general liability insurance are normally demanded by integrators and general contractors (UNVERIFIED). Secure Defence's posting (capture 17) mentions 'a Low-Voltage/Alarm Installer License where required by state/local law'.",
+      "risks": "These are employee jobs, not subcontract jobs: the contract-type search (capture 37) found nothing, and NDS says it is bringing cabling and security work in-house. The licence requirement could block the camera part until obtained. Hourly wages are not what clients pay, so revenue is an assumption. The Secure Defence posting reads like boilerplate (it cites OSHA and 'state' law), so treat its detail cautiously. 'Keeps hiring' is shown only by the spread of posted dates (April to December 2026) across 7 firms in one snapshot.",
+      "confidence": "medium"
+    },
+    {
+      "id": "JB-03",
+      "title": "Mobile wash-and-prep for small rental fleets, dealer lots and commercial fleets (on-site, per vehicle)",
+      "one_liner": "Drive to a small fleet's yard (car, van or RV rental, dealer lot, commercial vehicles) and do the between-rental or pre-sale wash, interior clean, inspection and staging, so the fleet does not carry a full-time detailer.",
+      "how_it_makes_money": "Per-vehicle or per-hour billing to small fleets that need turnaround prep: independent car / van / RV rental operators, small dealerships, commercial fleets. Recurring if a fleet signs a weekly visit. Enterprise Mobility posts the prep task in-house ($20/h, full-time); a Surrey fleet-wash provider hires 8 h/week at $20/h to wash commercial vehicles at job sites; a Surrey dealer's lot attendant shuttles cars to outside detailing shops.",
+      "revenue_estimate": {
+        "monthly_low": 2900,
+        "monthly_high": 8400,
+        "basis": "Wage benchmarks from captures: $20/h (Enterprise, capture 36), $19-22/h (Platinum Motorcars, capture 15), $20/h for 8 h/week (DYR Autocare, capture 35). ASSUMPTION: billing rate $45-65 per on-site hour (about 2.3-3x those wages; not validated). ASSUMPTION: 15-30 billable hours/week. Low = 15 h x 4.33 x $45 = $2,923. High = 30 h x 4.33 x $65 = $8,444."
+      },
+      "startup_cost_cad": {
+        "low": 3700,
+        "high": 9300,
+        "line_items": [
+          {
+            "item": "Pressure washer, hoses, foam cannon, surface cleaner",
+            "cad": "800-2000",
+            "source": "ASSUMPTION: not sourced; capture 35 says the job involves operating 'pressure washers, hoses and professional cleaning equipment'"
+          },
+          {
+            "item": "Wet/dry vacs, carpet extractor, steamer",
+            "cad": "500-1500",
+            "source": "ASSUMPTION: not sourced; capture 36 lists carpet shampoo machines and air purifiers for odours"
+          },
+          {
+            "item": "Water tank, pump and generator for mobile operation",
+            "cad": "600-1800",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Chemicals, microfibres, consumables",
+            "cad": "300-700",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Insurance incl. garage-keepers / care-custody-control for customers' vehicles (first year)",
+            "cad": "1200-2500",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Business licence, marketing, invoicing software",
+            "cad": "300-800",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Vehicle / trailer",
+            "cad": "0 (owner's existing vehicle)",
+            "source": "ASSUMPTION: capture 35 requires 'Reliable transportation to designated job sites'; a van purchase would break the budget"
+          }
+        ],
+        "basis": "Sum of the line-item ranges: low 800+500+600+300+1200+300 = 3,700; high 2000+1500+1800+700+2500+800 = 9,300. No vehicle purchase included; every price is an unsourced ASSUMPTION."
+      },
+      "why_boring_local_cashflow": "Repeat B2B wash-and-prep visits to the same yards; invoice-driven; the task is a standard in-house job at rental fleets (Enterprise lists wash, inspect, check fluids, reset settings, stage), so it is easy to describe and price.",
+      "metro_vancouver_relevance": "Postings in Richmond, Surrey, Vancouver and North Vancouver (captures 14, 33); Delta has Canadream RV Rentals hiring an RV technician (capture 01).",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Turnaround prep for rentals (clean, inspect, stage, reset between customers) is the same ops muscle as gear prep and check-in, sold to vehicle fleets instead of equipment houses. Customers and equipment are different."
+      },
+      "evidence": [
+        {
+          "url": "https://to.indeed.com/aas7ltb4wzd2",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/36-details-JOBSEARCH_172-enterprise-mobility-detailer.txt",
+          "screenshot": null,
+          "quote": "You will be responsible for washing, cleaning, sanitizing, inspecting, and preparing a variety of vehicles, ensuring they meet our high cleanliness and safety standards for customer rentals.",
+          "what_it_shows": "Demand: the rental-fleet prep task, advertised in-house by a national rental brand (Enterprise would not outsource; small fleets are the target).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_172') (id from search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA')) -> Automotive Detailer - Car Washer - Richmond, Enterprise Mobility, Richmond, posted December 09, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aas7ltb4wzd2",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/36-details-JOBSEARCH_172-enterprise-mobility-detailer.txt",
+          "screenshot": null,
+          "quote": "This position pays $20.00 / hour",
+          "what_it_shows": "Cost side: in-house wage for rental-fleet prep ($20/h, full-time).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_172') (id from search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA')) -> Enterprise Mobility, Richmond, posted December 09, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa9jrwyw6jcn",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/15-details-JOBSEARCH_174-platinum-motorcars.txt",
+          "screenshot": null,
+          "quote": "Transport vehicles to and from mechanic and detailing shops",
+          "what_it_shows": "Demand: a dealer already sends cars out to detailing shops and pays a lot attendant to shuttle them - the outsourcing signal for on-site detailing.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_174') (id from search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA')) -> Auto Detailer / Lot Attendant, Platinum Motorcars, Surrey, posted December 17, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aa9jrwyw6jcn",
+          "retrieved_at": "2026-12-22T04:17Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/15-details-JOBSEARCH_174-platinum-motorcars.txt",
+          "screenshot": null,
+          "quote": "Pay: $19.00-$22.00 per hour",
+          "what_it_shows": "Cost side: dealer lot attendant / detailer wage.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_174') (id from search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA')) -> Platinum Motorcars, Surrey, posted December 17, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafkr7nrt9b9",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/35-details-JOBSEARCH_238-dyr-autocare-fleet-wash.txt",
+          "screenshot": null,
+          "quote": "Wash and clean fleet vehicles, including exterior surfaces and accessible areas, using appropriate cleaning methods.",
+          "what_it_shows": "Demand / competition: a Surrey provider hires technicians to wash commercial fleet vehicles.",
+          "kind": "competition",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_238') (id from search_jobs(search='pressure washing', location='Surrey, BC', country_code='CA')) -> Commercial Fleet Wash Technician, DYR Autocare, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafkr7nrt9b9",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/35-details-JOBSEARCH_238-dyr-autocare-fleet-wash.txt",
+          "screenshot": null,
+          "quote": "Pay: $20.00 per hour",
+          "what_it_shows": "Cost side: fleet-wash technician wage.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_238') (id from search_jobs(search='pressure washing', location='Surrey, BC', country_code='CA')) -> DYR Autocare, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafkr7nrt9b9",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/35-details-JOBSEARCH_238-dyr-autocare-fleet-wash.txt",
+          "screenshot": null,
+          "quote": "Expected hours: 8.0 per week",
+          "what_it_shows": "Scale: the provider's fleet-wash job is only 8 h/week, i.e. fleet washing is site-by-site part-time work, a fit for a solo operator.",
+          "kind": "revenue",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_238') (id from search_jobs(search='pressure washing', location='Surrey, BC', country_code='CA')) -> DYR Autocare, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aafkr7nrt9b9",
+          "retrieved_at": "2026-12-22T04:29Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/35-details-JOBSEARCH_238-dyr-autocare-fleet-wash.txt",
+          "screenshot": null,
+          "quote": "Reliable transportation to designated job sites.",
+          "what_it_shows": "Cost side: the worker supplies the vehicle and travels to the fleet's site (mobile model).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_238') (id from search_jobs(search='pressure washing', location='Surrey, BC', country_code='CA')) -> DYR Autocare, Surrey, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaf6dm4wyv94",
+          "retrieved_at": "2026-12-22T04:16Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/14-search-auto-detailer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Automotive Detailer - Car Washer - Richmond **Job Id:** JOBSEARCH_172 **Company:** Enterprise Mobility **Location:** Richmond, BC **Posted on:** December 09, 2026",
+          "what_it_shows": "Listing: rental-fleet employer (in-house detailer).",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> Automotive Detailer - Car Washer - Richmond, Enterprise Mobility, Richmond, posted December 09, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aadjkxp7nmqk",
+          "retrieved_at": "2026-12-22T04:16Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/14-search-auto-detailer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Auto Detailer / Lot Attendant **Job Id:** JOBSEARCH_174 **Company:** Platinum Motorcars **Location:** Surrey, BC **Posted on:** December 17, 2026",
+          "what_it_shows": "Listing: dealer employer.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> Auto Detailer / Lot Attendant, Platinum Motorcars, Surrey, posted December 17, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aasgxxz74mhc",
+          "retrieved_at": "2026-12-22T04:16Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/14-search-auto-detailer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Car Automotive Detailer **Job Id:** JOBSEARCH_173 **Company:** VK Auto Detailing **Location:** Richmond, BC **Posted on:** December 02, 2026",
+          "what_it_shows": "Competition: a detailing shop hiring (market is served by established shops).",
+          "kind": "competition",
+          "reproduce": "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> Car Automotive Detailer, VK Auto Detailing, Richmond, posted December 02, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aah4hf6wtp2q",
+          "retrieved_at": "2026-12-22T04:16Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/14-search-auto-detailer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Auto Detailer **Job Id:** JOBSEARCH_175 **Company:** ace car spa **Location:** Vancouver, BC **Posted on:** November 26, 2026",
+          "what_it_shows": "Competition: second detailing shop hiring.",
+          "kind": "competition",
+          "reproduce": "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> Auto Detailer, ace car spa, Vancouver, posted November 26, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aar6qgx96m6h",
+          "retrieved_at": "2026-12-22T04:16Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/14-search-auto-detailer.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Car Detailer **Job Id:** JOBSEARCH_176 **Company:** LS AUTO LAB **Location:** North Vancouver, BC **Posted on:** December 12, 2026",
+          "what_it_shows": "Competition: third detailing shop hiring.",
+          "kind": "competition",
+          "reproduce": "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> Car Detailer, LS AUTO LAB, North Vancouver, posted December 12, 2026"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory, not captured): municipal business licence per city; garage-keepers / care-custody-control insurance for other people's vehicles; check municipal rules on wash-water discharge for mobile washing; a dealer or fleet may require WorkSafeBC clearance and proof of insurance before letting you on its lot.",
+      "risks": "Of the 6 employers shown, 4 are competitors (3 detailing shops, 1 fleet-wash provider) and 1 is a national rental brand that will not outsource; only one dealer line hints that a customer outsources detailing, and nothing shows that small rental fleets would. Low price ceiling (wages $19-22/h). Physically hard, weather-exposed, and the mobile model needs water/power handling. Treat as a lead to test, not a proven gap.",
+      "confidence": "low"
+    },
+    {
+      "id": "JB-04",
+      "title": "Exterior cleaning route: pressure washing, soft wash, gutters and water-fed-pole windows for strata, small commercial and houses (ground and ladder level only)",
+      "one_liner": "One operator with a trailer or van rig does recurring pressure washing, gutter, dryer-vent and window jobs for stratas, small commercial properties and homeowners, staying off high-rise rope work.",
+      "how_it_makes_money": "Per-job or per-visit pricing, sold as annual or twice-yearly contracts to stratas and small commercial properties plus one-off house jobs. Four exterior-cleaning companies were advertising for staff within three weeks of each other, Nov 23 to Dec 15, 2026 (captures 02, 06, 33), which shows the work exists and that firms are short of labour ahead of the spring season (capture 25).",
+      "revenue_estimate": {
+        "monthly_low": 2600,
+        "monthly_high": 8100,
+        "basis": "No customer price was captured, only labour cost: $20-32/h (HydroJet, capture 04), $18.25-35.05/h (Apex Shine, capture 34) and $30-38/h for certified rope-access techs (capture 25). ASSUMPTION: a solo operator can bill $50-75/h of on-site work (about 2x the wage of a hired technician; not validated). ASSUMPTION: 12-25 billable hours/week in season. Low = 12 h x 4.33 x $50 = $2,598. High = 25 h x 4.33 x $75 = $8,119. Seasonal: capture 25 says its crew starts mid to late March, so winter months will be lower."
+      },
+      "startup_cost_cad": {
+        "low": 3400,
+        "high": 9400,
+        "line_items": [
+          {
+            "item": "Gas pressure washer (3500-4000 PSI), hoses, surface cleaner, nozzles",
+            "cad": "800-2500",
+            "source": "ASSUMPTION: not sourced from any capture (the Craigslist scout may price used units)"
+          },
+          {
+            "item": "Soft-wash chemicals, pumps and consumables",
+            "cad": "400-900",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Water-fed pole kit with pure-water filter (windows)",
+            "cad": "600-2000",
+            "source": "ASSUMPTION: not sourced; capture 04 lists 'traditional and water-fed pole systems'"
+          },
+          {
+            "item": "Ladders, PPE, gutter tools",
+            "cad": "300-700",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "General liability insurance (first year)",
+            "cad": "1000-2500",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Licences, marketing, invoicing software",
+            "cad": "300-800",
+            "source": "ASSUMPTION: not sourced"
+          },
+          {
+            "item": "Vehicle / trailer",
+            "cad": "0 (owner's existing vehicle)",
+            "source": "ASSUMPTION: capture 34 requires 'Own reliable vehicle and valid driver's licence'; buying a vehicle would break the budget"
+          }
+        ],
+        "basis": "Sum of the line-item ranges: low 800+400+600+300+1000+0+300 = 3,400; high 2500+900+2000+700+2500+0+800 = 9,400. No vehicle purchase included; every price is an unsourced ASSUMPTION. High-rise rope-access work needs IRATA or SPRAT certification (capture 25) and is excluded."
+      },
+      "why_boring_local_cashflow": "Classic route business: repeat seasonal visits to the same stratas and commercial buildings, paid per job. No hype, and a low skill barrier for ground-level work (HydroJet's posting says 'Previous exterior cleaning or construction experience is an asset but not required').",
+      "metro_vancouver_relevance": "Employers hiring in Burnaby, Richmond, North Vancouver and Vancouver (captures 02, 06, 33); HydroJet says it serves 'residential, commercial, and strata properties throughout Metro Vancouver' (capture 04). Rain and moss on west-coast buildings make this a recurring cleaning need (unverified general knowledge).",
+      "edge_fit": {
+        "score_1_to_5": 2,
+        "why": "Loose: it shares scheduling, vehicle and equipment-maintenance habits and B2B invoicing, but not gear, crews or customers. Included because the demand evidence is strong and it is a pure Koerner-style route model."
+      },
+      "evidence": [
+        {
+          "url": "https://to.indeed.com/aa7x6q7jsncy",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/02-search-pressure-washing.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Exterior Cleaning Technician / Pressure Washer **Job Id:** JOBSEARCH_146 **Company:** HydroJet Pressure Cleaning **Location:** Richmond, BC **Posted on:** November 23, 2026",
+          "what_it_shows": "Demand: firm 1 of 4 hiring exterior cleaners.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA') -> Exterior Cleaning Technician / Pressure Washer, HydroJet Pressure Cleaning, Richmond, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aak7rjhdj22r",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/02-search-pressure-washing.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Rope Access Technician **Job Id:** JOBSEARCH_144 **Company:** Champion Window and Pressure Cleaning **Location:** Burnaby, BC **Posted on:** December 07, 2026",
+          "what_it_shows": "Demand: firm 2.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA') -> Rope Access Technician, Champion Window and Pressure Cleaning, Burnaby, posted December 07, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aan464qrv2g6",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/02-search-pressure-washing.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Rope Access Technician – Exterior Maintenance (2027 Season) **Job Id:** JOBSEARCH_145 **Company:** Out of Reach Window Cleaning Inc. **Location:** North Vancouver, BC **Posted on:** December 15, 2026",
+          "what_it_shows": "Demand: firm 3.",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA') -> Rope Access Technician - Exterior Maintenance (2027 Season), Out of Reach Window Cleaning Inc., North Vancouver, posted December 15, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaj6dblyg7xy",
+          "retrieved_at": "2026-12-22T04:14Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/06-search-window-cleaner.txt",
+          "screenshot": null,
+          "quote": "**Job Title:** Gutter Cleaner/ Window Cleaner technation **Job Id:** JOBSEARCH_162 **Company:** Apex Shine **Location:** Vancouver, BC **Posted on:** December 06, 2026",
+          "what_it_shows": "Demand: firm 4 (gutter and window cleaner), found in a separate search ('window cleaner').",
+          "kind": "demand",
+          "reproduce": "search_jobs(search='window cleaner', location='Vancouver, BC', country_code='CA') -> Gutter Cleaner/ Window Cleaner technation, Apex Shine, Vancouver, posted December 06, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aahhcy7xmkqp",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/04-details-JOBSEARCH_146-hydrojet.txt",
+          "screenshot": null,
+          "quote": "*HydroJet Pressure Cleaning* is a professional exterior cleaning company based in Richmond, BC, serving residential, commercial, and strata properties throughout Metro Vancouver.",
+          "what_it_shows": "Who the customers are: residential, commercial and strata properties across Metro Vancouver.",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_146') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> Exterior Cleaning Technician / Pressure Washer, HydroJet Pressure Cleaning, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aahhcy7xmkqp",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/04-details-JOBSEARCH_146-hydrojet.txt",
+          "screenshot": null,
+          "quote": "Pressure washing driveways, sidewalks, patios, and building exteriors.",
+          "what_it_shows": "The service bundle: pressure washing plus windows, soft washing, gutters, dryer vents (same posting).",
+          "kind": "demand",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_146') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> HydroJet Pressure Cleaning, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aahhcy7xmkqp",
+          "retrieved_at": "2026-12-22T04:13Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/04-details-JOBSEARCH_146-hydrojet.txt",
+          "screenshot": null,
+          "quote": "Pay: $20.00-$32.00 per hour",
+          "what_it_shows": "Cost side: wage for a ground-level exterior cleaner ($20-32/h).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_146') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> HydroJet Pressure Cleaning, posted November 23, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaftr9jszthm",
+          "retrieved_at": "2026-12-22T04:28Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/34-details-JOBSEARCH_162-apex-shine.txt",
+          "screenshot": null,
+          "quote": "Pay: $18.25-$35.05 per hour",
+          "what_it_shows": "Cost side: wage range for a window and gutter cleaner ($18.25-35.05/h).",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_162') (id from search_jobs(search='window cleaner', location='Vancouver, BC', country_code='CA')) -> Gutter Cleaner/ Window Cleaner technation, Apex Shine, Vancouver, posted December 06, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aaftr9jszthm",
+          "retrieved_at": "2026-12-22T04:28Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/34-details-JOBSEARCH_162-apex-shine.txt",
+          "screenshot": null,
+          "quote": "Own reliable vehicle and valid driver's licence.",
+          "what_it_shows": "Cost side: the worker supplies the vehicle, supporting the 'owner's existing vehicle' assumption.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_162') (id from search_jobs(search='window cleaner', location='Vancouver, BC', country_code='CA')) -> Apex Shine, posted December 06, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aat4nsxvqxct",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/25-details-JOBSEARCH_145-out-of-reach-rope-access.txt",
+          "screenshot": null,
+          "quote": "Pay: $30.00-$38.00 per hour",
+          "what_it_shows": "Cost side: certified rope-access technician wage ($30-38/h); the ceiling for high-rise work, which this idea excludes.",
+          "kind": "cost",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_145') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> Rope Access Technician - Exterior Maintenance (2027 Season), Out of Reach Window Cleaning Inc., North Vancouver, posted December 15, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aat4nsxvqxct",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/25-details-JOBSEARCH_145-out-of-reach-rope-access.txt",
+          "screenshot": null,
+          "quote": "work that is expected to begin *mid to late March 2027*, depending on weather and project schedules",
+          "what_it_shows": "Seasonality: firms hire in December for a March start, so winter revenue will be low.",
+          "kind": "other",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_145') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> Out of Reach Window Cleaning Inc., posted December 15, 2026"
+        },
+        {
+          "url": "https://to.indeed.com/aat4nsxvqxct",
+          "retrieved_at": "2026-12-22T04:20Z",
+          "capture_method": "mcp-copied",
+          "capture_file": "jobs2/captures/25-details-JOBSEARCH_145-out-of-reach-rope-access.txt",
+          "screenshot": null,
+          "quote": "Rope access certification (*IRATA or SPRAT*)",
+          "what_it_shows": "Barrier: high-rise work needs rope-access certification, so scope the business to ground and ladder level.",
+          "kind": "other",
+          "reproduce": "get_job_details(job_id='JOBSEARCH_145') (id from search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA')) -> Out of Reach Window Cleaning Inc., posted December 15, 2026"
+        }
+      ],
+      "licensing_insurance_notes": "UNVERIFIED (from memory, not captured): municipal business licence per city; general liability insurance (stratas usually ask for a certificate); WorkSafeBC if employing others; wastewater / runoff rules (no detergent into storm drains) vary by municipality - check each city's bylaw.",
+      "risks": "The postings are from competitors (cleaning companies hiring labour), not from customers - they prove the market and the labour shortage, not that stratas will hire a newcomer. No customer price was captured, so revenue is an assumption. Crowded market with established firms. Strongly seasonal. Ladder and gutter work carries injury risk, and high-rise work is closed without rope-access certification.",
+      "confidence": "medium"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "Fractional venue / hybrid-event AV technician (day-rate) for theatres, schools, churches",
+      "why": "Only one venue shows up: L'Alliance Francaise (AV Technician, posted Dec 15, 2026, $55,000-$60,000/yr, capture 18). 'film equipment rental' (capture 05), 'theatre technician' (capture 27) and 'lighting technician' (capture 29) all returned that same posting again; the other AV-titled postings come from AV / low-voltage firms (Yana Imaginative Audio Video Solutions, NDS Integration - capture 03), which JB-02 covers. One employer is not a pattern. Lead for the user's own rental business: that posting says the venue will 'Arrange rentals for backline, audio equipment, scenery, and lighting within the allocated budget' (capture 18)."
+    },
+    {
+      "what": "Camera / lens technician or prep technician at camera rental houses; product, real-estate and inventory photography services",
+      "why": "'product photographer' (capture 08), 'real estate photographer' (capture 30), 'prep technician rental' (capture 28) and the multi-keyword 'warehouse technician equipment prep lighting grip camera' (capture 12) all returned zero results. No camera-rental employer appeared in any search; the film-rental labour market is not visible in this source."
+    },
+    {
+      "what": "Videographer / video-editor retainers",
+      "why": "Capture 19 returned only 2 postings (a realtor's part-time videographer, a freelance editor); no recurrence."
+    },
+    {
+      "what": "House / office / strata janitorial cleaning",
+      "why": "Capture 06 shows about 8 different cleaning employers, but they are cleaning companies (competitors), pay is not shown, the market is crowded and it has no edge; 'janitor strata building caretaker' returned zero (capture 21). Dropped as saturated."
+    },
+    {
+      "what": "Junk removal",
+      "why": "Capture 07 shows 3 firms (Junk Removal, 505 Ventures / 505-Junk, Otter Broom) but no pay was captured, the 505 postings are from Aug 2022 and Feb 2026, and it needs a truck that would strain the $10k budget; dropped for thin evidence and no edge."
+    },
+    {
+      "what": "Traffic control (e.g. for film location shoots)",
+      "why": "Capture 31 shows only stale postings (Eaglegreen LLP 2022 and 2024, United Traffic Control March 2025, 604 Traffic Control July 2025) and no 2026 ones, so no current-demand evidence."
+    },
+    {
+      "what": "Commercial kitchen exhaust cleaning route",
+      "why": "Only one posting (ClaerOn Laser Corporation, Aug 18, 2023) appears, in three different searches (captures 02, 06, 33); stale and a single employer."
+    },
+    {
+      "what": "Inventory counting / audit service",
+      "why": "'inventory auditor' (capture 26) returned unrelated jobs; no inventory-counting employers in the index."
+    },
+    {
+      "what": "POS / retail hardware field service (BFG Enterprise Services, temporary)",
+      "why": "Capture 32: requires a degree or equivalent, CompTIA A+ and 24/7 rotation; no pay shown; not a startup-able contract service from this evidence."
+    },
+    {
+      "what": "Contract-type install work (security cameras)",
+      "why": "search_jobs with job_type='contract' (capture 37) returned only Permanent postings, so the filter is not strict and no contract-type install work was found."
+    }
+  ],
+  "blocked_hosts": [],
+  "queries_run": [
+    "search_jobs(search='equipment rental technician', location='Vancouver, BC', country_code='CA') -> capture 01",
+    "search_jobs(search='pressure washing', location='Vancouver, BC', country_code='CA') -> capture 02",
+    "search_jobs(search='audio visual technician', location='Vancouver, BC', country_code='CA') -> capture 03",
+    "get_job_details(job_id='JOBSEARCH_146') -> capture 04",
+    "search_jobs(search='film equipment rental', location='Vancouver, BC', country_code='CA') -> capture 05",
+    "search_jobs(search='window cleaner', location='Vancouver, BC', country_code='CA') -> capture 06",
+    "search_jobs(search='junk removal', location='Vancouver, BC', country_code='CA') -> capture 07",
+    "search_jobs(search='product photographer', location='Vancouver, BC', country_code='CA') -> capture 08 (empty)",
+    "search_jobs(search='rental delivery driver warehouse', location='Vancouver, BC', country_code='CA') -> capture 09",
+    "get_job_details(job_id='JOBSEARCH_168') -> capture 10",
+    "get_job_details(job_id='JOBSEARCH_169') -> capture 11",
+    "search_jobs(search='warehouse technician equipment prep lighting grip camera', location='Burnaby, BC', country_code='CA') -> capture 12 (empty)",
+    "search_jobs(search='rental warehouse assistant', location='Vancouver, BC', country_code='CA') -> capture 13",
+    "search_jobs(search='auto detailer', location='Vancouver, BC', country_code='CA') -> capture 14",
+    "get_job_details(job_id='JOBSEARCH_174') -> capture 15",
+    "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA') -> capture 16",
+    "get_job_details(job_id='JOBSEARCH_181') -> capture 17",
+    "get_job_details(job_id='JOBSEARCH_149') -> capture 18",
+    "search_jobs(search='videographer', location='Vancouver, BC', country_code='CA') -> capture 19",
+    "search_jobs(search='rental associate equipment', location='Burnaby, BC', country_code='CA') -> capture 20",
+    "search_jobs(search='janitor strata building caretaker', location='Vancouver, BC', country_code='CA') -> capture 21 (empty)",
+    "search_jobs(search='event rentals crew', location='Vancouver, BC', country_code='CA') -> capture 22",
+    "search_jobs(search='camera technician', location='Vancouver, BC', country_code='CA') -> capture 23",
+    "get_job_details(job_id='JOBSEARCH_202') -> capture 24",
+    "get_job_details(job_id='JOBSEARCH_145') -> capture 25",
+    "search_jobs(search='inventory auditor', location='Vancouver, BC', country_code='CA') -> capture 26",
+    "search_jobs(search='theatre technician', location='Vancouver, BC', country_code='CA') -> capture 27",
+    "search_jobs(search='prep technician rental', location='Vancouver, BC', country_code='CA') -> capture 28 (empty)",
+    "search_jobs(search='lighting technician', location='Vancouver, BC', country_code='CA') -> capture 29",
+    "search_jobs(search='real estate photographer', location='Vancouver, BC', country_code='CA') -> capture 30 (empty)",
+    "search_jobs(search='traffic control person', location='Vancouver, BC', country_code='CA') -> capture 31",
+    "get_job_details(job_id='JOBSEARCH_198') -> capture 32",
+    "search_jobs(search='pressure washing', location='Surrey, BC', country_code='CA') -> capture 33",
+    "get_job_details(job_id='JOBSEARCH_162') -> capture 34",
+    "get_job_details(job_id='JOBSEARCH_238') -> capture 35",
+    "get_job_details(job_id='JOBSEARCH_172') -> capture 36",
+    "search_jobs(search='security camera installer', location='Vancouver, BC', country_code='CA', job_type='contract') -> capture 37",
+    "get_job_details(job_id='JOBSEARCH_182') -> capture 38",
+    "search_jobs(search='equipment rental', location='Surrey, BC', country_code='CA') -> capture 39",
+    "get_job_details(job_id='JOBSEARCH_248') -> capture 40"
+  ],
+  "notes": "40 connector calls (26 searches, 5 of which returned zero results, plus 14 detail lookups), no rate-limit errors; I waited 6+ seconds between calls. The connector returns at most 10 postings per search and Compensation is N/A in search output, so every wage in this file comes from get_job_details on that posting. JOBSEARCH_n ids are a running counter across searches (129 to 251 here, no gaps) and stayed valid for 20+ calls (an id from capture 16 worked at call 38); they are NOT stable across sessions, so to re-check a posting re-run the search, match title + company + posted date, and call get_job_details with the new id. Multi-keyword queries often return zero results; short single-concept queries work; the job_type filter is not strict. 'Posted on' dates range back to 2022 for some postings, so the index includes stale ads; only 2026 postings are counted as current. All evidence is employer-side job ads: no customer prices were captured, so every revenue and startup-cost figure is an ASSUMPTION marked as such; only wages are sourced. retrieved_at times are minute-approximate (shell clock between connector calls). The 'reproduce' key on each evidence item is an addition to the schema: it gives the exact connector call plus title, company and posted date so the lead can re-run it. The to.indeed.com links are the short links the connector printed; they were not fetched. Capture files contain employer contact emails exactly as returned; they were not used. For the user's own rental house: L'Alliance Francaise (Vancouver venue, capture 18) and Luma Sphere Lighting (Burnaby, capture 11) are named rental-gear buyers/competitors worth a call; Luma Sphere, Cooper Equipment Rentals and Red Rentals are also reference points for rental-yard wages ($19-28/h)."
+}

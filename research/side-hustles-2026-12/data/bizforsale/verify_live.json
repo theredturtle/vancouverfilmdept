@@ -1,0 +1,208 @@
+{
+ "source": "Business-for-sale listings (Kijiji Greater Vancouver Area; Craigslist Vancouver unreachable)",
+ "findings": "bizforsale/findings.json",
+ "ideas": [
+  {
+   "id": "BS-01",
+   "title": "360-degree video booth / photo booth event rental from a $3,000 used turnkey kit",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u000.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "BS-02",
+   "title": "Small cashless vending-machine route (2-3 combo snack/drink machines placed in B2B host sites)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/slim-combo-vending-machine-brand-new-1-year-warranty/1742063897",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u002.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/healthy-compact-glass-front-snack-cold-drink-combo-vending-mac/1746270873",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/healthy-compact-glass-front-snack-cold-drink-combo-vending-mac/1746270873",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u004.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 11,
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u005.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "BS-03",
+   "title": "Recurring residential and small-commercial cleaning book (build for about $2-5k; a 20-client book is listed at $15k)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/prince-rupert/12236-confidential-vancouver-british-columbia/1742003892",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u007.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/delta-surrey-langley/6-star-cleaning-house-deep-move-in-out-commercial-cleaning/1746282418",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u008.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/delta-surrey-langley/6-star-cleaning-house-deep-move-in-out-commercial-cleaning/1746282418",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u008.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/v-cleaners-cleaning-service/delta-surrey-langley/professional-cleaning-services/1747199295",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/bizforsale_u009.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  }
+ ]
+}

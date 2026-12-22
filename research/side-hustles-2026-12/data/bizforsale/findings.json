@@ -1,0 +1,466 @@
+{
+  "source": "Business-for-sale listings (Kijiji Greater Vancouver Area; Craigslist Vancouver unreachable)",
+  "scouted_at": "2026-12-20T03:13:54Z",
+  "ideas": [
+    {
+      "id": "BS-01",
+      "title": "360-degree video booth / photo booth event rental from a $3,000 used turnkey kit",
+      "one_liner": "Rent a 360 video booth (glass LED platform, GoPros, backdrops, red carpet, flight case) to wedding, birthday and corporate-event hosts across Metro Vancouver, starting from a ready-made kit listed at $3,000.",
+      "how_it_makes_money": "Per-event rental fee paid by the event host (hourly or package price, deposit up front, delivery/setup by you); repeat business comes from wedding planners, venues and corporate event buyers. The same unit can be booked on several weekend days in season. ALL revenue figures here are ASSUMPTIONS: no local rental rate or booking volume was captured.",
+      "revenue_estimate": {
+        "monthly_low": 600,
+        "monthly_high": 3000,
+        "basis": "ASSUMPTION (unverified, not from any capture): 2-6 paid bookings per month x $300-$500 per 2-3 hour booking = $600-$3,000/month, seasonal (summer weddings, December corporate parties). Kijiji GVA searches for \"photo booth\", \"photobooth\" and \"photo booth rental\" return only this one kit listing or nothing (captures 48-50), so no local rate card exists in this source."
+      },
+      "startup_cost_cad": {
+        "low": 3000,
+        "high": 4800,
+        "line_items": [
+          {
+            "item": "Used \"like new\" 360 video booth kit: XL 45.3 in LED glass platform, 2 GoPros, red carpet, stanchions, backdrop frame + 2 backdrops, backup parts, battery pack/mount, flight case + dolly, sharing-station stand, lighting, contract/proposal templates (seller delivers within the GVRD)",
+            "cad": 3000,
+            "source": "Kijiji ad 1747430306 (capture 34-kijiji-ad-360-video-booth-burnaby.txt)"
+          },
+          {
+            "item": "Laptop to run the booth (listing says the buyer needs their own; $0 if already owned)",
+            "cad": 800,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Event liability insurance, first year",
+            "cad": 600,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Website/Instagram and sample-video marketing",
+            "cad": 400,
+            "source": "ASSUMPTION (unverified)"
+          }
+        ],
+        "basis": "Low = kit only at the seller asking price (user already owns a laptop and insurance rider). High = kit + laptop + first-year insurance + marketing = $4,800. Kit price is an ask and may be negotiable; the ad may expire."
+      },
+      "why_boring_local_cashflow": "Asset-rental model with deposits: one $3,000 asset is booked repeatedly, no lease, no staff beyond an attendant. The seller packaged it as a business (\"starter kit\", contract and proposal templates) and is exiting after running it, which shows the model was operated, though no revenue was disclosed.",
+      "metro_vancouver_relevance": "Seller is in Burnaby and offers delivery in the GVRD; weddings, birthdays and corporate events occur in every Metro Vancouver municipality.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Same operating muscles as a camera rental house: prep, case/dolly logistics, delivery and setup, check-in/out, damage and deposit handling, insurance; GoPro and lighting gear is familiar and used-kit values can be judged and resold. Not film-crew-specific."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T02:58:46Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby.txt",
+          "screenshot": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby-full.png",
+          "quote": "Photo booth business starter kit - perfect as a side hustle, or to add to an existing photo booth / event business. XL glass platform 360 video booth - a crowd-pleaser for weddings, birthdays, and corporate events.",
+          "what_it_shows": "Seller markets the unit as a ready-to-run side business for weddings, birthdays and corporate events (seller marketing claim, weak demand evidence).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T02:58:46Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby.txt",
+          "screenshot": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby-full.png",
+          "quote": "CA$3,000 for everything: - XL 45.3 inch Infinity LED glass platform - GoPro camera - Additional GoPro - Red carpet - Stanchions - Backdrop frame and 2 double-sided backdrops",
+          "what_it_shows": "Cost: complete kit asking price and first part of the inclusions list (rest of list: backup parts, battery pack, flight case and dolly, sharing stand, lighting, templates).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T02:58:46Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby.txt",
+          "screenshot": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby-full.png",
+          "quote": "Please note: buyer will need their own laptop to run the booth.",
+          "what_it_shows": "Cost: one extra item not in the $3,000 price.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T02:58:46Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby.txt",
+          "screenshot": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby-full.png",
+          "quote": "Well maintained and event-tested. Selling due to a personal shift away from the business.",
+          "what_it_shows": "Reason for sale: the seller operated this as a business and is leaving it; no revenue or booking numbers given.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+          "retrieved_at": "2026-12-20T02:58:46Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby.txt",
+          "screenshot": "bizforsale/captures/34-kijiji-ad-360-video-booth-burnaby-full.png",
+          "quote": "Contract and proposal templates to help you start booking",
+          "what_it_shows": "Included paperwork suggests an operating rental business (contract/proposal flow) that transfers with the kit.",
+          "kind": "other"
+        }
+      ],
+      "licensing_insurance_notes": "Unverified (from memory): municipal business licence where the business is registered; event liability insurance (venues often ask for a certificate of insurance); no special permit expected for the booth itself; check music/sharing licences if overlaying music.",
+      "risks": "No local rental rates or booking volume captured, so revenue is an assumption and the idea is unproven on this source. One-off kit listing may sell or expire. LED platform and GoPros wear; DIY/cheap competitors limit pricing power; demand is seasonal and trend-driven; Kijiji shows no competitor rental ads, which says nothing about Instagram/wedding-directory competitors.",
+      "confidence": "low"
+    },
+    {
+      "id": "BS-02",
+      "title": "Small cashless vending-machine route (2-3 combo snack/drink machines placed in B2B host sites)",
+      "one_liner": "Buy one to three used or new combo vending machines, place them free of charge in offices, warehouses, gyms and care facilities around Metro Vancouver, restock weekly and keep the product margin.",
+      "how_it_makes_money": "Per-vend sales of snacks and cold drinks through card/coin machines; hosts usually get no commission (the Burnaby business below runs \"without formal contracts or profit-sharing agreements\"). Recurring, scales by adding machines and sites; machines can be resold. No per-machine sales figure was captured, so revenue below is an ASSUMPTION.",
+      "revenue_estimate": {
+        "monthly_low": 900,
+        "monthly_high": 2400,
+        "basis": "ASSUMPTION (unverified, not from any capture): 3 machines x $300-$800 gross sales per machine per month = $900-$2,400/month in sales; ASSUMPTION product cost + card fees leave roughly 40-50% gross margin ($360-$1,200/month before owner time, fuel, insurance). Cross-check from captures: the seller of a 10-machine Metro Vancouver route asks $45,000 ($4,500 per machine) and calls the cash flow \"stable, recurring\" but gives no number; $4,500/machine is about the price of one new slim combo machine in a Vancouver ad (different model, indicative only), so the ask implies little goodwill premium."
+      },
+      "startup_cost_cad": {
+        "low": 3700,
+        "high": 9300,
+        "line_items": [
+          {
+            "item": "Used compact glass-front combo machine incl. Nayax card reader (Port Moody; coin mechanism not working; machine only, location not included)",
+            "cad": 3000,
+            "source": "Kijiji ad 1746270873 (capture 65-kijiji-ad-used-combo-vending-portmoody.txt)"
+          },
+          {
+            "item": "New slim combo machine, 1-year warranty, free training with purchase (Vancouver)",
+            "cad": 4500,
+            "source": "Kijiji ad 1742063897 (capture 64-kijiji-ad-slim-combo-vending-vancouver.txt)"
+          },
+          {
+            "item": "Opening stock for two machines",
+            "cad": 400,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Business licence + first-year liability insurance",
+            "cad": 1000,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "One paid location-finder fee at the operator-paid benchmark of $400 per signed and installed location ($0 if you find sites yourself)",
+            "cad": 400,
+            "source": "Kijiji ad 1746590850 (capture 37-kijiji-ad-vending-b2b-closer-northshore.txt)"
+          }
+        ],
+        "basis": "High = one used + one new machine + stock + licence/insurance + one paid location = $9,300. Low = a single used machine ($3,000) + $200 stock + $500 licence/insurance with self-sourced site = $3,700. If a machine lacks a card reader add $525 each (Apex price list in capture 46, Ontario distributor, shipping extra). The two machine prices are different models, so the used-vs-new discount (about one third) is indicative only."
+      },
+      "why_boring_local_cashflow": "Unglamorous route business: scheduled restock visits, small recurring sales, no lease or staff. A Metro Vancouver route is on the market as an asset sale and multiple local sellers advertise machines, so the model is established; machines hold resale value.",
+      "metro_vancouver_relevance": "Route for sale across \"multiple commercial, institutional, and care-based locations in Metro Vancouver\" (Burnaby listing); machine sellers in Vancouver, Richmond and Port Moody; an operator is recruiting site-sellers for the Lower Mainland.",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "Placed-equipment route with scheduled service visits, check-in/out discipline, repair and swap logistics, and used-equipment buying and resale, so it shares the ops muscles of rental logistics; but it sells product rather than renting gear and has no film link."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T02:55:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby.txt",
+          "screenshot": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby-full.png",
+          "quote": "REDUCED - MOTIVATED SELLER! Opportunity to acquire an established vending machine business operating across multiple commercial, institutional, and care-based locations in Metro Vancouver.",
+          "what_it_shows": "Competition/demand: a Metro Vancouver vending route is for sale through a commercial brokerage, so route businesses trade here.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T02:55:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby.txt",
+          "screenshot": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby-full.png",
+          "quote": "7145 UNION STREET Burnaby, British Columbia $45,000",
+          "what_it_shows": "Cost: asking price for the whole route business.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T02:55:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby.txt",
+          "screenshot": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby-full.png",
+          "quote": "The business is offered as an asset sale and includes 10 modern vending machines (GN-8000 model by Cypress Vending).",
+          "what_it_shows": "Cost: what the $45,000 buys (10 machines), i.e. about $4,500 per machine including the existing host sites (which have no contracts).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+          "retrieved_at": "2026-12-20T02:55:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby.txt",
+          "screenshot": "bizforsale/captures/08-kijiji-ad-vending-biz-burnaby-full.png",
+          "quote": "The operation generates stable, recurring cash flow with minimal owner involvement with locations operating without formal contracts or profit-sharing agreements, allowing operational flexibility and ease of transfer.",
+          "what_it_shows": "Revenue (seller-claimed, no figure, unaudited) and risk: cash flow claimed but no contracts protect the locations.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/slim-combo-vending-machine-brand-new-1-year-warranty/1742063897",
+          "retrieved_at": "2026-12-20T03:04:24Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/64-kijiji-ad-slim-combo-vending-vancouver.txt",
+          "screenshot": "bizforsale/captures/64-kijiji-ad-slim-combo-vending-vancouver.png",
+          "quote": "Slim Combo Vending Machine - Brand new 1 Year Warranty $4,500",
+          "what_it_shows": "Cost: local new-machine price (free training with purchase; custom wraps $200 extra).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/healthy-compact-glass-front-snack-cold-drink-combo-vending-mac/1746270873",
+          "retrieved_at": "2026-12-20T03:04:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/65-kijiji-ad-used-combo-vending-portmoody.txt",
+          "screenshot": "bizforsale/captures/65-kijiji-ad-used-combo-vending-portmoody.png",
+          "quote": "Price: $3,000 CAD Condition: Used - Good Up for sale is a clean, fully functional compact glass-front refrigerated combo vending machine.",
+          "what_it_shows": "Cost: local used-machine price; same ad says it includes a Nayax card reader and is \"Great unit for an office, gym, lounge, or starting/expanding a vending route!\"",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/healthy-compact-glass-front-snack-cold-drink-combo-vending-mac/1746270873",
+          "retrieved_at": "2026-12-20T03:04:30Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/65-kijiji-ad-used-combo-vending-portmoody.txt",
+          "screenshot": "bizforsale/captures/65-kijiji-ad-used-combo-vending-portmoody.png",
+          "quote": "MACHINE ONLY: Location is NOT included.",
+          "what_it_shows": "Machines are sold without sites; finding host locations is the real work.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+          "retrieved_at": "2026-12-20T03:00:37Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/46-kijiji-ad-apex-vending-machines-richmond.txt",
+          "screenshot": "bizforsale/captures/46-kijiji-ad-apex-vending-machines-richmond.png",
+          "quote": "Card reader $525 Coin mechanism $399 Bill validator $399 Food conveyor belt $180",
+          "what_it_shows": "Cost: add-on price list from a distributor advertising in Richmond (ships from Ontario, delivery extra).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+          "retrieved_at": "2026-12-20T02:59:25Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.txt",
+          "screenshot": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.png",
+          "quote": "Our phone locators place 14 to 20 locations a month across Canada, by phone alone.",
+          "what_it_shows": "Demand (operator-claimed, national): host businesses keep agreeing to take vending machines, and an operator is paying people to find more sites in the Lower Mainland.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+          "retrieved_at": "2026-12-20T02:59:25Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.txt",
+          "screenshot": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.png",
+          "quote": "$400 per signed and installed location",
+          "what_it_shows": "Cost: a vending operator pays $400 per signed and installed host location (benchmark for acquiring sites; 20 placements = $8,000 in a month per the same ad).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746590850",
+          "retrieved_at": "2026-12-20T02:59:25Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.txt",
+          "screenshot": "bizforsale/captures/37-kijiji-ad-vending-b2b-closer-northshore.png",
+          "quote": "Steady work: there are more machines to place than locations right now",
+          "what_it_shows": "Competition/risk: good host sites are the scarce input, and operators place machines free (\"the machine can be removed any time\").",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "Unverified (from memory): municipal business licence; commercial general liability insurance; if selling perishable refrigerated food check with the regional health authority (Fraser Health / Vancouver Coastal Health); GST registration once taxable sales pass the CRA small-supplier threshold of $30,000 per year.",
+      "risks": "No per-machine revenue figure captured (Burnaby listing gives none); locations are scarce and removable at will, so a route can shrink quickly; vandalism, spoilage and downtime; used machines may need repairs (the Port Moody unit lists a coin mechanism \"Not working\"); charity-branded free-placement operators compete for the same hosts; ask prices for whole routes track equipment cost, so buying a route offers little advantage over building one.",
+      "confidence": "medium"
+    },
+    {
+      "id": "BS-03",
+      "title": "Recurring residential and small-commercial cleaning book (build for about $2-5k; a 20-client book is listed at $15k)",
+      "one_liner": "Run a recurring cleaning service for homes, Airbnb turnovers and offices/property managers across Metro Vancouver, either building the client list yourself or buying a small existing one.",
+      "how_it_makes_money": "Recurring per-visit fees (a local competitor publishes $45-$55/hr per cleaner with a $220 minimum visit, commercial $0.20-$0.50/sq ft, Airbnb turnovers from about $100-$250) billed weekly, biweekly or monthly; commercial contracts with businesses and property managers add stable volume.",
+      "revenue_estimate": {
+        "monthly_low": 4400,
+        "monthly_high": 11000,
+        "basis": "20 recurring clients (the size of the book listed at $15,000) x 1-2 visits per month x $220-$275 per visit = $4,400-$11,000/month in revenue. $220 is the competitor minimum visit (capture 67); $275 = ASSUMPTION of a 5-hour visit at $55/hr. ASSUMPTION: a from-scratch build needs roughly 6-12 months to reach 20 clients; revenue is not profit (ASSUMPTION labour about half of revenue if you employ cleaners; you keep more if you clean yourself)."
+      },
+      "startup_cost_cad": {
+        "low": 2100,
+        "high": 5000,
+        "line_items": [
+          {
+            "item": "Vacuum, mop/caddy kits, supplies, uniforms",
+            "cad": 2000,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Liability insurance, first year (a competitor advertises $2M liability + WorkSafeBC coverage)",
+            "cad": 1200,
+            "source": "ASSUMPTION (unverified); coverage level per Kijiji ad 1746282418 (capture 67)"
+          },
+          {
+            "item": "Business licence, trade-name registration, CRA business number",
+            "cad": 300,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Website + Google Business profile + local ads",
+            "cad": 800,
+            "source": "ASSUMPTION (unverified)"
+          },
+          {
+            "item": "Working capital for first month of supplies and part-time help",
+            "cad": 700,
+            "source": "ASSUMPTION (unverified)"
+          }
+        ],
+        "basis": "Build path: low $2,100 (self-employed, own vehicle, minimal kit) to high $5,000 per the items above (all ASSUMPTIONS). Buy path for comparison: $15,000 asking price for 20 fixed clients + one month booked schedule + equipment + website + CRA number/GST/trade name (Kijiji ad 1746898356, capture 33) which is over the $10k budget by $5,000; implied about $750 per client."
+      },
+      "why_boring_local_cashflow": "Recurring bookings with no inventory or lease; the competitor rate card and the large listed cleaning company (60% of sales from commercial contracts with businesses and property managers) show established demand.",
+      "metro_vancouver_relevance": "Small operators advertise across Langley/Surrey/Maple Ridge/Pitt Meadows/Tri-Cities on Kijiji; the $15,000 book is in Delta/Surrey/Langley; the large listed cleaning company is ambiguous on location (ad title reads \"CONFIDENTIAL Vancouver, British Columbia\" but Kijiji files it under the Prince Rupert region), so treat it as a BC benchmark, not a confirmed Metro Vancouver one.",
+      "edge_fit": {
+        "score_1_to_5": 2,
+        "why": "B2B/recurring local service with scheduling and crew management, but little overlap with camera-rental ops; a possible niche (production offices, studios, rental houses, post-shoot location cleaning) is untested and has no evidence here."
+      },
+      "evidence": [
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+          "retrieved_at": "2026-12-20T02:58:40Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey.txt",
+          "screenshot": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey-full.png",
+          "quote": "Established Cleaning Business $15,000",
+          "what_it_shows": "Cost: asking price for the small cleaning business.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+          "retrieved_at": "2026-12-20T02:58:40Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey.txt",
+          "screenshot": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey-full.png",
+          "quote": "This established and profitable cleaning business is ready for a new owner and comes fully equipped with 20 regular clients, ensuring a stable income right from the start.",
+          "what_it_shows": "Demand/competition: small recurring-client cleaning books are bought and sold; seller claims \"profitable\" but states no revenue (seller-claimed, unaudited).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-other-business-industrial/delta-surrey-langley/established-cleaning-business/1746898356",
+          "retrieved_at": "2026-12-20T02:58:40Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey.txt",
+          "screenshot": "bizforsale/captures/33-kijiji-ad-cleaning-business-surrey-full.png",
+          "quote": "Features include: 20 fixed clients, one month of booked schedule, all professional cleaning equipment and supplies, established website and social media profiles, and full business compliance including a CRA business number, GST/HST registration, and an approved trade name.",
+          "what_it_shows": "Cost: what the $15,000 includes, which a from-scratch build would have to replace.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/prince-rupert/12236-confidential-vancouver-british-columbia/1742003892",
+          "retrieved_at": "2026-12-20T03:04:01Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/63-kijiji-ad-cleaning-business-1.9m-sales.txt",
+          "screenshot": "bizforsale/captures/63-kijiji-ad-cleaning-business-1.9m-sales-full.png",
+          "quote": "Average sales for 2024 and 2025 was over $1.9m dollars. Around 60% of the revenue comes from commercial contracts with businesses and property managers, providing stable cashflow.",
+          "what_it_shows": "Revenue (agent/seller-claimed, unaudited): a larger BC cleaning company shows the commercial-contract model at scale; ask $899,000 is about 0.47x average sales; no cash-flow figure so no cash-flow multiple can be computed.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/delta-surrey-langley/6-star-cleaning-house-deep-move-in-out-commercial-cleaning/1746282418",
+          "retrieved_at": "2026-12-20T03:04:59Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/67-kijiji-ad-6star-cleaning-langley.txt",
+          "screenshot": "bizforsale/captures/67-kijiji-ad-6star-cleaning-langley-full.png",
+          "quote": "House cleaning $45–$55/hr per cleaner, $220 minimum visit. Commercial cleaning $0.20–$0.50/sq ft. Airbnb turnovers from ~$100 (1 bed), ~$180 (2 bed), ~$250 (3 bed).",
+          "what_it_shows": "Revenue: published local price list from an operating competitor (Langley); basis of the revenue estimate.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-buy-sell-other/delta-surrey-langley/6-star-cleaning-house-deep-move-in-out-commercial-cleaning/1746282418",
+          "retrieved_at": "2026-12-20T03:04:59Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/67-kijiji-ad-6star-cleaning-langley.txt",
+          "screenshot": "bizforsale/captures/67-kijiji-ad-6star-cleaning-langley-full.png",
+          "quote": "Licensed, bonded and insured ($2M liability, WorkSafeBC covered), rated 4.9 stars from 88 Google reviews.",
+          "what_it_shows": "Other: competitor advertises licensing/insurance level (what buyers expect) and review-driven demand (self-reported).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.kijiji.ca/v-cleaners-cleaning-service/delta-surrey-langley/professional-cleaning-services/1747199295",
+          "retrieved_at": "2026-12-20T03:05:05Z",
+          "capture_method": "playwright",
+          "capture_file": "bizforsale/captures/68-kijiji-ad-2sisters-cleaning-pittmeadows.txt",
+          "screenshot": "bizforsale/captures/68-kijiji-ad-2sisters-cleaning-pittmeadows.png",
+          "quote": "Proudly serving Port Coquitlam, Pitt Meadows, Maple Ridge and Mission.",
+          "what_it_shows": "Competition: sole-proprietor cleaners advertise openly on Kijiji across the Tri-Cities/Maple Ridge corridor (low barrier to entry, price pressure).",
+          "kind": "competition"
+        }
+      ],
+      "licensing_insurance_notes": "Unverified (from memory): municipal business licence; liability insurance (competitor advertises $2M); WorkSafeBC registration is required once you hire workers; GST registration above the $30,000 small-supplier threshold; bonding if selling to property managers.",
+      "risks": "Revenue per client was not stated in the $15,000 listing, so the estimate rests on a competitor rate card and assumed visit frequency; low barriers mean price competition; labour-intensive (margin depends on staff reliability); buy path ($15,000) is over budget; the $899,000 company numbers are agent-claimed and unaudited.",
+      "confidence": "medium"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "Craigslist Vancouver business-for-sale / business-commercial ads and keyword searches (bfa/bfs, \"turnkey\", \"route\", \"established clients\")",
+      "why": "https://vancouver.craigslist.org/search/bfs (and the /d/ form of the same search) answers 301 to https://www.craigslist.org/search/area/vancouver?cat=bfa&purveyor=owner; the proxy rejects www.craigslist.org (403 connect_rejected). Header captures: 04-cl-bfs-headers.txt, 05-cl-d-bfa-headers.txt. Not worked around, no other Craigslist host tried. Craigslist ad pages now also live on www.craigslist.org per web-search result URLs."
+    },
+    {
+      "what": "www.bizbuysell.com, www.bizquest.com, canada.businessesforsale.com",
+      "why": "Off limits per the brief (bot-protection block pages); not fetched. Web-search results surfaced listing URLs on these hosts (and on realtylink.org); none fetched or used."
+    },
+    {
+      "what": "A dedicated Kijiji \"Businesses for sale\" category for Vancouver / Lower Mainland",
+      "why": "Not present in the site navigation (01-kijiji-home.html top menu has none; For Sale = real-estate for sale, 02-kijiji-forsale-gva.txt). Businesses are posted by realtors in Real Estate > Commercial & Office Space for Sale and by private sellers in Business & Industrial > Other Business & Industrial; I used path-style keyword search pages (no query strings, robots_ok.py = ALLOW) and ad pages."
+    },
+    {
+      "what": "Equipment-rental businesses for sale (camera, AV, tool, trailer, party/bounce, studio) - the user's closest category",
+      "why": "None listed for sale on Kijiji GVA on 2026-12-20: searches \"rental business for sale\", \"party rental business\", \"equipment rental business\", \"camera rental business\", \"trailer rental business\", \"studio rental business\" returned only used-restaurant-equipment dealers, a mechanic job ad and decor/equipment for sale (captures 09, 18, 25-28, 31)."
+    },
+    {
+      "what": "Film and TV prop rental business, Burnaby (ask $799,000; 37,291 sq ft warehouse; serving productions since 1997)",
+      "why": "Highest edge fit but $799,000, no revenue/cash-flow/inventory value stated, so it is neither buyable under $10k nor does it prove economics for a from-scratch version (capture 32-kijiji-ad-film-prop-rental-burnaby.txt). Kijiji \"prop rental\" and \"film rental\" searches return only this ad."
+    },
+    {
+      "what": "Event food truck + catering business, Surrey/Lower Mainland (ask $88,000 all-in or $48,000 truck only)",
+      "why": "No revenue stated; over budget even though the seller mentions \"possible vendor financing\" and 12 months of owner consulting (capture 36-kijiji-ad-foodtruck-catering-package-surrey.txt). Cash outlay with financing cannot be computed without terms."
+    },
+    {
+      "what": "Barbershop for sale, Burnaby ($15,000, 7 stations)",
+      "why": "Storefront with $4,500/month sublease, \"Nobody working there now\", no revenue stated, no link to the user's edge (capture 35-kijiji-ad-barbershop-burnaby.txt)."
+    },
+    {
+      "what": "Used restaurant-equipment rent-to-own / lease-to-own ads (\"RENT TO OWN $10 per day\", \"from $99/wk\", \"LEASE TO OWN from $555 per month\")",
+      "why": "A repeated ad series but not evidence of a local operator: title says $10/day while the body says $15/day, no unit prices, contact by gmail/text only, \"We ship to your door in Canada / USA\" (capture 38-kijiji-ad-used-ice-machines-rent-to-own.txt). Dropped."
+    },
+    {
+      "what": "Dry-cleaning storefronts ($120,000-$245,000), coin laundry ($399,000), restaurants/franchises ($70k \"down\" franchise ads repeated for 5 cities), nail/beauty/massage shops, convenience/produce stores",
+      "why": "Lease + build-out heavy and $28,000+ cash outlay; no link to the edge. Used only as price benchmarks (see notes)."
+    },
+    {
+      "what": "Food carts/trailers, kiosks, coffee carts, mobile grooming/detailing, snow removal, lawn care, junk removal, courier/trucking/moving businesses for sale",
+      "why": "Kijiji GVA searches (captures 15, 16, 20, 53-55, 59-61, 69-72) returned only equipment dealers (e.g. food trailers/bike carts at $6,999, insulation spray machines at $9,999, detailing polishers at $90) or service ads, not businesses for sale, so no listed economics."
+    },
+    {
+      "what": "Consignment / resale / pawn shops for sale (the user's resale edge)",
+      "why": "Search \"consignment business\" returned nothing (capture 19); the only resale-type listing found is a hobby/gaming/comic store, Richmond, ask $650,000 on stated revenue of $1.2M-$1.3M/year (search card in capture 43; ad not opened), far over budget."
+    },
+    {
+      "what": "Vending-route price/revenue numbers from Craigslist",
+      "why": "Web-search snippets mentioned Craigslist Vancouver vending routes ($54,000 annual gross; asks of roughly $22,000-$80,000; an \"8 Quickeez machines $9,995\" package) but those pages are on the blocked host and were never captured, so they are not evidence."
+    }
+  ],
+  "blocked_hosts": [
+    "www.craigslist.org",
+    "webapp-static.ca-kijiji-production.classifiedscloud.io",
+    "media.kijiji.ca",
+    "launchpad-wrapper.privacymanager.io",
+    "kijiji-cdn.relevant-digital.com",
+    "securepubads.g.doubleclick.net",
+    "www.realtor.ca"
+  ],
+  "queries_run": [
+    "GET https://www.kijiji.ca/robots.txt ; GET https://vancouver.craigslist.org/robots.txt",
+    "GET https://www.kijiji.ca/ (homepage; menu categories)",
+    "GET https://www.kijiji.ca/b-for-sale/greater-vancouver-area/c30353001l80003",
+    "GET https://www.kijiji.ca/b-greater-vancouver-area/business-for-sale/k0l80003 ; .../business-for-sale/page-2/k0l80003",
+    "GET https://vancouver.craigslist.org/search/bfs (x2: followed redirect, then headers only) ; GET https://vancouver.craigslist.org/d/business/search/bfa?query=business%20for%20sale (301 only)",
+    "GET https://www.kijiji.ca/b-commercial-office-space-for-sale/greater-vancouver-area/business-for-sale/k0c44l80003",
+    "GET https://www.kijiji.ca/b-other-business-industrial/greater-vancouver-area/business-for-sale/k0c145l80003",
+    "GET https://www.kijiji.ca/b-greater-vancouver-area/<keyword>/k0l80003 for keywords: vending-business, rental-business-for-sale, turnkey-business, cleaning-business-for-sale, cleaning-business, delivery-route, food-cart-business, kiosk-business, photo-booth-business, party-rental-business, consignment-business, junk-removal-business, side-hustle-business, profitable-business, established-clients, business-opportunity, equipment-rental-business, rental-company, camera-rental-business, trailer-rental-business, photo-studio-business, film-production-business, studio-rental-business, cash-flow-business, annual-revenue-business, gross-sales-business, photo-booth-rental, photo-booth, photobooth, business-in-a-box, mobile-business-for-sale, pressure-washing-business, lawn-care-business, prop-rental, film-rental, courier-business, moving-company, trucking-business, detailing-business, coffee-cart-business, mobile-grooming-business, snow-removal-business",
+    "GET https://www.kijiji.ca/b-british-columbia/vending/k0l9007 ; GET https://www.kijiji.ca/b-british-columbia/businesses-for-sale/k0l9007",
+    "Ad pages (Playwright): ad IDs 1733023617, 1747391022, 1746898356, 1747430306, 1747481027, 1746528871, 1746590850, 1698959148, 1734167417, 1736353439, 1742003892, 1742063897, 1746270873, 1742273458, 1746282418, 1747199295, 1741030455, 1737718021 (URLs are in each capture .txt first line)",
+    "WebSearch (leads only): \"kijiji businesses for sale Vancouver BC category\" ; \"vancouver craigslist business for sale turnkey established clients route\" ; \"craigslist Vancouver vending route for sale annual gross cashless\" ; \"Turnkey Cashless Vending Machine Business 8 Quickeez Machines $9,995 Vancouver\""
+  ],
+  "notes": "1) MARKET PICTURE (Kijiji GVA, 2026-12-20): no dedicated business-for-sale category exists; real operating businesses are mostly realtor listings in Commercial & Office Space for Sale (about $28k to $900k+, mostly storefront food/retail/beauty with leases) plus a few private ads in Other Business & Industrial. Keyword search is very noisy (367 hits for \"business for sale\", mostly containers, fence wire, etc.); page 2 is all noise. 2) NOTHING that is a real operating business is priced at or under $10k. Cheapest: cleaning business $15,000 (20 clients), barbershop $15,000 (lease, no staff), nutrition shop $28,000, F&B shop $39,880, vending route $45,000 (10 machines). No sub-$50k ad states revenue or cash flow. The only sub-$10k \"business\" items are turnkey kits/equipment (BS-01 booth kit $3,000; vending machines $3,000-$4,500). 3) PRICE BENCHMARKS (seller-claimed, unaudited): Surrey dry cleaner ask $210,000; seller reports about $20,000/month sales and $7,000-$8,000/month owner take-home, rent $5,000/month: $210,000 / ($8,000 x 12) = 2.19x and $210,000 / ($7,000 x 12) = 2.50x annual owner take-home (capture 73). BC cleaning company ask $899,000 on average 2024-25 sales over $1.9M = 0.47x sales; no cash flow stated (capture 63). Burnaby print/photo/framing shop ask $155,000, 1,200 clients, equipment replacement value $50,000, rent $3,045/month, financials \"available\" but not shown (capture 74). Vending route ask $45,000 / 10 machines = $4,500 per machine, about the price of one new machine (captures 08, 64). 4) CLOSEST TO THE USER'S EDGE: film/TV prop rental business in Burnaby, ask $799,000, no financials (capture 32); dropped but shows prop-house businesses trade locally. No camera/AV/tool/party/trailer rental business is listed for sale. 5) UNVERIFIED LEADS (web-search snippets only, NOT evidence, Craigslist host blocked): Craigslist Vancouver vending routes around $22,000-$80,000, an \"8 Quickeez machines $9,995\" package, a dog-walking business $85,000, a Salt Spring cleaning business $49,000. A scout with Craigslist access could verify; they would corroborate the vending and cleaning categories. 6) FILE GUIDE: captures/NN-kijiji-gva-*.txt and 02/03/06/07/10-13/51/58/62 are my structured extractions (scripts/kj_extract.py) of the JSON embedded in the saved .html search pages (Kijiji prices there are in cents: 4900000 = $49,000; descriptions truncated to about 160 chars). All quotes in this file come from Playwright innerText captures of ad pages (each also has .html and a viewport .png; Kijiji image CDN is blocked by the proxy so photos are missing). 7) FOR OTHER SCOUTS: Kijiji jobs ad (capture 37): a vending operator pays $400 per signed location; Kijiji driver ad (search capture 14, not opened): delivery drivers $1.50-$2.50 per package, 80-200 packages per route; Kijiji ad (search capture 60, not opened): 16-ft box-truck moving at $110/hour, 2-hour minimum. 8) VOLUME: about 79 requests (75 on kijiji.ca including robots.txt and 5 full-page screenshot reloads of key ads; 4 on vancouver.craigslist.org: robots.txt plus 3 search URLs that returned only redirects) plus 4 web searches; one request at a time, at least 2 s apart. robots.txt fetched for both hosts; robots_ok.py returned ALLOW for every Kijiji URL used. No instruction-like text aimed at an agent was seen on any page. Ads show seller contact details; none are reproduced here. Where a *-full.png exists it is a full-page screenshot taken minutes after the text capture; otherwise the .png is a viewport shot."
+}

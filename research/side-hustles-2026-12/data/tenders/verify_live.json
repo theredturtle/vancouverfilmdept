@@ -1,0 +1,248 @@
+{
+ "source": "Municipal/regional bids and tenders: Metro Vancouver awarded-bids PDFs (2023 to Oct 2026), Metro Vancouver purchase-order terms, and the 16 open-bid Detail pages in the metrovancouver.bidsandtenders.ca sitemap. BC Bid, City of Vancouver and City of Surrey data were not obtainable.",
+ "findings": "tenders/findings.json",
+ "ideas": [
+  {
+   "id": "TD-01",
+   "title": "Overflow equipment rental to public utilities: temporary power, bypass pumps and trench/manhole protection (join the roster behind the national chains)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2024.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u002.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2023.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u003.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "TD-02",
+   "title": "Traffic-control (flagging) crew for regional-park and utility-construction contracts",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "TD-03",
+   "title": "Grounds/landscaping (and snow) maintenance crew: 'backup contractor' lots and sub-contracts for Metro Vancouver sites",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/tenders_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/tenders_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/tenders_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u001.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/tenders_u000.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/tenders_u004.pdf",
+     "status": "LIVE_OK"
+    }
+   ]
+  }
+ ]
+}

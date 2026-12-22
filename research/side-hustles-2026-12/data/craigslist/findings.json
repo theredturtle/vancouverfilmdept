@@ -1,0 +1,620 @@
+{
+  "source": "Craigslist Vancouver (www.craigslist.org/search/area/vancouver, static list pages and individual ad pages)",
+  "scouted_at": "2026-12-22T04:46:35Z",
+  "ideas": [
+    {
+      "id": "CR-01",
+      "title": "Reusable plastic moving-bin rental (2-week packages, delivered and collected, deposit-backed)",
+      "one_liner": "Rent sanitised, stackable plastic moving bins to people moving house in Metro Vancouver: 20-100 bins per 2-week package, delivered and picked up, with a refundable per-bin deposit.",
+      "how_it_makes_money": "Renters pay a flat 2-week package price, weekly extensions and add-ons. Three Metro Vancouver operators posted on Craigslist between 2026-12-13 and 2026-12-19: BoomerangBins.ca 20 bins $87 / 40 $147 / 75 $239 / 100 $299 for 2 weeks (+$19 to +$75 per extra week), tote dollies $10, extra bins $5 each, $2/bin refundable deposit, free delivery across 15 municipalities and $49 for the extended area; Little Load Legends 20 bins $90 for 2 weeks, 30 bins + dolly $165, 40 + dolly $210, 50 + 2 dollies $280, extensions $30/week; Gorilla Box 16 boxes from $99. Implied price is about $3.00 (100-bin package) to $4.50 (20-bin package) per bin per 2-week rental before extensions and add-ons.",
+      "revenue_estimate": {
+        "monthly_low": 510,
+        "monthly_high": 1280,
+        "basis": "Gross = bins x rentals per bin per month x utilisation x price per bin per rental. Price per bin per 2-week rental: $2.99 (Boomerang 100-bin $299 / 100, low case) and $3.19 (Boomerang 75-bin \"Most Popular\" $239 / 75, high case); the smallest packages are dearer ($4.35-$4.50 per bin) but are not assumed to dominate. Extensions excluded. ASSUMPTION: fleet 300-400 bins. ASSUMPTION: a bin can be rented at most ~1.43 times a month (about 21 days from one delivery to the next, including pickup, sanitising and scheduling). ASSUMPTION: 40-70% utilisation. Low = 300 x 1.43 x 0.40 x $2.99 = $513; high = 400 x 1.43 x 0.70 x $3.19 = $1,277. If the mix skewed to 20-bin packages at $4.50 per bin the high case would be about $1,800. Gross, before fuel, labour, bin replacement and lost deposits; extension fees, add-ons and delivery surcharges would add to it. This is thin: it only becomes a business if an existing van, space and staff absorb the delivery cost."
+      },
+      "startup_cost_cad": {
+        "low": 3080,
+        "high": 8710,
+        "line_items": [
+          {
+            "item": "Bins, high case 400 x $15 = $6,000 (used commercial stack-and-nest totes, $15 each); low case 300 x $7.27 = $2,182 (used mixed bins, $80 for 11). ASSUMPTION: these used totes are only a proxy for the purpose-built hinged-lid bins the competitors rent; no bulk rental-grade bin price was captured, so get a supplier quote.",
+            "cad": 6000,
+            "source": "https://www.craigslist.org/view/d/burnaby-buckhorn-heavy-duty-stack-nest/ngYyVsiHYUTyhtPpWVT2rA ; https://www.craigslist.org/view/d/delta-moving-storage-bins/w7qWFTo42TS8cBbfaSe8yv"
+          },
+          {
+            "item": "4 carpeted dollies, high case 4 x $89 = $356 (low case 4 x $75 = $300), seen as \"20 available\" lots",
+            "cad": 356,
+            "source": "craigslist/captures/08-tla.txt line \"Carpeted Four Wheel Dolly with Centre Hole - 20 available | $89\" ; craigslist/captures/12-sss-rental.txt line \"$75\""
+          },
+          {
+            "item": "Used 4x8 utility trailer for deliveries, high case $850 (low case $0: use an existing van)",
+            "cad": 850,
+            "source": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly"
+          },
+          {
+            "item": "Business licence, vehicle/general liability insurance, labels, sanitiser, simple booking site: high case $1,500 (low case $600). ASSUMPTION: not observed on any captured page; unverified.",
+            "cad": 1500,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "High = 6,000 + 356 + 850 + 1,500 = $8,706. Low = 2,182 + 300 + 0 + 600 = $3,082. Both rounded. The low case assumes the owner already has a van and storage space; the high case buys a trailer and 400 bins."
+      },
+      "why_boring_local_cashflow": "A physical-asset rental with a flat fee, weekly extensions and a deposit, sold to local households and landlords at moving time. No software, no hype. Payment timing (prepay or on delivery) is not stated in the three ads.",
+      "metro_vancouver_relevance": "All three advertisers target Metro Vancouver: Boomerang lists 15 municipalities (Vancouver to Pitt Meadows) plus a $49 extended area; Little Load Legends lists Vancouver, Burnaby, Richmond, New Westminster, North and West Vancouver and pitches \"zero soggy boxes in the Vancouver rain\"; Gorilla Box offers free delivery in Vancouver.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Same ops muscles as a camera rental house: prepping and sanitising assets between rentals, check-out/check-in, delivery windows, deposits, loss and damage tracking, a delivery van. No film-specific knowledge or crew network is used, so it is diversification rather than leverage of the film side."
+      },
+      "evidence": [
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "- 20 Moving Bins: $87 (+$19/extra week)",
+          "what_it_shows": "Competitor price for a 20-bin, 2-week package: $87 delivered and picked up, +$19 per extra week (about $4.35 per bin per 2 weeks). Ad first posted 2026-12-19.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "- 100 Moving Bins: $299 (+$75/extra week)",
+          "what_it_shows": "Same operator, 100 bins for 2 weeks $299 (about $2.99 per bin), +$75 per extra week: price per bin falls about 31% from the 20-bin tier, so volume customers are cheaper per bin.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "- 75 Moving Bins (Most Popular): $239 (+$59/extra week)",
+          "what_it_shows": "Package-mix signal (competitor's own claim): the 75-bin package is labelled \"Most Popular\", $239 for 2 weeks (about $3.19 per bin), +$59 per extra week. Used as the central price in the revenue model.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "- Tote Dollies: $10",
+          "what_it_shows": "Add-on revenue line: a tote dolly rents for $10 (extra bins $5 each, packing paper $19, mattress bags $24 on the same page).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "A refundable $2/bin deposit applies and is returned once the bins are picked up.",
+          "what_it_shows": "Deposit mechanics: $2 per bin, refunded on pickup, so a 100-bin job holds $200 against loss (low relative to a ~$7-15 bin).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+          "retrieved_at": "2026-12-22T04:21:52Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/23-ad-moving-bin-rentals.txt",
+          "screenshot": null,
+          "quote": "Free delivery and pickup across Vancouver, Burnaby, Surrey, Richmond, Coquitlam, North Vancouver, West Vancouver, New Westminster, Langley, Delta, Maple Ridge, Port Coquitlam, Port Moody, White Rock, and Pitt Meadows.",
+          "what_it_shows": "Service area and free delivery: 15 municipalities covered by one operator; the page adds a $49 extended-area fee for Squamish, Abbotsford, Chilliwack and Cultus Lake.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+          "retrieved_at": "2026-12-22T04:21:48Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/22-ad-eco-moving-box-rental.txt",
+          "screenshot": null,
+          "quote": "UNBEATABLE STARTER PACK: 20 Bins  (2-Week Rental) ➔ ONLY $90!",
+          "what_it_shows": "Second operator, same week: 20 bins for 2 weeks $90 (about $4.50 per bin). Page also lists 30 bins + dolly $165, 40 + dolly $210, 50 + 2 dollies $280. Ad posted 2026-12-16 and titled \"Cheapest in Vancouver\", i.e. price-led competition.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+          "retrieved_at": "2026-12-22T04:21:48Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/22-ad-eco-moving-box-rental.txt",
+          "screenshot": null,
+          "quote": "Need more time? Easy weekly extensions are available for just $30/week.",
+          "what_it_shows": "Extension pricing: $30 per week on top of a package.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+          "retrieved_at": "2026-12-22T04:21:48Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/22-ad-eco-moving-box-rental.txt",
+          "screenshot": null,
+          "quote": "The 1st and 15th of the month book up incredibly fast. Secure your $90 package before the calendar fills up!",
+          "what_it_shows": "Demand signal, but it is the competitor's own marketing claim: demand is concentrated around the 1st and 15th of the month (peak-date capacity matters; independent proof not found).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-need-moving-boxes-easy-to-use/ccni17iNwvZNHtPPcBiWKg",
+          "retrieved_at": "2026-12-22T04:25:17Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/33-ad-need-moving-boxes.txt",
+          "screenshot": null,
+          "quote": "16 Boxes - Rental From ($99)",
+          "what_it_shows": "Third operator, posted 2026-12-13: 16 boxes from $99 with free delivery and pickup in Vancouver (about $6.19 per box; rental period not stated).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/search/area/vancouver?cat=lbs",
+          "retrieved_at": "2026-12-22T04:16:09Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/11-lbs.txt",
+          "screenshot": null,
+          "quote": "Moving Bin Rentals - Free Delivery & Pickup Across Greater Vancouver",
+          "what_it_shows": "In one 164-ad labor/hauling/moving list captured 2026-12-22, four titles are bin/box rentals (list positions 60, 115, 116, 140): three operators plus a junk-pickup-and-bin-rental ad. See analysis/signal-counts.txt. Shows an active, already-competitive niche.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/burnaby-buckhorn-heavy-duty-stack-nest/ngYyVsiHYUTyhtPpWVT2rA",
+          "retrieved_at": "2026-12-22T04:31:03Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/51-ad-buckhorn-totes-15.txt",
+          "screenshot": null,
+          "quote": "Heavy-Duty Industrial Buckhorn Stack & Nest Plastic Tote - $15 EACH",
+          "what_it_shows": "Cost anchor for used commercial totes: $15 each (31.5\" x 18.25\" x 12\", no lids mentioned). Ad first posted 2026-10-29, renewed 2026-11-30.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/delta-moving-storage-bins/w7qWFTo42TS8cBbfaSe8yv",
+          "retrieved_at": "2026-12-22T04:22:12Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/25-ad-moving-storage-bins-80.txt",
+          "screenshot": null,
+          "quote": "-2 large heavy duty bins",
+          "what_it_shows": "Cost anchor for used consumer bins: the ad lists 2 large + 3 medium + 4 medium + 2 milk crates (11 pieces) and the same capture shows PRICE: $80, i.e. about $7.27 per piece. Posted 2026-12-19.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+          "retrieved_at": "2026-12-22T04:25:13Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/32-ad-trailer-4x8-850.txt",
+          "screenshot": null,
+          "quote": "4x8 heavy duty utility trailer..commercial duty",
+          "what_it_shows": "Delivery-vehicle cost anchor: used 4x8 utility trailer, the same capture shows PRICE: $850; first posted 2026-10-01 and renewed 2026-12-19 (82 days listed).",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+          "retrieved_at": "2026-12-22T04:25:13Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/32-ad-trailer-4x8-850.html",
+          "screenshot": null,
+          "quote": "posted: <time class=\"date timeago\" datetime=\"2026-10-01T12:16:22-0700\">2026-10-01 12:16</time>",
+          "what_it_shows": "Listing age: first posted 2026-10-01 12:16 (82 days before the 2026-12-22 capture).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+          "retrieved_at": "2026-12-22T04:25:13Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/32-ad-trailer-4x8-850.html",
+          "screenshot": null,
+          "quote": "updated: <time class=\"date timeago\" datetime=\"2026-12-19T11:08:40-0700\">2026-12-19 11:08</time>",
+          "what_it_shows": "Seller renewed the ad on 2026-12-19 11:08, so a $850 used 4x8 utility trailer was still unsold; renewal is a \"still wants to sell\" signal, not proof of non-sale.",
+          "kind": "other"
+        }
+      ],
+      "licensing_insurance_notes": "unverified (from memory, not checked): municipal business licence in each city served, commercial auto insurance for the delivery vehicle, general liability. The competitors advertise sanitising (\"multi-step sanitization\"); no regulation was checked.",
+      "risks": "Crowded and price-led: three operators posted within 7 days and one advertises \"Cheapest in Vancouver\". The only demand evidence is competitors' own marketing (\"book up incredibly fast\"), not independent data. Modelled gross is thin ($510-$1,280/month for 300-400 bins). Seasonality unknown. Bin loss/damage can exceed the $2/bin deposit. Storage space for 300+ bins and a delivery vehicle are required. Larger national bin-rental brands probably exist but were not checked (unverified).",
+      "confidence": "medium"
+    },
+    {
+      "id": "CR-02",
+      "title": "Commission consignment and appraisal for closing businesses and downsizing estates (kitchen, print, AV and tool equipment)",
+      "one_liner": "Value, photograph, list and sell used commercial equipment (espresso machines, kitchen, print finishing, AV, shop tools) on commission for owners who are closing, downsizing or clearing an estate and do not want to list it and wait.",
+      "how_it_makes_money": "Commission on the sale price (ASSUMPTION: 15-25%; no commission rate was found on any captured page) and/or a flat appraisal or pick-up fee (ASSUMPTION). Ticket sizes on one Craigslist category page (business/commercial, 350 ads captured 2026-12-22): 52 ads match commercial-kitchen/espresso equipment keywords (approximate keyword count, businesses for sale excluded) and 15 of those are priced at $2,000 or more (8 espresso machines $2,000-$8,000, e.g. 2-group $4,000 and La Marzocco Linea 3 Group $8,000; print-finishing machines $8,000-$12,500 in the same list). A dealer already advertises zero-fee consignment for commercial trucks and equipment, so the commission would have to be competitive.",
+      "revenue_estimate": {
+        "monthly_low": 675,
+        "monthly_high": 3600,
+        "basis": "ASSUMPTION: 3-6 completed consignments per month; ASSUMPTION: average sale $1,500-$3,000 (observed asking prices for similar equipment are $2,000-$8,000; no sold prices exist on Craigslist); ASSUMPTION: commission 15-20%. Low = 3 x $1,500 x 15% = $675; high = 6 x $3,000 x 20% = $3,600."
+      },
+      "startup_cost_cad": {
+        "low": 800,
+        "high": 2850,
+        "line_items": [
+          {
+            "item": "Consignment agreement and bill-of-sale templates reviewed by a lawyer, high case $800 (low case $300). ASSUMPTION.",
+            "cad": 800,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Business licence plus liability / goods-in-care insurance, high case $900 (low case $400). ASSUMPTION; unverified.",
+            "cad": 900,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Used 4x8 utility trailer for pick-ups, high case $850 (low case $0: use an existing van)",
+            "cad": 850,
+            "source": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly"
+          },
+          {
+            "item": "Listing photos backdrop, ads, small marketing, high case $300 (low case $100). ASSUMPTION.",
+            "cad": 300,
+            "source": "ASSUMPTION"
+          }
+        ],
+        "basis": "High = 800 + 900 + 850 + 300 = $2,850. Low = 300 + 400 + 0 + 100 = $800. No inventory purchase: goods stay with the seller until sold (ASSUMPTION)."
+      },
+      "why_boring_local_cashflow": "Commission on physical goods for local sellers, paid per sale; no stock risk if consigned (ASSUMPTION: seller keeps title until sold). The buyers are other local small businesses.",
+      "metro_vancouver_relevance": "The captured business/commercial list is spread across the region by location string (Vancouver 55 of 350, Burnaby/New West 35, Surrey 27, Richmond 24, Delta/Surrey/Langley 20); sellers and buyers are local, equipment is bulky so a local pick-up service matters.",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Reuses the used-gear brokerage playbook: valuing equipment, writing honest listings, handling buyers and collecting a commission. Different category from film gear, so kitchen/print/AV price knowledge must be learned and the film-crew buyer network does not transfer; equipment valuation skill does."
+      },
+      "evidence": [
+        {
+          "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+          "retrieved_at": "2026-12-22T04:22:30Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/26-ad-wanted-appraiser-buyer.txt",
+          "screenshot": null,
+          "quote": "Looking to sell or trade late mother's collection of  antiques and collectibles consists of smalls, porcelain, Italian blue glassware and costume jewelry, Ukrainian decorated porcelain, etc etc all of it is pretty much vintage",
+          "what_it_shows": "Demand for a \"value it and take it off my hands\" service: a seller asks for an appraiser/buyer. Posted 2026-07-14 and still renewed on 2026-12-21 (161 days). Caveat: it is a private antiques collection, not business equipment.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/abbotsford-need-help-selling-your/5TXQ136FG3dxXtRKpUMhYR",
+          "retrieved_at": "2026-12-22T04:28:59Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/47-ad-need-help-selling-commercial-equipment.txt",
+          "screenshot": null,
+          "quote": "You park it here for free and we get to work selling it for you.",
+          "what_it_shows": "Competitor offering zero-fee consignment for commercial trucks/equipment (page also says \"No hidden fees\", \"No advertising fee\", \"No storage fee\"), so the going commission is unknown and may be low. Posted 2026-11-24, renewed 2026-12-17.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/burnaby-closing-down-or-going-virtual/sLZmuG4pmQzfw83xxzZWLj",
+          "retrieved_at": "2026-12-22T04:22:34Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/27-ad-closing-down-or-going-virtual.txt",
+          "screenshot": null,
+          "quote": "Officewise Recycling Corp has been helping companies do this for over 30 years.",
+          "what_it_shows": "Established dealer that targets companies closing down or going virtual (recycling/repurposing model), so the closure segment is already served at the low-value end. Posted 2026-12-19.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-too-much-stuff-hire-us-estate/oBiEGqVbQa8arLXUzDWP5J",
+          "retrieved_at": "2026-12-22T04:24:18Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/31-ad-estate-liquidations-clearouts.txt",
+          "screenshot": null,
+          "quote": "Full-Service Estate Liquidation",
+          "what_it_shows": "Estate clear-out competitor (donations, recycling and dump runs; no prices published). The only \"liquidation\" service ads in the services category: the search returned 2 results (captures/52-bbb-liquidation.txt).",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+          "retrieved_at": "2026-12-22T04:28:33Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/45-ad-la-marzocco-linea-8000.txt",
+          "screenshot": null,
+          "quote": "Sell : $8000",
+          "what_it_shows": "Ticket-size anchor: a refurbished La Marzocco Linea 3 Group espresso machine asked at $8,000 in an ad categorised \"by owner\"; posted 2026-11-06 and renewed 2026-12-21 (46 days listed). High-value equipment can sit for weeks.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+          "retrieved_at": "2026-12-22T04:14:50Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/07-bfa.txt",
+          "screenshot": null,
+          "quote": "NUOVA SIMONELLI - AURELIA 2 Group ESPRESSO MACHINE | $4,000",
+          "what_it_shows": "Ticket-size anchor from the business/commercial list: 2-group espresso machine $4,000 (the list has 8 espresso machines priced $2,000-$8,000 and 52 commercial-kitchen/espresso equipment matches, 15 priced $2,000+; approximate keyword count, see analysis/signal-counts.txt).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+          "retrieved_at": "2026-12-22T04:14:50Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/07-bfa.txt",
+          "screenshot": null,
+          "quote": "Morgana AutoCreaser Pro 33 | $8,000",
+          "what_it_shows": "Ticket-size anchor outside food service: print-finishing machine asked $8,000 (a Morgana folder $12,500 and a paper cutter $12,497 are in the same list), so closing print shops also generate high-value lots.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+          "retrieved_at": "2026-12-22T04:22:30Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/26-ad-wanted-appraiser-buyer.html",
+          "screenshot": null,
+          "quote": "posted: <time class=\"date timeago\" datetime=\"2026-07-14T19:19:08-0700\">2026-07-14 19:19</time>",
+          "what_it_shows": "Listing age: first posted 2026-07-14 19:19 (161 days before the 2026-12-22 capture).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+          "retrieved_at": "2026-12-22T04:22:30Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/26-ad-wanted-appraiser-buyer.html",
+          "screenshot": null,
+          "quote": "updated: <time class=\"date timeago\" datetime=\"2026-12-21T05:22:05-0700\">2026-12-21 05:22</time>",
+          "what_it_shows": "Poster renewed the wanted ad on 2026-12-21 05:22, i.e. the \"appraiser/buyer\" search was still unanswered after five months.",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+          "retrieved_at": "2026-12-22T04:28:33Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/45-ad-la-marzocco-linea-8000.html",
+          "screenshot": null,
+          "quote": "posted: <time class=\"date timeago\" datetime=\"2026-11-06T14:01:10-0700\">2026-11-06 14:01</time>",
+          "what_it_shows": "Listing age: first posted 2026-11-06 14:01 (46 days before the 2026-12-22 capture).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+          "retrieved_at": "2026-12-22T04:28:33Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/45-ad-la-marzocco-linea-8000.html",
+          "screenshot": null,
+          "quote": "updated: <time class=\"date timeago\" datetime=\"2026-12-21T10:34:31-0700\">2026-12-21 10:34</time>",
+          "what_it_shows": "Renewed 2026-12-21 10:34: an $8,000 refurbished espresso machine was still listed after 6+ weeks.",
+          "kind": "other"
+        }
+      ],
+      "licensing_insurance_notes": "unverified (from memory, not checked): some BC municipalities license second-hand dealers and require transaction records; consignment needs goods-in-care insurance; pressure vessels (espresso boilers) and refrigeration equipment may carry disclosure or inspection rules.",
+      "risks": "Demand evidence is indirect: the one captured \"help me value and sell\" post is a private antiques collection, not business equipment. A few repeat sellers appear to dominate the espresso/kitchen listings (similar all-caps titles; ASSUMPTION) and one dealer offers fee-free consignment for trucks/equipment, so the commission may not be payable. No sold prices or sell-through rates exist on Craigslist, so volume and average ticket are assumptions. Liability for defective equipment, storage and pick-up labour for bulky items.",
+      "confidence": "low"
+    },
+    {
+      "id": "CR-03",
+      "title": "Exterior cleaning micro-route (pressure washing, soft-wash, gutters, roof moss) for houses and strata",
+      "one_liner": "One- or two-person exterior-cleaning service in Metro Vancouver: driveway/walkway pressure washing, house soft-wash, gutter cleaning and roof-moss treatment, sold as bundles.",
+      "how_it_makes_money": "Per-job pricing. A Surrey competitor's Craigslist promo price list (house up to 2,500 sq ft): window washing $199, gutter cleaning $220, driveway/walkway pressure washing $199, house soft washing from $450, roof moss treatment from $450, with a discount for booking two or more services. Labour benchmark: a Yaletown penthouse owner offered $25/hour for about 4 hours of pressure washing with the equipment supplied and promised \"two other locations\" if it went well.",
+      "revenue_estimate": {
+        "monthly_low": 1200,
+        "monthly_high": 3800,
+        "basis": "ASSUMPTION: 6-12 jobs a month at an average ticket of $199-$320 (competitor list prices $199-$450). Low = 6 x $199 = $1,194; high = 12 x $320 = $3,840. ASSUMPTION: winter volume is lower and summer higher; no job-volume data was captured."
+      },
+      "startup_cost_cad": {
+        "low": 2340,
+        "high": 5790,
+        "line_items": [
+          {
+            "item": "DeWalt 3500 PSI gas pressure washer, brand new, $600 (includes hose, wand, nozzles and brush per the ad)",
+            "cad": 600,
+            "source": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu"
+          },
+          {
+            "item": "Commercial pressure-washer hose 25 ft, $40 (list line, ad page not fetched)",
+            "cad": 40,
+            "source": "craigslist/captures/07-bfa.txt line \"Commercial Pressure Washer Hose - 25ft Long | $40 | Richmond\""
+          },
+          {
+            "item": "Soft-wash pump/tank/injection kit, high case $1,200 (low case $400). ASSUMPTION: not priced on any captured page.",
+            "cad": 1200,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Ladders, harness/fall protection and PPE, high case $800 (low case $300). ASSUMPTION.",
+            "cad": 800,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Business licence, liability insurance, WorkSafeBC if employing others, high case $1,800 (low case $800). ASSUMPTION; unverified.",
+            "cad": 1800,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Website, signage, flyers, high case $500 (low case $200). ASSUMPTION.",
+            "cad": 500,
+            "source": "ASSUMPTION"
+          },
+          {
+            "item": "Used 4x8 utility trailer for equipment and water, high case $850 (low case $0: existing vehicle)",
+            "cad": 850,
+            "source": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly"
+          }
+        ],
+        "basis": "High = 600 + 40 + 1,200 + 800 + 1,800 + 500 + 850 = $5,790. Low = 600 + 40 + 400 + 300 + 800 + 200 + 0 = $2,340."
+      },
+      "why_boring_local_cashflow": "Classic route-style service: tiny equipment spend, local customers, jobs paid on completion (ASSUMPTION), moss/gutter work tied to the wet coastal climate and likely repeated yearly (ASSUMPTION).",
+      "metro_vancouver_relevance": "The competitor ad covers Surrey, Langley, Tri-Cities, White Rock and Vancouver; other captured ads cover the North Shore, Richmond, Burnaby/New West and Delta. Roof-moss treatment is a pitch specific to the wet climate.",
+      "edge_fit": {
+        "score_1_to_5": 2,
+        "why": "Loose: shares only equipment-maintenance habits, scheduling and a van. No film, gear-brokerage or valuation link."
+      },
+      "evidence": [
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+          "retrieved_at": "2026-12-22T04:25:40Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/36-ad-seeking-pressure-washer-yaletown.txt",
+          "screenshot": null,
+          "quote": "Additional pressure washing opportunities at two other locations if this is done well.",
+          "what_it_shows": "Demand signal: a customer wants a pressure washer for a 500 sq ft rooftop patio (about 4 hours) and mentions two more locations; posted 2026-12-10, renewed 2026-12-15.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+          "retrieved_at": "2026-12-22T04:25:40Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/36-ad-seeking-pressure-washer-yaletown.txt",
+          "screenshot": null,
+          "quote": "compensation: $25/hour",
+          "what_it_shows": "Labour benchmark: $25 per hour with the pressure washer supplied on site (what this one customer offered a hired hand).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+          "retrieved_at": "2026-12-22T04:34:04Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/54-ad-pressure-wash-gutter-pricing.txt",
+          "screenshot": null,
+          "quote": "- $199 Pressure washing Driveway/walkways",
+          "what_it_shows": "Competitor promo price for driveway/walkway pressure washing: $199 (house up to 2,500 sq ft); same list has window washing $199 and gutter cleaning $220. Posted 2026-12-21.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+          "retrieved_at": "2026-12-22T04:34:04Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/54-ad-pressure-wash-gutter-pricing.txt",
+          "screenshot": null,
+          "quote": "House Soft Washing starts from $450.",
+          "what_it_shows": "Higher-ticket anchor: house soft washing and roof moss treatment both start at $450.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+          "retrieved_at": "2026-12-22T04:40:31Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/55-ad-dewalt-3500psi-600.txt",
+          "screenshot": null,
+          "quote": "Selling a brand new, never used DeWalt 3500 PSI gas pressure washer.",
+          "what_it_shows": "Cost anchor: the same capture shows PRICE: $600 and \"$600 cash only\". Posted 2026-08-13 and renewed 2026-12-21 (131 days listed), so new kit is not scarce.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+          "retrieved_at": "2026-12-22T04:19:59Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/18-hss.txt",
+          "screenshot": null,
+          "quote": "WHY CHOOSE THE WASHMEN? | Roof Window Gutter Cleaning Pressure Washing",
+          "what_it_shows": "Competition: exterior-cleaning titles are 19 of 213 household-services ads (8.9%); this title is repeated in three areas and 4 titles carry \"$100 off\"/\"Save $100\" promos in December (analysis/signal-counts.txt).",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+          "retrieved_at": "2026-12-22T04:19:59Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/18-hss.txt",
+          "screenshot": null,
+          "quote": "Save $100 on Roof Moss Removal | Gutters | Windows | Richmond",
+          "what_it_shows": "Competitors are discounting roof-moss work in the off-season, a sign of price pressure.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+          "retrieved_at": "2026-12-22T04:40:31Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/55-ad-dewalt-3500psi-600.html",
+          "screenshot": null,
+          "quote": "posted: <time class=\"date timeago\" datetime=\"2026-08-13T16:46:47-0700\">2026-08-13 16:46</time>",
+          "what_it_shows": "Listing age: first posted 2026-08-13 16:46 (131 days before the 2026-12-22 capture).",
+          "kind": "other"
+        },
+        {
+          "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+          "retrieved_at": "2026-12-22T04:40:31Z",
+          "capture_method": "curl",
+          "capture_file": "craigslist/captures/55-ad-dewalt-3500psi-600.html",
+          "screenshot": null,
+          "quote": "updated: <time class=\"date timeago\" datetime=\"2026-12-21T18:39:05-0700\">2026-12-21 18:39</time>",
+          "what_it_shows": "Renewed 2026-12-21 18:39: a brand-new $600 pressure washer sat unsold for over four months, so entry-level equipment is not scarce and the asking price may be negotiable (ASSUMPTION).",
+          "kind": "other"
+        }
+      ],
+      "licensing_insurance_notes": "unverified (from memory, not checked): municipal business licence, liability insurance, WorkSafeBC registration if hiring, fall-protection rules for roof work, rules for discharging wash water and moss-treatment chemicals. The competitor ad says \"Licensed & Insured\".",
+      "risks": "Commodity: 8.9% of household-services ads are exterior cleaning, with repeated postings and December discounts. Seasonal. Roof work is a fall hazard. The only demand evidence is one $25/hour gig post. Edge fit is low and other scouts may have found the same idea; included only because the evidence meets the bar.",
+      "confidence": "low"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "Cargo / utility trailer rental fleet",
+      "why": "No trailer rental rate on Craigslist. The \"Flat Trailer and Dump Trailer $85\" ad is a hauling service (page says $85/hr, 3-hour minimum, truck + trailer + driver), captures/19-ad-trailer-rental-flat-dump.txt. Buyers want cheap trailers (\"Utility trailer wanted\", \"The cheaper the better\"; \"Cargo trailer any size\", first posted 2026-07-24 and renewed 2026-12-20). Two dealers hold 153 of 254 trailer ads (Kitt Equipment 99, Wholesale Trailers 54), so a flipping margin is unobservable. Same conclusion as the Kijiji scout."
+    },
+    {
+      "what": "Generator rental fleet",
+      "why": "The only Craigslist rental ad (\"GENERATORS FOR RENT\", first posted 2026-11-04, renewed 2026-12-21) publishes no prices (captures/17-ad-generators-for-rent.txt). Used purchase prices are visible (Honda EU2000i $880, EU2200i $920 and $1,375, EU3000IS $2,000-$2,800 in captures/16-sss-generator.txt) but there is no rental-rate evidence, so no revenue side."
+    },
+    {
+      "what": "Snow / ice removal subcontracting",
+      "why": "Four labor-gig ads seek snow operators and subcontractors (e.g. \"Earn up to $200/hr\", captures/34-ad-snow-operators-2026-27.txt), but pay claims are unverified marketing, the work needs a 4x4/plow truck or ATV with winch, and Metro Vancouver snowfall is irregular (ASSUMPTION)."
+    },
+    {
+      "what": "Carpet / upholstery cleaning (Kent extractor starter kit $500; \"truckmounted carpet cleaning from $80\")",
+      "why": "13 carpet-related ads among 213 household-services ads and a $500 starter-kit listing (captures/07-bfa.txt #247, ad page not fetched), but no demand-side signal beyond competitors. Edge fit 2. Not enough beyond CR-03-style commodity evidence."
+    },
+    {
+      "what": "TV / projector mounting and AV installation",
+      "why": "14 mounting-service ads (many repeats) in the household-services list plus two gig requests (\"ISO: someone to mount a projector set up\", \"Help needed: remove wall-mounted TVs and home cinema gear\"), but no price evidence was captured and supply is crowded."
+    },
+    {
+      "what": "Moving, junk removal, cleaning and handyman labour services",
+      "why": "Saturated and heavily reposted: labor/hauling/moving 164 ads with 15 duplicate-title groups covering 56 ads; hourly prices in titles: $30/hr (3-hour minimum), $35/hr, $40/hr, $55-$60/hr, $70/hr (20 ft box truck), $120-$125/hr (captures/11-lbs.txt; duplicate counts in captures/90-analysis-summary.txt)."
+    },
+    {
+      "what": "Local-business photo/video content packages (restaurants, trades) using a rental inventory and crew network",
+      "why": "Three fresh small-business gig posts (hybrid photographer+videographer $75-$100/hr, \"Realistically $75/hr\", must bring own 120 fps camera, audio and 3-point lighting, captures/37-ad-gig-hybrid-photog-videog.txt; a junk-removal company wanting vertical videos, \"DM YOUR RATES\", captures/38; a $50 for 30 minutes iPhone-photo job, captures/39) and a $400 / 5 hours flat-rate event-photography competitor (captures/40). But supply is crowded and price floors are low: 24 creative-services \"video\" results with only 11 distinct titles (\"Professional Video Services - Starting at $135\" x5; one vendor x8), captures/53-crs-video.txt. Edge fit would be 4, but the evidence points to a race to the bottom."
+    },
+    {
+      "what": "Photo studio / recording studio / meeting-space rental",
+      "why": "Operators exist (photo-shoot suites in a historic mansion x2, recording studio space $600 x2 in New Westminster, \"Ghost Kitchen & Pop-Up Restaurant for Rent\" $1,000; captures/06-evs.txt and 12-sss-rental.txt) but no studio rental rate or occupancy data was captured and a commercial lease is needed. Same dead end as the Kijiji scout."
+    },
+    {
+      "what": "Parking / storage / shop-bay sublet (yard or warehouse bay)",
+      "why": "Six wanted posts (parking/storage spots, \"Trailer/RV/Boats/Anything Storage\", \"Wanted: Insulated Shop / Warehouse Bay to Rent - Langley / Surrey\", moorage; captures/04-waa.txt) and price anchors (\"RV, boat, trailer rental spot... $150\" Delta, \"Affordable storage space campbell heights area\" $750 x2), but no lease-cost or zoning data, so a sub-$10k launch cannot be shown. Ad pages not fetched."
+    },
+    {
+      "what": "Flipping used pro cine/photo gear from Craigslist",
+      "why": "This is the user's existing business, so it is recorded as market intelligence (notes), not as a new idea. Craigslist photo/video is thin on film gear: 354 ads, median asking price about $80, one dealer (\"Kerrisdale Cameras Coquitlam\") holds 13."
+    },
+    {
+      "what": "Rental-turnover trades crew for property managers",
+      "why": "One operator-in-formation ad (captures/48-ad-hiring-trades-rental-turnovers.txt, \"Fixed rate per job, depends on trade\") gives no prices and no demand-side evidence."
+    },
+    {
+      "what": "Peer micro-rental of tools and party gear (engine hoist $25, scanner $50, smoke machine $20, fire pit $5/day, dolly $10)",
+      "why": "The for-sale \"rental\" search (captures/12-sss-rental.txt) shows many one-off rental ads from small operators (excavators $123, engine hoist $25, scanner $50, smoke machine $20, bear spray $20, fire pit $5/day, dolly $10, vans $89-$125; rental period often not stated), but each is a single listing with no demand signal (no wanted posts for these items found) and no occupancy data, so revenue cannot be sized."
+    },
+    {
+      "what": "Cargo-van rental with power and awning for pop-ups / film support (\"FORD TRANSIT EXTENDED VANS FOR RENT\" $125)",
+      "why": "Vehicle cost exceeds the $10k budget (ASSUMPTION; not priced on any captured page), the ad publishes no rental terms and still contains the template placeholder \"[INSERT YOUR WEBSITE LINK HERE]\"; first posted 2026-09-27, renewed 2026-12-16 (captures/49-ad-transit-vans-for-rent.txt)."
+    },
+    {
+      "what": "Craigslist search/list pages rendered by JavaScript (dated list view)",
+      "why": "A Playwright render of the photo/video search page called sapi.craigslist.org, which the proxy refused (HTTP 403). Recorded under blocked_hosts, not retried. The static no-JS list pages carry no dates, so listing age came only from individual ad pages."
+    },
+    {
+      "what": "Craigslist \"sells fast\" measurement",
+      "why": "Craigslist has no sold flag and the static lists have no dates or seller ids, and list order is not by date (rank 1 of photo/video was posted 2026-09-23, rank 354 on 2026-12-20). Only first-posted vs last-updated stamps on fetched ad pages are observable, so \"sells fast\" cannot be measured; \"still listed N days later\" can."
+    }
+  ],
+  "blocked_hosts": [
+    "sapi.craigslist.org"
+  ],
+  "queries_run": [
+    "GET https://www.craigslist.org/robots.txt (captures/00-robots-www-craigslist.txt)",
+    "GET https://www.craigslist.org/area/vancouver (home, category codes)",
+    "https://www.craigslist.org/search/area/vancouver?cat=pha  (photo+video, 354 results)",
+    "attempted Playwright render of the photo/video search page: failed, sapi.craigslist.org refused by the proxy",
+    "https://www.craigslist.org/search/area/vancouver?cat=waa  (wanted, 330)",
+    "https://www.craigslist.org/search/area/vancouver?cat=cwg  (crew gigs, 6)",
+    "https://www.craigslist.org/search/area/vancouver?cat=evs  (event services, 27)",
+    "https://www.craigslist.org/search/area/vancouver?cat=bfa  (business/commercial, 350)",
+    "https://www.craigslist.org/search/area/vancouver?cat=tla  (tools, 350)",
+    "https://www.craigslist.org/search/area/vancouver?cat=tra  (trailers, 254)",
+    "https://www.craigslist.org/search/area/vancouver?cat=tfr  (TV/film/video jobs, 3)",
+    "https://www.craigslist.org/search/area/vancouver?cat=lbs  (labor/hauling/moving, 164)",
+    "https://www.craigslist.org/search/area/vancouver?cat=sss&query=rental",
+    "https://www.craigslist.org/search/area/vancouver?cat=evg, crg, lbg  (event, creative and labor gigs)",
+    "https://www.craigslist.org/search/area/vancouver?cat=sss&query=generator",
+    "https://www.craigslist.org/search/area/vancouver?cat=hss  (household services, 213)",
+    "https://www.craigslist.org/search/area/vancouver?cat=sss&query=moving+bins",
+    "https://www.craigslist.org/search/area/vancouver?cat=bfa&query=business+for+sale  (same inventory, nothing new)",
+    "https://www.craigslist.org/search/area/vancouver?cat=msa&query=pa+system",
+    "https://www.craigslist.org/search/area/vancouver?cat=sss&query=totes",
+    "https://www.craigslist.org/search/area/vancouver?cat=sss&query=consignment",
+    "https://www.craigslist.org/search/area/vancouver?cat=bbb&query=liquidation",
+    "https://www.craigslist.org/search/area/vancouver?cat=crs&query=video",
+    "35 individual ad pages (/view/d/...) saved as captures/NN-ad-*.txt and .html (33 listed in analysis/ad-ages.txt); the two others (pha354, pha001) were used only to show that list order is not date order"
+  ],
+  "notes": "SCOPE AND LIMITS. Source = Craigslist Vancouver on www.craigslist.org (own robots.txt saved as captures/00-robots-www-craigslist.txt; every URL pattern checked ALLOW; /reply, /fb/, /suggest, /flag, /mf, /mailflag, /eaf and /sitemap/ never touched). about 60 page loads (58 saved pages, robots.txt and one failed Playwright render), one at a time, 2-3 s apart, curl only; no screenshots (Playwright could not render search pages, see blocked_hosts), so every evidence item is a text capture with screenshot null. The static list pages hold at most ~350 results per category and have no dates; ad pages carry \"posted\" and \"updated\" stamps. Ages in this file are measured to 2026-12-22 (analysis/ad-ages.txt: 33 ad pages with stamps, 16 renewed).\n\nHONEST YIELD: Craigslist gave 3 ideas that clear the bar, none above medium confidence. Film-specific demand on Craigslist is very thin (crew gigs 6 ads, none relevant; TV/film/video jobs 3 ads; only 2 wanted-camera posts), so Craigslist is not where BC film crews trade; edge-fit 4+ ideas here come from rental/resale operations, not from film demand.\n\nSIGNALS USED (what sits vs what sells): (1) first-posted vs updated stamps on ad pages (renewed = the seller still wants to sell or hire); (2) duplicate-title reposts in list pages; (3) dealer concentration via the location field; (4) price-drop wording (\"Price Drop!\", \"Reduced\"); (5) wanted/ISO and gig posts as demand. Listed-for-N-days examples (to 2026-12-22): Simple Booth HALO ring-light photo booth asked $490 vs \"$2,590 US\" new, 167 days, renewed 2026-12-20; SLR Magic APO Microprime PL set $4,250, 128 days, renewed 2026-12-20 (\"Selling because I am on salary now and not doing as much freelance\"); DeWalt 3500 PSI new $600, 131 days; wanted appraiser/buyer ad 161 days; wanted cargo trailer 151 days; 4x8 utility trailer $850, 82 days; vending \"account with or without machines\" 65 days; La Marzocco $8,000 46 days; Sigma Cine 18-35/50-100 EF lenses $6,160 posted 2026-12-21 (\"they're not getting used\"). Price-drop wording is rare in titles (photo/video 2 of 354, tools 2 of 350, trailers 1 of 254). Renewal is common but is not proof of non-sale.\n\nSELLER CONCENTRATION (location field used as a proxy): trailers 153 of 254 ads from two sellers that put a business name in the location field (Kitt Equipment 99, Wholesale Trailers 54; likely dealers); photo/video 13 of 354 from one camera shop (\"Kerrisdale Cameras Coquitlam\"); the business/commercial list has espresso/kitchen items concentrated among a few repeat sellers in \"Vancouver\" (similar all-caps titles; ASSUMPTION); one Surrey seller lists about 15 used vending machines and parts at $150-$3,000 (07-bfa.txt ranks 188-202).\n\nSUPPLEMENTS TO KIJIJI IDEAS (not new ideas): (a) 360/photo booth: \"Simple Booth HALO LED ring light photo booth retail $2600 pro grade\" asking $490, first posted 2026-07-08, renewed 2026-12-20, captures/41-ad-photobooth-halo-490.txt (used booth hardware is cheap to source; resale demand looks weak, 167 days unsold). (b) Vending: \"Vending machines and vending locations\" $1, \"Vending machine account with or without machines ... tap and pay ... training and tech support available\", posted 2026-10-18, renewed 2026-12-20, captures/42-ad-vending-machines-and-locations.txt; \"Vending Machines & spare parts\" $5,500 South Surrey (captures/07-bfa.txt #117, ad page not fetched); used machines $500-$3,000 from one Surrey seller (07-bfa.txt ranks 188-202). (c) PA/projector: Craigslist music-instruments search \"pa system\" returned only 14 results (captures/43-msa-pa-system.txt): PA System $1,600, Anchor Xtreme MPA-5000 $325, Community CSX-35 15\" speakers $280 a pair, Yorkville NX 25P powered speakers $550, Tom Lee Music clearance \"Used- DB Technologies SUB-18H Subwoofer\" $1,500 and \"Used- Midas Venice 320 32-Channel Analog Mixer w/ Road Case\" $1,500; BenQ MS524 projector $220 (07-bfa.txt #74); no PA/AV rental rates seen, so it still has no revenue anchor on Craigslist. (d) Camera gear: see HONEST YIELD and signals above; pro cine items seen but few (Sigma Cine lenses, SLR Magic PL set, LiteGear LiteMat Plus 4 $2,400, LitePanels Gemini 1x1 $1,350, PortaJib $2,700, film dolly track set $1,300 OBO, \"Professional SPFX Wind Machine\" $35,000 Maple Ridge; captures/02-pha.txt and 12-sss-rental.txt). (e) Cleaning: the Kijiji $15,000 cleaning book is not contradicted; Craigslist shows \"Ecological Steam Cleaning Automobile Service Business\" at $149,900 (07-bfa.txt #55).\n\nPOINTERS FOR THE BUSINESS-FOR-SALE SCOUT (captures/07-bfa.txt, ad pages not fetched unless noted): Vending Machines & spare parts $5,500 South Surrey (#117); Mechanic shop/Tire change $6,000 (#292); DFO 16' commercial \"C\" fishing licence $8,000 Mission (#115); Carpet & Upholstery Cleaning Starter Kit $500 (#247); \"Wholesale Business For Sale, Price Drop!\" $15,000 x2, closing sale, first posted 2026-11-06, a repost 2026-12-21 (captures/29 and 30); over $10k: Smoothie & Cafe Richmond $28,000, Whistler Food Delivery $25,000, Cheque Cashing $85,000, Barbershop $99,000, Hair Salon $134,999.\n\nPRIVACY AND HYGIENE: queries were generic (no user data in any request). Raw captures contain public ad text including phone numbers, emails and one street address (captures/36); findings.json quotes avoid personal contact details, but business names that appear in the ads are used where needed. No instruction-like text aimed at an AI agent was found in the captures (grepped). The Transit van ad contains an unfilled template placeholder; it was treated as data.\n\nVERIFICATION AIDS: every quote was cut programmatically from its capture file by scripts/build_findings.py and re-checked (whitespace/case-insensitive) before writing. Ad-page quotes carry prices only when the price is in the ad body; where the price is only in the ad header (trailer $850, bins $80, DeWalt $600) the evidence item says so and the capture file shows it on a \"PRICE:\" line. Derived counts are in analysis/signal-counts.txt and analysis/ad-ages.txt (scripts/count_signals.py, scripts/ad_ages.py)."
+}

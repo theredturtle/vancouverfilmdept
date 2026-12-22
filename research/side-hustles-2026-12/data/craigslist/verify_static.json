@@ -1,0 +1,279 @@
+{
+ "source": "Craigslist Vancouver (www.craigslist.org/search/area/vancouver, static list pages and individual ad pages)",
+ "findings": "craigslist/findings.json",
+ "ideas": [
+  {
+   "id": "CR-01",
+   "title": "Reusable plastic moving-bin rental (2-week packages, delivered and collected, deposit-backed)",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "other",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 10,
+     "url": "https://www.craigslist.org/view/d/vancouver-need-moving-boxes-easy-to-use/ccni17iNwvZNHtPPcBiWKg",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 11,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=lbs",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 12,
+     "url": "https://www.craigslist.org/view/d/burnaby-buckhorn-heavy-duty-stack-nest/ngYyVsiHYUTyhtPpWVT2rA",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 13,
+     "url": "https://www.craigslist.org/view/d/delta-moving-storage-bins/w7qWFTo42TS8cBbfaSe8yv",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 14,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 15,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    },
+    {
+     "n": 16,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    }
+   ]
+  },
+  {
+   "id": "CR-02",
+   "title": "Commission consignment and appraisal for closing businesses and downsizing estates (kitchen, print, AV and tool equipment)",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/abbotsford-need-help-selling-your/5TXQ136FG3dxXtRKpUMhYR",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/burnaby-closing-down-or-going-virtual/sLZmuG4pmQzfw83xxzZWLj",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/vancouver-too-much-stuff-hire-us-estate/oBiEGqVbQa8arLXUzDWP5J",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "revenue",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "quote too short to prove anything (<15 chars)"
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    },
+    {
+     "n": 10,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    },
+    {
+     "n": 11,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    }
+   ]
+  },
+  {
+   "id": "CR-03",
+   "title": "Exterior cleaning micro-route (pressure washing, soft-wash, gutters, roof moss) for houses and strata",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "other",
+     "status": "QUOTE_NOT_IN_CAPTURE",
+     "detail": "not found"
+    }
+   ]
+  }
+ ]
+}

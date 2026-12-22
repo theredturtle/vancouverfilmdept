@@ -1,0 +1,334 @@
+{
+ "source": "Craigslist Vancouver (www.craigslist.org/search/area/vancouver, static list pages and individual ad pages)",
+ "findings": "craigslist/findings.json",
+ "ideas": [
+  {
+   "id": "CR-01",
+   "title": "Reusable plastic moving-bin rental (2-week packages, delivered and collected, deposit-backed)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/view/d/vancouver-moving-bin-rentals-free/3APp65rRb22JDg2Qihn43v",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/vancouver-eco-plastic-moving-box-rental/qc3RMMbDQFzvRdHQqqZKXX",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.craigslist.org/view/d/vancouver-need-moving-boxes-easy-to-use/ccni17iNwvZNHtPPcBiWKg",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u002.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 11,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=lbs",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 12,
+     "url": "https://www.craigslist.org/view/d/burnaby-buckhorn-heavy-duty-stack-nest/ngYyVsiHYUTyhtPpWVT2rA",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u004.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 13,
+     "url": "https://www.craigslist.org/view/d/delta-moving-storage-bins/w7qWFTo42TS8cBbfaSe8yv",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 14,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 15,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u006.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 16,
+     "url": "https://www.craigslist.org/view/d/surrey-south-4x8-heavy-duty-utility/1EKyU11V2Q92hzUa8q11Ly",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u006.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    }
+   ]
+  },
+  {
+   "id": "CR-02",
+   "title": "Commission consignment and appraisal for closing businesses and downsizing estates (kitchen, print, AV and tool equipment)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u007.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/abbotsford-need-help-selling-your/5TXQ136FG3dxXtRKpUMhYR",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u008.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/burnaby-closing-down-or-going-virtual/sLZmuG4pmQzfw83xxzZWLj",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u009.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/vancouver-too-much-stuff-hire-us-estate/oBiEGqVbQa8arLXUzDWP5J",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u010.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u011.html",
+     "status": "LIVE_CHANGED",
+     "detail": "quote too short to prove anything (<15 chars)",
+     "needs_render": false
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u012.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found (start of quote present)",
+     "needs_render": false
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=bfa",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u012.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u007.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/port-coquitlam-central-looking-for/qyzE5Z5NJoTt83EAKaNng9",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u007.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 10,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u011.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 11,
+     "url": "https://www.craigslist.org/view/d/vancouver-la-marzocco-linea-group/x32PQCTZR64YjRSghz5gSQ",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u011.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    }
+   ]
+  },
+  {
+   "id": "CR-03",
+   "title": "Exterior cleaning micro-route (pressure washing, soft-wash, gutters, roof moss) for houses and strata",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u013.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.craigslist.org/view/d/vancouver-seeking-pressure-washer-for/vGPfMd9h2bWaKSbFRKGiEM",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u013.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u014.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.craigslist.org/view/d/surrey-199-gutter-or-windows-cleaning/cLMvtZLTwyLxs5A5TivKyn",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u014.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u015.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u016.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.craigslist.org/search/area/vancouver?cat=hss",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u016.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u015.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    },
+    {
+     "n": 9,
+     "url": "https://www.craigslist.org/view/d/surrey-northeast-brand-new-dewalt-3500/jEEAbu7BAK4yRzPxfhezRu",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/craigslist_u015.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": false
+    }
+   ]
+  }
+ ]
+}

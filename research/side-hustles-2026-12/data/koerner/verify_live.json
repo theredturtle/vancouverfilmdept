@@ -1,0 +1,606 @@
+{
+ "source": "The Koerner Office podcast (Buzzsprout show notes, www.buzzsprout.com/2241079) localised with Kijiji Greater Vancouver listings",
+ "findings": "koerner/findings.json",
+ "ideas": [
+  {
+   "id": "KO-01",
+   "title": "Commercial kitchen & catering equipment rental (convection ovens, hot-holding cabinets) for caterers, food trucks and pop-ups",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16736900-how-to-start-this-337k-yr-service-business-you-ve-never-heard-of-ep-139",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u000.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": false
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u001.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": true
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u002.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/convection-oven/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u001.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u004.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/v-industrial-kitchen-supplies/vancouver/restaurant-refrigerated-equipment-sale-rent-try-buy-from-99-wk/1728639826",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u004.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 11,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/catering-equipment/k0l80003",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u002.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-02",
+   "title": "Used washer/dryer rental with delivery & install (tenants, landlords, short-stay units)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16242746-how-this-23-year-old-profits-by-renting-out-200-used-washers-and-dryers-ep-102",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 11,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/washer-dryer/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u006.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-03",
+   "title": "360\u00b0 / photo-booth rental for weddings, corporate events and wrap parties",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16219528-how-to-turn-your-fear-into-fuel-and-start-a-business-ep-100",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u007.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16219528-how-to-turn-your-fear-into-fuel-and-start-a-business-ep-100",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u007.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u008.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u009.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u009.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u009.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u009.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-04",
+   "title": "Bounce-house / inflatable rental with delivery and set-up",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u010.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u010.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": false
+    },
+    {
+     "n": 3,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u010.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": false
+    },
+    {
+     "n": 4,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16284021-how-to-growth-hack-a-bounce-house-rental-biz-with-1-600-step-by-step-guide-ep-105",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u010.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u011.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": true
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/bouncy-castle/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u011.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/utility-trailer/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u012.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-05",
+   "title": "Piano removal & resale (haul-away service plus flip of saleable instruments)",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16299767-a-billion-dollar-travel-business-idea-hiding-in-plain-sight-ft-connor-ep-106",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u013.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16299767-a-billion-dollar-travel-business-idea-hiding-in-plain-sight-ft-connor-ep-106",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u013.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u014.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/free-piano/k0l80003",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u014.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u015.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u015.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": true
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u015.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u015.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/upright-piano/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u015.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/cargo-van/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u016.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-06",
+   "title": "Small vending-machine route (1-2 machines) in commercial / institutional locations",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/15360386-how-to-build-a-7-figure-vending-machine-business-by-finding-the-best-locations-ep-035",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u017.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/15360386-how-to-build-a-7-figure-vending-machine-business-by-finding-the-best-locations-ep-035",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u017.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.buzzsprout.com/2241079/episodes/14888550-q-a-supplement-biz-father-son-trailer-rental-biz-cooking-dads-biz-ai-chatbot-for-the-shed-biz-tufa-stone-quarry-and-is-the-vending-biz-oversaturated-ep-012-small-business-ideas-and-entrepreneurship",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u018.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.buzzsprout.com/2241079/episodes?page=5",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u019.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u020.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u020.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u020.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/vending-machine/k0l80003",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u020.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u021.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u021.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 11,
+     "url": "https://www.kijiji.ca/v-commercial-office-space-for-sale/burnaby-new-westminster/7145-union-street-burnaby-british-columbia/1733023617",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u021.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "KO-07",
+   "title": "Pop-up / mobile roller-skating rink and skate rental",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/koerner_u022.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": false
+    },
+    {
+     "n": 2,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/koerner_u022.html",
+     "status": "LIVE_OK",
+     "detail": "exact (ignoring whitespace)",
+     "needs_render": false
+    },
+    {
+     "n": 3,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u022.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u022.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.buzzsprout.com/2241079/episodes/16017247-70-margins-in-the-mobile-roller-skating-business-ep-85",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/koerner_u022.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u023.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u023.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/koerner_u023.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/roller-skates/k0l80003",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/koerner_u023.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    }
+   ]
+  }
+ ]
+}

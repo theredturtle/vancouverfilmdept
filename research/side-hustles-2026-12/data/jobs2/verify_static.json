@@ -1,0 +1,412 @@
+{
+ "source": "Indeed (Indeed connector: mcp__Indeed__search_jobs / get_job_details), Metro Vancouver, 2026-12-22 re-run (scout JB)",
+ "findings": "jobs2/findings.json",
+ "ideas": [
+  {
+   "id": "JB-01",
+   "title": "Rental prep and turnaround crew: overflow warehouse / yard labour for lighting, AV, event and equipment rental houses",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://to.indeed.com/aa6h7tqfgd2n",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://to.indeed.com/aad44y66mkmy",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://to.indeed.com/aad44y66mkmy",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 9,
+     "url": "https://to.indeed.com/aad44y66mkmy",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 10,
+     "url": "https://to.indeed.com/aa8rf9zt764j",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 11,
+     "url": "https://to.indeed.com/aa8rf9zt764j",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 12,
+     "url": "https://to.indeed.com/aad6hzjdzqkh",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 13,
+     "url": "https://to.indeed.com/aac989prrthn",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 14,
+     "url": "https://to.indeed.com/aadbwtvrd7sb",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 15,
+     "url": "https://to.indeed.com/aamr2gglbkgr",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    }
+   ]
+  },
+  {
+   "id": "JB-02",
+   "title": "Low-voltage, IP-camera and boardroom-AV installs: one-person subcontractor to Lower Mainland integrators, plus small commercial clients",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://to.indeed.com/aaq424shpqyr",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://to.indeed.com/aa4bzv9tkrmf",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://to.indeed.com/aahhqvvsslxs",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://to.indeed.com/aadspmywg7jx",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://to.indeed.com/aabhydrhry44",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://to.indeed.com/aaxf2mbqgqfs",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://to.indeed.com/aafgt4mt7849",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://to.indeed.com/aaxfxqdqwgld",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 9,
+     "url": "https://to.indeed.com/aa4m82bs2cmh",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 10,
+     "url": "https://to.indeed.com/aafgt4mt7849",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 11,
+     "url": "https://to.indeed.com/aaxfxqdqwgld",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 12,
+     "url": "https://to.indeed.com/aafgt4mt7849",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 13,
+     "url": "https://to.indeed.com/aaxfxqdqwgld",
+     "kind": "other",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 14,
+     "url": "https://to.indeed.com/aaycz7ktbx6q",
+     "kind": "other",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    }
+   ]
+  },
+  {
+   "id": "JB-03",
+   "title": "Mobile wash-and-prep for small rental fleets, dealer lots and commercial fleets (on-site, per vehicle)",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://to.indeed.com/aas7ltb4wzd2",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://to.indeed.com/aas7ltb4wzd2",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://to.indeed.com/aa9jrwyw6jcn",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://to.indeed.com/aa9jrwyw6jcn",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://to.indeed.com/aafkr7nrt9b9",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://to.indeed.com/aafkr7nrt9b9",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://to.indeed.com/aafkr7nrt9b9",
+     "kind": "revenue",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://to.indeed.com/aafkr7nrt9b9",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 9,
+     "url": "https://to.indeed.com/aaf6dm4wyv94",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 10,
+     "url": "https://to.indeed.com/aadjkxp7nmqk",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 11,
+     "url": "https://to.indeed.com/aasgxxz74mhc",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 12,
+     "url": "https://to.indeed.com/aah4hf6wtp2q",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 13,
+     "url": "https://to.indeed.com/aar6qgx96m6h",
+     "kind": "competition",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    }
+   ]
+  },
+  {
+   "id": "JB-04",
+   "title": "Exterior cleaning route: pressure washing, soft wash, gutters and water-fed-pole windows for strata, small commercial and houses (ground and ladder level only)",
+   "flags": [],
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://to.indeed.com/aa7x6q7jsncy",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 2,
+     "url": "https://to.indeed.com/aak7rjhdj22r",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 3,
+     "url": "https://to.indeed.com/aan464qrv2g6",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 4,
+     "url": "https://to.indeed.com/aaj6dblyg7xy",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 5,
+     "url": "https://to.indeed.com/aahhcy7xmkqp",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 6,
+     "url": "https://to.indeed.com/aahhcy7xmkqp",
+     "kind": "demand",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 7,
+     "url": "https://to.indeed.com/aahhcy7xmkqp",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 8,
+     "url": "https://to.indeed.com/aaftr9jszthm",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 9,
+     "url": "https://to.indeed.com/aaftr9jszthm",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 10,
+     "url": "https://to.indeed.com/aat4nsxvqxct",
+     "kind": "cost",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 11,
+     "url": "https://to.indeed.com/aat4nsxvqxct",
+     "kind": "other",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    },
+    {
+     "n": 12,
+     "url": "https://to.indeed.com/aat4nsxvqxct",
+     "kind": "other",
+     "status": "QUOTE_OK",
+     "detail": "exact"
+    }
+   ]
+  }
+ ]
+}

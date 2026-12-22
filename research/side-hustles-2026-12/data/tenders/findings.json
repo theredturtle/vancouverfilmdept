@@ -1,0 +1,539 @@
+{
+  "source": "Municipal/regional bids and tenders: Metro Vancouver awarded-bids PDFs (2023 to Oct 2026), Metro Vancouver purchase-order terms, and the 16 open-bid Detail pages in the metrovancouver.bidsandtenders.ca sitemap. BC Bid, City of Vancouver and City of Surrey data were not obtainable.",
+  "scouted_at": "2026-12-20T03:12:20Z",
+  "ideas": [
+    {
+      "id": "TD-01",
+      "title": "Overflow equipment rental to public utilities: temporary power, bypass pumps and trench/manhole protection (join the roster behind the national chains)",
+      "one_liner": "Rent generators, pumps, hose and trench/manhole protection gear by the day or week to Metro Vancouver's pump stations and treatment plants (and, by inference, member municipalities), via RFQs, direct awards and prequalified rosters.",
+      "how_it_makes_money": "Rental fees billed per day/week/month on a PO or roster call-off, paid net 30 (captured PO terms). Public awards seen: RFQ-size generator rental $75,600 (26-0467), emergency pump rental $101,646 (26-0352), temporary backup power $280,000 (25-708), pump-rental program $1,250,000 (25-157). Rental awards appear in every list year 2023, 2024, 2025 and Jan-Oct 2026, so it recurs. Entry path for a new firm: (1) bid the sub-$100k RFQs, (2) apply if Metro Vancouver re-opens prequalification rosters like RFSQ 25-067 (a re-opening is NOT evidenced; only 3 firms qualified in Aug 2025), (3) sub-rent overflow to the incumbents.",
+      "revenue_estimate": {
+        "monthly_low": 1575,
+        "monthly_high": 6300,
+        "basis": "ASSUMPTION: a new entrant gets overflow/backup work equal to 25% (low) to 100% (high) of ONE RFQ-sized rental per year. Reference job = 26-0467 'Burnaby Mountain Pump Station Generator Rental', $75,600 (captured). Low = 75,600 x 25% / 12 = $1,575/mo; high = 75,600 / 12 = $6,300/mo. ASSUMPTION: listed award amounts are ceilings/estimates, not billings. No unit rental rates or utilisation were captured, so nothing else is modelled."
+      },
+      "startup_cost_cad": {
+        "low": 9000,
+        "high": 35000,
+        "over_budget": true,
+        "line_items": [
+          {
+            "item": "Starter pump kit: 3-4 used trash/diaphragm pumps plus suction/discharge hose and fittings",
+            "cad": 4500,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "Commercial general liability, first-year premium at the $2M-$5M limits Metro Vancouver requires",
+            "cad": 3000,
+            "source": "capture 12-mv-purchase-order-terms.txt (insurance LIMITS only; premium is an ASSUMPTION)"
+          },
+          {
+            "item": "Business licence, WorkSafeBC and bookkeeping set-up (unverified amounts)",
+            "cad": 500,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "Utility trailer / delivery set-up",
+            "cad": 1000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "HIGH CASE ONLY: one used 20-30 kW towable generator (the class of unit in 26-0467 / 25-544)",
+            "cad": 15000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "HIGH CASE ONLY: second pump set, larger trailer, higher insurance limit, 30 days working capital (net-30 terms)",
+            "cad": 11000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          }
+        ],
+        "basis": "ASSUMPTION: every dollar figure above is my own estimate, none comes from a captured price page. Low (9,000) = first four items only (pumps, insurance, licences, trailer) with no generator, i.e. you cannot yet serve a generator RFQ. High (35,000) adds a generator and working capital. Only the insurance LIMITS are sourced (CAD $2M goods / off-site, CAD $5M for services at Metro Vancouver sites, per captured PO terms). The awards seen (generator rental $75,600; pump rental $1.25M) are sized for fleets well above $10k, so this idea is flagged over_budget."
+      },
+      "why_boring_local_cashflow": "Plain equipment rental to a public utility that pays on net-30 terms; Metro Vancouver pump stations and treatment plants appear as rental buyers in every award list I read (2023, 2024, 2025, 2026); no hype required.",
+      "metro_vancouver_relevance": "Metro Vancouver's Burnaby-based utilities run pump stations and treatment plants across Burnaby, Richmond, Delta, Langley, Surrey and the North Shore (e.g. Burnaby Mountain and Sapperton pump stations, Northwest Langley plant in captured award/bid titles). Municipal buyers likely behave the same but are not evidenced here (City of Vancouver and Surrey data were not reachable).",
+      "edge_fit": {
+        "score_1_to_5": 4,
+        "why": "Equipment rental with the same operating muscles as a camera house: prep/test, delivery and pickup, check-in/out, damage and deposit handling, insurance certificates, invoicing. But the gear class is industrial (pumps/gensets), not camera/AV; no camera, AV, lighting, grip or staging rental or service awards appear anywhere in the 2,661 award rows (keyword scans, see notes)."
+      },
+      "evidence": [
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2026-p06.png",
+          "quote": "26-0467 RFQ Burnaby Mountain Pump Station Generator Rental 10-Jun-26 UNITED RENTAL OF CANADA INC $ 75,600 Y",
+          "what_it_shows": "An RFQ-sized public rental: Metro Vancouver awarded a generator rental at $75,600 in June 2026. This is the size of job a small entrant could aim for (award amount as listed; actual billings unknown).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2026-p05.png",
+          "quote": "26-0352 DA Emergency Pump Rental 7-May-26 CANADIAN DEWATERING LTD. $ 101,646 Y",
+          "what_it_shows": "Demand: a direct award for emergency pump rental, $101,646 (May 2026).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2026-p10.png",
+          "quote": "25-157 RFP Industrial Pump Rentals 02-Sep-26 CANADIAN DEWATERING LTD $ 1,250,000 Y 25-157 RFP Industrial Pump Rentals 02-Sep-26 UNITED RENTALS N",
+          "what_it_shows": "A competitive RFP for pump rentals awarded at $1,250,000 (Sep 2026); United Rentals bid and lost; two more bidders (Cooper Equipments, Ridge Meadows Filteration Services) also lost per the same table, so the field is a handful of rental firms.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p17.png",
+          "quote": "Supply of Temporary Backup Power at Cape Horn Pump 25-708 DA 21-Nov-25 UNITED RENTALS OF CANADA, INC $ 280,000 Yes Station No. 2 during Grandview Pump Station shutdown",
+          "what_it_shows": "Temporary backup power for a pump-station outage, $280,000 direct award in Nov 2025: public rental demand recurs across years.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p12.png",
+          "quote": "Prequalified Contract Services - Trench & Manhole 25-067 RFSQ 13-Aug-25 United Rental of Canada Inc. $ 2,300,000 Yes Protection System Rental",
+          "what_it_shows": "A prequalified-roster competition for rental of trench and manhole protection systems (Aug 2025). United Rental's line carries $2,300,000; the other roster lines show no amount. A roster is a route to repeat call-offs without bidding each job (how call-offs work is not stated in the award table).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p12.png",
+          "quote": "Prequalified Contract Services - Trench & Manhole 25-067 RFSQ 14-Aug-25 Cooper Equipment Rentals Yes Protection System Rental",
+          "what_it_shows": "Only three firms (Direct Equipment West, United Rental of Canada, Cooper Equipment Rentals) appear on this roster, all marked awarded: the roster is thin. Whether and when it re-opens is not evidenced.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2024.pdf",
+          "retrieved_at": "2026-12-20T02:53:04Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2024.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2024-p07.png",
+          "quote": "24-416 SS/NOIC Genset Rental at Sapperton Pump Station 24-Jul-24 United Rental of Canada, Inc. $ 1,869,005 Yes",
+          "what_it_shows": "Same buyer, a year earlier: a $1,869,005 genset rental at a pump station (Jul 2024, sole-source notice type SS/NOIC). Shows the category recurs and that the big awards go to national rental chains.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2023.pdf",
+          "retrieved_at": "2026-12-20T02:53:01Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2023.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2023-p08.png",
+          "quote": "Rental of Centrifuge Equipment for the Hydrothermal Liquefaction (HTL) Plant at Annacis 23-148 RFP 2023-08-03 Archer Separation Inc. $ 201,582.00 Yes Island Wastewater Treatment Plant (AIWWTP)",
+          "what_it_shows": "Fourth year of the pattern: a $201,582 'Rental of ...' competition in 2023 (specialised equipment).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "(a) in an amount not less than two million (CAD$2,000,000) covering Supply that is goods and any services which are not performed at the Corporation’s worksite or premises; and (b) in an amount not less than five million (CAD$5,000,000) covering",
+          "what_it_shows": "Metro Vancouver's standard purchase-order terms set the minimum commercial general liability cover a vendor must carry: CAD $2M for goods / off-site services and CAD $5M for services performed at Metro Vancouver's own sites (clause continues: 'with the Corporation as an additional insured'). This is the insurance barrier for any on-site service idea.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "payment will be made within thirty (30) days of the later of: (a) acceptance by Corporation of the Supply; and (b) receipt by the Corporation of the applicable invoice.",
+          "what_it_shows": "Cash-flow term: Metro Vancouver pays net 30 from the later of acceptance and invoice receipt, so the vendor funds payroll/inventory for 30+ days.",
+          "kind": "cost"
+        }
+      ],
+      "licensing_insurance_notes": "From Metro Vancouver PO terms (captured): CGL not less than CAD $2,000,000 for goods and off-site services, CAD $5,000,000 for services at Metro Vancouver worksites, Metro Vancouver as additional insured; WorkSafeBC registration in good standing for services; net-30 payment. Individual tender documents (insurance, bonding, minimum years, security screening) sit on /Document and /Download paths that robots.txt disallows, so I did not read them: bonding/experience requirements for specific rentals are UNVERIFIED. BC business licence and municipal licences: unverified (from memory).",
+      "risks": "Incumbents are national (United Rentals) or specialist (Canadian Dewatering); the sizes seen need fleets far above $10k; several awards are direct awards or sole-source (not open to a newcomer); the awarded lists show only contracts over $75,000 (2026 header), so the sub-$75k rentals where a startup would actually begin are invisible here; award figures may be ceilings.",
+      "confidence": "low"
+    },
+    {
+      "id": "TD-02",
+      "title": "Traffic-control (flagging) crew for regional-park and utility-construction contracts",
+      "one_liner": "Supply certified traffic-control persons with signs and cones to Metro Vancouver's regional parks and to utility contractors; start by bidding the park-sized ITQs/RFQs.",
+      "how_it_makes_money": "Hourly or daily crew rates (per traffic-control person plus equipment) under an annual PO or a per-project contract, invoiced net 30. Captured awards: $75,000 (Lynn Headwaters Park ITQ 25-167, Mar 2025), $100,693 (Belcarra Regional Park RFQ 25-178, Apr 2025), $120,000 ('2026 PO for traffic Management' 26-0284, Apr 2026), all to Lanesafe Traffic Control; $856,627 (Stoney Creek Trunk Sewer, Jul 2025) to Township Traffic.",
+      "revenue_estimate": {
+        "monthly_low": 2000,
+        "monthly_high": 6250,
+        "basis": "ASSUMPTION: low = sub-contracted crew-hours worth about $24,000/yr (about one third of the $75,000 Lynn Headwaters ITQ) = $2,000/mo. High = winning one park-scale annual contract at the smallest captured award, $75,000/yr (25-167) = $6,250/mo. The $100,693 and $120,000 awards would be $8,391 and $10,000 per month but each was contested by 2+ rival bidders. ASSUMPTION: listed award amounts are annual/total contract values, not billings."
+      },
+      "startup_cost_cad": {
+        "low": 5500,
+        "high": 11500,
+        "over_budget": true,
+        "line_items": [
+          {
+            "item": "Traffic-control person certification for 2 people (course fees)",
+            "cad": 500,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "Starter signage, cone, barricade, stop/slow paddle and high-vis kit",
+            "cad": 3000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "CGL first-year premium at the CAD $5M limit Metro Vancouver requires for on-site services",
+            "cad": 4000,
+            "source": "capture 12-mv-purchase-order-terms.txt (insurance LIMITS only; premium is an ASSUMPTION)"
+          },
+          {
+            "item": "WorkSafeBC registration, business licence, set-up (unverified amounts)",
+            "cad": 800,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "Working capital: about 1 month of a 2-person payroll because the buyer pays net 30 after invoice",
+            "cad": 3200,
+            "source": "ASSUMPTION; payment term from capture 12-mv-purchase-order-terms.txt"
+          }
+        ],
+        "basis": "ASSUMPTION: all amounts are my own estimates, none from captured price pages; the owner's existing pickup is assumed (no vehicle purchase). The line items add up to the HIGH case, 11,500 (two-person crew with a month of payroll float). LOW case 5,500 = 1 certification 250 + basic kit 1,500 + first-year CGL 3,000 + registrations/licences 750 and no payroll float. The only sourced numbers are the insurance limit and the net-30 term. Range straddles the $10k line, so flagged over_budget."
+      },
+      "why_boring_local_cashflow": "Public-works flagging is dull, recurring (four competitions in 2025-26) and billed hourly to a public body that pays on net 30.",
+      "metro_vancouver_relevance": "Captured awards name Lynn Headwaters Park, Belcarra Regional Park and the Stoney Creek trunk sewer; the captured rows do not state municipalities (from my general knowledge: North Vancouver, Belcarra, and Burnaby/Coquitlam). Any regional park or sewer/water-main job in Metro Vancouver can need it.",
+      "edge_fit": {
+        "score_1_to_5": 3,
+        "why": "B2B local field-crew service: scheduling, insurance, daily dispatch, same muscles as running crews and logistics. A possible second customer base is BC film productions' location departments (they hire traffic control for street shoots) - that overlap is MY INFERENCE from general knowledge and is not evidenced by anything in the tender data."
+      },
+      "evidence": [
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p05.png",
+          "quote": "25-167 ITQ Traffic Control Services for Lynn Headwaters Park 20-Mar-25 Lanesafe Traffic Control Ltd. $ 75,000 Yes 25-167 ITQ Traffic Control Services for Lynn Headwaters Park 20-Mar-25 Universal Traffic Control No",
+          "what_it_shows": "Demand and price point: a park-sized traffic-control ITQ at $75,000 (Mar 2025), contested by at least two other firms (Universal Traffic Control, BC Road Safe per the next table line).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p05.png",
+          "quote": "25-178 RFQ Traffic Control for Belcarra Regional Park 4-Apr-25 Lanesafe Traffic Control $ 100,693 Yes",
+          "what_it_shows": "A second park traffic-control award two weeks later: $100,693 (Apr 2025). Repeat demand within one season.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2026-p03.png",
+          "quote": "26-0284 RFP 2026 PO for traffic Management 1-Apr-26 LANESAFE TRAFFIC CONTROL LTD $ 120,000 Y 26-0284 RFP 2026 PO for traffic Management 1-Apr-26 UNIVERSAL N 26-0284 RFP 2026 PO for traffic Management 1-Apr-26 ATS N",
+          "what_it_shows": "The 2026 repeat: a $120,000 traffic-management PO (Apr 2026) with Universal and ATS losing. Across the four captured competitions six different firms appear (Lanesafe, Universal, ATS, BC Road Safe, Township Traffic, Inline Traffic Services), so the category recurs year to year and has a small local field.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p10.png",
+          "quote": "Traffic Control Services for Stoney Creek Trunk Sewer 25-168 RFP 10-Jul-25 Township Traffic Ltd $ 856,627 Yes Upgrade",
+          "what_it_shows": "Upper end of the market: a sewer-construction traffic-control contract at $856,627 (Jul 2025), won by a different firm (Township Traffic); Inline Traffic Services lost.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": null,
+          "quote": "The table below provides the contract awards by Metro Vancouver in excess of $75,000.",
+          "what_it_shows": "Visibility limit: the awarded list only shows contracts over $75,000, so smaller traffic-control jobs (the realistic start) are not in this data.",
+          "kind": "other"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "(a) in an amount not less than two million (CAD$2,000,000) covering Supply that is goods and any services which are not performed at the Corporation’s worksite or premises; and (b) in an amount not less than five million (CAD$5,000,000) covering",
+          "what_it_shows": "Metro Vancouver's standard purchase-order terms set the minimum commercial general liability cover a vendor must carry: CAD $2M for goods / off-site services and CAD $5M for services performed at Metro Vancouver's own sites (clause continues: 'with the Corporation as an additional insured'). This is the insurance barrier for any on-site service idea.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "If the Supply includes services, the Vendor shall maintain registration in good standing under the Workers Compensation Act (or analogous legislation) applicable to the Vendor",
+          "what_it_shows": "Service vendors must hold WorkSafeBC (Workers Compensation Act) registration in good standing.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "payment will be made within thirty (30) days of the later of: (a) acceptance by Corporation of the Supply; and (b) receipt by the Corporation of the applicable invoice.",
+          "what_it_shows": "Cash-flow term: Metro Vancouver pays net 30 from the later of acceptance and invoice receipt, so the vendor funds payroll/inventory for 30+ days.",
+          "kind": "cost"
+        }
+      ],
+      "licensing_insurance_notes": "Captured PO terms: CGL not less than CAD $5,000,000 for services performed at Metro Vancouver worksites (CAD $2,000,000 otherwise) with Metro Vancouver as additional insured; WorkSafeBC registration in good standing; net-30 payment. BC traffic-control-person certification, traffic management plan rules, municipal permits and any bonding or experience minimums in the actual tenders: UNVERIFIED (from memory / documents not readable under robots.txt).",
+      "risks": "Crowded: three of the four captured competitions list 2-3 bidders (25-178 lists only the winner) and Lanesafe won three of the four; the $5M insurance limit is a real fixed cost; wages are paid weekly but the buyer pays net 30; seasonal; only contracts over $75,000 are visible so the true entry-level market size is unknown.",
+      "confidence": "medium"
+    },
+    {
+      "id": "TD-03",
+      "title": "Grounds/landscaping (and snow) maintenance crew: 'backup contractor' lots and sub-contracts for Metro Vancouver sites",
+      "one_liner": "Mow, trim and clear snow at Metro Vancouver's residential, industrial and commercial sites as a backup or subcontract crew behind the large landscaping prime contractors.",
+      "how_it_makes_money": "Scheduled maintenance plus on-demand call-outs billed monthly/seasonally. Metro Vancouver's landscaping awards include two prime contracts (Vane Lawn and Garden $4,142,000 and Total Dynamic Services $2,096,000, Jul 2025) plus four regional 'Backup Contractor' direct awards (NW $126,605, NE $84,406, SW $64,875, SE $83,939, Nov 2025) and a $705,501 direct award in Apr 2026. A new RFP (26-0404, 84 months, closes Jan 21 2027) is open now.",
+      "revenue_estimate": {
+        "monthly_low": 2000,
+        "monthly_high": 10550,
+        "basis": "ASSUMPTION: low = a sub-contract slice worth about $24,000/yr = $2,000/mo. High = one whole 'backup contractor' lot at the largest captured lot, NW $126,605/yr / 12 = $10,550/mo (smallest lot SW $64,875/yr = $5,406/mo). ASSUMPTION: listed amounts are annual contract values, not billings; a newcomer would more likely sub to a prime than win a lot outright."
+      },
+      "startup_cost_cad": {
+        "low": 9000,
+        "high": 25000,
+        "over_budget": true,
+        "line_items": [
+          {
+            "item": "Commercial mowers, trimmers, blowers, hand tools",
+            "cad": 4500,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "Enclosed or open utility trailer",
+            "cad": 2000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "CGL first-year premium at the $2M-$5M limits Metro Vancouver requires",
+            "cad": 2000,
+            "source": "capture 12-mv-purchase-order-terms.txt (insurance LIMITS only; premium is an ASSUMPTION)"
+          },
+          {
+            "item": "Business licence, WorkSafeBC and set-up (unverified amounts)",
+            "cad": 500,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "HIGH CASE ONLY: used 3/4-ton pickup if the owner has no suitable truck",
+            "cad": 10000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          },
+          {
+            "item": "HIGH CASE ONLY: plow blade/salt spreader for the snow season, working capital for net-30",
+            "cad": 6000,
+            "source": "ASSUMPTION (no captured price; lead or another scout to price)"
+          }
+        ],
+        "basis": "ASSUMPTION: all dollar amounts are my own estimates, none from captured pages. Low (9,000) = owner already has a truck. High (25,000) = buy a truck and add snow gear. Insurance limits are sourced from the captured PO terms; premiums are not. Flagged over_budget because the vehicle alone can exceed $10k."
+      },
+      "why_boring_local_cashflow": "Lawn and snow contracts are the textbook boring route business; the buyer is a public body on net-30 terms and the work is re-tendered regularly (2025 RFP, 2025 backup lots, 2026 direct award, Jan 2027 RFP).",
+      "metro_vancouver_relevance": "The captured RFP says the work spans residential, industrial and commercial settings; the backup contracts are split into four regions (NW, NE, SW, SE) across Metro Vancouver's sites.",
+      "edge_fit": {
+        "score_1_to_5": 1,
+        "why": "No overlap with camera rental, used-gear brokerage or film crews beyond generic field-crew scheduling. Included only because it is the strongest recurring small-business-sized service in the public data; the lead should expect it to rank low on fit."
+      },
+      "evidence": [
+        {
+          "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+          "retrieved_at": "2026-12-20T02:56:32Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/07-mvbids-detail-12.kv.txt",
+          "screenshot": null,
+          "quote": "The work includes the supply and delivery of landscaping maintenance services to be performed in a variety of environments including residential, industrial and commercial settings.",
+          "what_it_shows": "Open now: Metro Vancouver RFP 26-0404 'Landscaping Maintenance Services' (scheduled maintenance plus on-demand services).",
+          "kind": "demand"
+        },
+        {
+          "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+          "retrieved_at": "2026-12-20T02:56:32Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/07-mvbids-detail-12.kv.txt",
+          "screenshot": null,
+          "quote": "Duration in months: 84",
+          "what_it_shows": "The contract term is 84 months (7 years) - long-run recurring revenue if won. Closing date is Jan 21, 2027 per the same page.",
+          "kind": "demand"
+        },
+        {
+          "url": "https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/a491a704-7791-4021-909f-c5a8044383c6",
+          "retrieved_at": "2026-12-20T02:56:32Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/07-mvbids-detail-12.kv.txt",
+          "screenshot": null,
+          "quote": "Categories: Show Categories [+] Landscaping & Forestry Seeding Mulch Sod Grass Cutting Tree Maintenance Property Maintenance Top Soil Turf Maintenance",
+          "what_it_shows": "Scope categories listed on the bid: grass cutting, tree maintenance, property maintenance, turf maintenance.",
+          "kind": "other"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p10.png",
+          "quote": "24-152 RFP Landscaping Maintenance and Snow Removal Services 1-Jul-25 Vane Lawn and Garden Services 1981 (Ltd) $ 4,142,000 Yes 24-152 RFP Landscaping Maintenance and Snow Removal Services 1-Jul-25 Total Dynamic Services Ltd $ 2,096,000 Yes",
+          "what_it_shows": "Prior round: two prime contractors split landscaping and snow removal for $4.142M and $2.096M (Jul 2025). Large, so an entrant would subcontract.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p10.png",
+          "quote": "24-152 RFP Landscaping Maintenance and Snow Removal Services 1-Jul-25 Wagner No 24-152 RFP Landscaping Maintenance and Snow Removal Services 1-Jul-25 GRM No",
+          "what_it_shows": "Competition: four other landscapers bid and lost the 2025 RFP (Wagner and GRM shown here; Tri City and Gibbs are on the next two lines of the same capture); Wagner then received the backup lots below.",
+          "kind": "competition"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p16.png",
+          "quote": "25-688 DA Landscaping Services - Backup Contractor - NW 6-Nov-25 WAGNER MAINTENANCE $ 126,605 Yes 25-688 DA Landscaping Services - Backup Contractor - NE 6-Nov-25 WAGNER MAINTENANCE $ 84,406 Yes",
+          "what_it_shows": "Right-sized pieces: 'Backup Contractor' lots of $126,605 (NW) and $84,406 (NE) in Nov 2025, the scale a small crew could handle.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2025.pdf",
+          "retrieved_at": "2026-12-20T02:53:06Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2025.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2025-p16.png",
+          "quote": "25-688 DA Landscaping Services - Backup Contractor - SW 6-Nov-25 WAGNER MAINTENANCE $ 64,875 Yes 25-688 DA Landscaping Services - Backup Contractor - SE 6-Nov-25 WAGNER MAINTENANCE $ 83,939 Yes",
+          "what_it_shows": "The other two backup lots: $64,875 (SW) and $83,939 (SE). Backup status itself is a route in: someone must be second in line in each region.",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2026.pdf",
+          "retrieved_at": "2026-12-20T02:53:09Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/03-mv-awarded-bids-2026.txt",
+          "screenshot": "tenders/captures/14-shot-mv-awards-2026-p04.png",
+          "quote": "26-0225 DA Landscaping Services for Metro Vancouver 4-Apr-26 WAGNER MAINTENANCE $ 705,501 Y",
+          "what_it_shows": "Recurs in 2026: a further $705,501 direct award for landscaping services (Apr 2026).",
+          "kind": "revenue"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "(a) in an amount not less than two million (CAD$2,000,000) covering Supply that is goods and any services which are not performed at the Corporation’s worksite or premises; and (b) in an amount not less than five million (CAD$5,000,000) covering",
+          "what_it_shows": "Metro Vancouver's standard purchase-order terms set the minimum commercial general liability cover a vendor must carry: CAD $2M for goods / off-site services and CAD $5M for services performed at Metro Vancouver's own sites (clause continues: 'with the Corporation as an additional insured'). This is the insurance barrier for any on-site service idea.",
+          "kind": "cost"
+        },
+        {
+          "url": "https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+          "retrieved_at": "2026-12-20T03:02:16Z",
+          "capture_method": "curl",
+          "capture_file": "tenders/captures/12-mv-purchase-order-terms.txt",
+          "screenshot": null,
+          "quote": "payment will be made within thirty (30) days of the later of: (a) acceptance by Corporation of the Supply; and (b) receipt by the Corporation of the applicable invoice.",
+          "what_it_shows": "Cash-flow term: Metro Vancouver pays net 30 from the later of acceptance and invoice receipt, so the vendor funds payroll/inventory for 30+ days.",
+          "kind": "cost"
+        }
+      ],
+      "licensing_insurance_notes": "Captured PO terms: CGL CAD $5,000,000 for services at Metro Vancouver worksites (CAD $2,000,000 otherwise); WorkSafeBC registration in good standing; net-30 payment. Pesticide licensing, arborist certification (for tree work) and any bonding or minimum-experience rules in RFP 26-0404 are UNVERIFIED (bid documents are on robots-disallowed paths).",
+      "risks": "Primes hold multi-million-dollar contracts (term not stated in the award table); backup lots were direct awards to one incumbent (Wagner), not open competitions; five or six established local firms already bid; insurance and a truck push the launch above $10k; the 2027 RFP closes Jan 21, 2027, too soon for a new firm to prepare references.",
+      "confidence": "low"
+    }
+  ],
+  "dead_ends": [
+    {
+      "what": "BC Bid (bcbid.gov.bc.ca)",
+      "why": "Off limits per the brief (robots.txt Disallow: /). Not contacted. There are NO provincial-tender findings."
+    },
+    {
+      "what": "City of Vancouver bids (vancouver.ca)",
+      "why": "Off limits per the brief (Cloudflare block page for automated clients). Not contacted. There are NO City of Vancouver findings."
+    },
+    {
+      "what": "metrovancouver.bidsandtenders.ca Open/Closed/Awarded list pages",
+      "why": "The list is JavaScript-rendered; curl returns only an empty shell (captures/04-mvbids-front.txt). One Playwright load answered HTTP 403 'Access Denied The page your attempting to access has been blocked due to security restrictions.' (captures/05-mvbids-front-rendered.txt). I treated that as the site's decision: no browser retry, no changed headers or user agent, no API endpoints. What I did instead: read the portal's own published sitemap (the Sitemap line in its robots.txt; captures/06-mvbids-sitemap.xml), which lists 16 Tender/Detail pages, and fetched those 16 with plain curl (honest default user agent, 2.5 s apart), which the portal served normally (captures/07-mvbids-detail-*.txt). Those are the only open bids I saw."
+    },
+    {
+      "what": "surrey.bidsandtenders.ca list pages (City of Surrey bids)",
+      "why": "Same platform, same result: curl gives an empty shell (captures/15-surreybids-front-curl.txt), its published sitemap is empty (captures/08-surreybids-sitemap.xml), and one Playwright load answered 403 Access Denied (captures/10-surreybids-front-rendered.txt). No Surrey bid data was obtained. Not retried."
+    },
+    {
+      "what": "surrey.ca tenders page (https://surrey.ca/business-economy/tenders-rfqs-rfps)",
+      "why": "surrey.ca/robots.txt is reachable (captured), but the page redirects to www.surrey.ca, which this session's proxy refuses (403 connect_rejected). Not retried and no alternative host probed. (Note: surrey.ca's robots.txt carries Content-Signal ai-train=no and lists ClaudeBot, anthropic-ai and Claude-Web as disallowed; I fetched robots.txt only.)"
+    },
+    {
+      "what": "Older Metro Vancouver awarded-bids PDFs (2020-2022)",
+      "why": "Guessing /Documents/awarded-bids-2022.pdf, -2021.pdf and -2020.pdf returned the site's HTML page, not a PDF (captures/03b-*.NOTFOUND-page.html). Only 2023, 2024, 2025 and Jan-Oct 2026 exist, so year-on-year recurrence can only be shown over 3.8 years."
+    },
+    {
+      "what": "Camera / AV / lighting / grip / video / photo / drone services or rentals to public bodies",
+      "why": "Zero such awards in 2,661 parsed award rows (keyword scans listed in queries_run) and none among the 16 open Metro Vancouver bids. The only camera-flavoured items are heavy or specialist: sewer video inspection $175,772.50 (23-081, 2023), CCTV maintenance $965,418 (26-0105, 2026), weigh-scale LPR camera maintenance $419,395 (25-405, 2025). The communications roster (24-431) covers creative design, public-opinion research and media buying only. Nothing here supports an AV or film-gear idea."
+    },
+    {
+      "what": "Surplus / obsolete / salvage asset disposition and used-equipment appraisal",
+      "why": "Metro Vancouver's bidding page says its Procurement Division handles 'the disposition of surplus assets, obsolete assets, and salvage assets' (captures/01-mv-bidding-opportunities.txt), but no sale listings, auction results, prices or appraisal/valuation contracts appear in the awarded PDFs or open bids. No revenue number, so the idea fails the minimum bar and was dropped. Closest items: 'Warehousing and Inventory Management Consulting Services' $180,505 (consulting firm), 'Property Inspections - Gilbert Road Project' $120,000 (adjusters)."
+    },
+    {
+      "what": "Prequalified-roster ideas: construction hauling (RFSQ 25-066), safety/emergency training (24-049), facilitation (24-371), survey/geomatics (23-409)",
+      "why": "Rosters are low-barrier (e.g. 20 of 23 training applicants and 5 trucking firms qualified) but the award tables show no dollar amounts, so there is no revenue evidence. Hauling also needs a truck well above $10k (ASSUMPTION)."
+    },
+    {
+      "what": "Fleet-support direct awards: towing $200,000, shuttling $225,000, auto glass repair $100,000, vehicle rental $500,000 (all Jan-Jul 2026)",
+      "why": "All are direct awards (DA) to named vendors; no open competition a newcomer could enter, and the service scope is not described."
+    },
+    {
+      "what": "Tree felling/arborist, house demolition and hazmat abatement, fencing, sewer flushing, heavy equipment moving, archaeology, CCTV/LPR maintenance",
+      "why": "These do appear in the awards. Tree work recurs (5 awards 2023-2026, $82,063 to $425,778, e.g. Iona WWTP tree felling $119,704) and demolition/abatement recurs (5 awards 2025-2026, $80,200 to $294,659, e.g. Maple Ridge house demolition $86,500). Fencing (2 awards, e.g. $77,308) and sewer grease flushing ($95,000) are one-offs. Each needs chippers/trucks/excavators/vacuum units or professional credentials (ASSUMPTION: start-up cost well above $10k), or the contract is far above start-up scale (CCTV/LPR $419,395-$965,418). Dropped as poor fit, not for lack of evidence."
+    },
+    {
+      "what": "Graphic design standing offer (RFSO 22-391, 2023)",
+      "why": "Five firms share a standing offer with $600,000 shown on one line; creative design, one award only, not related to the edge."
+    },
+    {
+      "what": "Cooperative-purchasing (COOP) route",
+      "why": "13 COOP awards in Jan-Oct 2026 (rental equipment $500,000, uniforms/mats $100,000, tires $500,000, lubricants $850,000, etc.) and an open notice to use Kinetic GPO procurements (26-0737). It is a sales channel, not a business idea; kept in notes for the lead."
+    },
+    {
+      "what": "Tender documents (specs, insurance schedules, bonding, minimum years in business, security screening)",
+      "why": "Live on /Document, /Download and /Preview paths that robots.txt disallows, so none were read. Barriers specific to each bid are unverified; only Metro Vancouver's general purchase-order terms were captured."
+    }
+  ],
+  "blocked_hosts": [
+    "www.surrey.ca"
+  ],
+  "queries_run": [
+    "curl robots.txt: metrovancouver.bidsandtenders.ca, surrey.bidsandtenders.ca, metrovancouver.org, surrey.ca (www.surrey.ca refused by proxy)",
+    "curl https://metrovancouver.org/bidding-opportunities/Pages/default.aspx",
+    "curl https://metrovancouver.org/bidding-opportunities/awarded-bids",
+    "curl https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2023.pdf, -2024.pdf, -2025.pdf, -2026.pdf (then pdftotext -layout and pdftotext -raw)",
+    "curl https://metrovancouver.org/bidding-opportunities/Documents/awarded-bids-2022.pdf, -2021.pdf, -2020.pdf (not PDFs; HTML page returned)",
+    "curl https://metrovancouver.org/bidding-opportunities/current-and-upcoming-projects",
+    "curl https://metrovancouver.org/bidding-opportunities/Documents/purchase-order-terms-conditions.pdf",
+    "curl https://metrovancouver.bidsandtenders.ca/Module/Tenders/en and /Module/Tenders/sitemap.xml",
+    "curl 16 x https://metrovancouver.bidsandtenders.ca/Module/Tenders/en/Tender/Detail/<guid> for every guid in that sitemap (captures/07-mvbids-detail-index.txt)",
+    "playwright https://metrovancouver.bidsandtenders.ca/Module/Tenders/en -> 403 Access Denied; playwright https://surrey.bidsandtenders.ca/Module/Tenders/en -> 403 Access Denied; playwright https://metrovancouver.org/bidding-opportunities/awarded-bids (blank screenshot because robots-disallowed stylesheets/scripts were blocked by my own filter; screenshot deleted, text kept)",
+    "curl https://surrey.bidsandtenders.ca/Module/Tenders/en and /Module/Tenders/sitemap.xml (empty)",
+    "curl https://surrey.ca/business-economy/tenders-rfqs-rfps -> redirected to www.surrey.ca -> proxy 403",
+    "Parsing: scripts/parse_awards.py (pdftotext -raw -> work/awards.tsv, 2,661 rows); keyword scans with scripts/kw.py: rental|rent|lease, video|photo|audio|camera|drone|film|broadcast|event|print, clean|janitor|graffiti|snow|landscap|tree|fencing, surplus|auction|salvage|disposal|apprais|valuat|inventory, traffic|lanesafe, wagner|vane|total dynamic, External Relations, reuse|resale|donat",
+    "Page images of cited PDF pages: pdftoppm -r 90 (captures/14-shot-mv-awards-YYYY-pNN.png)"
+  ],
+  "notes": "SOURCE YIELD IS LOW FOR THIS USER'S EDGE. What I could read: Metro Vancouver's four awarded-bids PDFs (2023, 2024, 2025, Jan-Oct 2026; 2,661 table rows = 1,160 unique awarded lines, 852 with a dollar amount) and the 16 open-bid Detail pages in the portal's sitemap. Not available: BC Bid and vancouver.ca (off limits), both bids&tenders list pages (headless browser answered 403; curl shows an empty shell), and surrey.ca (www host refused by proxy). Nothing from the City of Surrey, City of Vancouver or the Province was obtained, so 'municipal bids' here means Metro Vancouver only.\n\nWHAT THE AWARDS LOOK LIKE (computed from my parse, work/stats.txt): median awarded line $308,574; only 12% of lines with amounts are under $100k, 32% are $100-250k, 32% $250k-1M, 24% over $1M. The 2026 PDF header says the table lists awards 'in excess of $75,000', so the small recurring jobs a startup would begin with are not visible. Types of awarded lines: RFP 491, DA (direct award) 130, ITT 121, SS/NOIC (sole source) 102, RFSQR 84, RFQ 67, RFSQ 59, RFP-MA 57, COOP 13. Recurring vendor types by count: engineering/consulting (WSP 20 awards, Tetra Tech 13, ISL 11, GHD 10), civil/trail/park contractors (Skylark Management 7, Park Solutions 5, Pacific Ropes 5), electrical and controls (J.A. Electric, Ross Morrison, Spartan Controls, CB Process), OEM pump/valve service (Smith Cameron), software maintenance renewals, rental (United Rentals, 6 awarded competitions across its two spellings), traffic control (Lanesafe 3 awards), landscaping (Wagner, Vane, Total Dynamic), archaeology (Brown and Oakes 3). Exact-title repeats across years are rare because work is project-based; repeats show up as categories (rental, traffic control, landscaping, archaeology, disposal).\n\nNUMBERS: award amounts are the listed 'Awarded Amount' and can be multi-year ceilings (e.g. $245,000,000 for the waste-to-energy O&M contract). I did not treat any as billings. All startup-cost line items in the three ideas are my own estimates and are labelled ASSUMPTION; none comes from a captured price page. Only insurance limits (CAD $2M / $5M CGL) and net-30 payment are sourced (captured PO terms).\n\nSCREENSHOTS: browser screenshots of the portal were impossible (403). The PNGs in captures/14-shot-mv-awards-* are pdftoppm renderings of the exact PDF pages that hold the cited rows, not Playwright screenshots. The portal Detail capture used for TD-03 is captures/07-mvbids-detail-12.kv.txt, a label: value text rendering of 07-mvbids-detail-12.html made by scripts/detail2kv.py.\n\nFOR OTHER SCOUTS / THE LEAD: (1) Metro Vancouver notice 26-0737 says it will 'participate in one or more procurements conducted by Kinetic GPO' for 2027; cooperative-purchasing contracts may be the realistic channel for selling AV/equipment rental to public bodies, but I could not verify Kinetic GPO's categories. (2) 'Reuse Services Pilot at the United Boulevard Recycling & Waste Centre' went to Renew Crew Foundation for $75,000 (SS/NOIC 24-389, Oct 2024): a used-goods resale angle for the classifieds/business-for-sale scouts. (3) Metro Vancouver is currently inviting an RFI on hazardous-material abatement at Cleveland and Seymour Falls dams (26-0718, closes Dec 21, 2026), not relevant to the edge. (4) The lead's brief said Playwright is fine on the two bids&tenders sites; in practice both refuse headless Chromium (HTTP 403).\n\nAV CHECK: I also scanned all 2,661 rows for lighting|grip|stage|staging|sound|projector|screen|microphone|audio|visual|studio|broadcast|streaming|conference|exhibit|tent. The only event-type hit is 'Zero Waste Conference 2025 License' to the Vancouver Convention Centre, $222,738 (SS/NOIC 24-320, Aug 2024): a venue licence, not an AV contract. The rest are false positives (e.g. 'Stage V' plant works, 'design' consulting).\n\nACCESS NOTE: I made exactly one Playwright attempt on each bids&tenders host (the Surrey attempt came after the Metro Vancouver 403 because the brief said Playwright was fine on both). Both were refused and I stopped: no other browser, header, user agent or endpoint was tried on either host. Everything else on those hosts was plain curl on the sitemap and Detail pages that robots.txt and the lead's scope allow.\n\nOTHER: no page contained instruction-like text aimed at me. During my commands the proxy printed refusals for media.kijiji.ca and other kijiji CDN hosts; those requests were not mine (another scout's), mentioned in case Kijiji work needs those hosts. About 40 document loads in total (37 curl, 3 Playwright), all serial and 2+ seconds apart per host; the one Playwright load of a metrovancouver.org page also made 6 same-host subresource requests (33 robots-disallowed stylesheet/script requests were blocked by my own filter, 4 third-party requests skipped)."
+}

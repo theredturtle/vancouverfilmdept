@@ -1,0 +1,234 @@
+{
+ "source": "Craigslist Vancouver (BLOCKED: zero data, see dead_ends) + Kijiji Greater Vancouver Area ordinary for-sale and services pages",
+ "findings": "classifieds/findings.json",
+ "ideas": [
+  {
+   "id": "CL-01",
+   "title": "Turnkey 360-degree video-booth rental for weddings, birthdays and corporate events",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/burnaby-new-westminster/360-video-booth-xl-45-3-infinity-led-glass-platform/1747430306",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u000.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/photo-booth/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u001.html",
+     "status": "LIVE_CHANGED",
+     "detail": "quote too short to prove anything (<15 chars)",
+     "needs_render": false
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/photobooth/k0l80003",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u002.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "CL-02",
+   "title": "Party and small-event AV rental: PA/speaker packages and projector + screen sets with delivery and set-up",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u003.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-speakers/burnaby-new-westminster/speakers-for-rent/1746472165",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u003.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/pactrentals-vancouver:-rental-marketplace-and-sourcing-service/1747457725",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u004.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-pro-audio-recording/burnaby-new-westminster/yorkville-complete-pa-monitor-system-mp8d-mixer-3-speakers/1745745381",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-pro-audio-recording/burnaby-new-westminster/yorkville-complete-pa-monitor-system-mp8d-mixer-3-speakers/1745745381",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u005.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/v-video-tv-accessories/vancouver/epson-powerlite-1716-projector/1746646516",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u006.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 8,
+     "url": "https://www.kijiji.ca/v-video-tv-accessories/vancouver/skyline-portable-projector-screen/1746646471",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u007.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 9,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/party-rentals/k0l80003",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u008.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 10,
+     "url": "https://www.kijiji.ca/b-greater-vancouver-area/bounce-house/k0l80003",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u009.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  },
+  {
+   "id": "CL-03",
+   "title": "Single-machine vending route: one near-new snack/drink machine placed in a busy workplace, grown from cash flow",
+   "evidence": [
+    {
+     "n": 1,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/large-vending-machine-with-nayax-new-with-2-spare-motors/1747487995",
+     "kind": "other",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u010.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 2,
+     "url": "https://www.kijiji.ca/v-buy-sell-other/vancouver/large-vending-machine-with-nayax-new-with-2-spare-motors/1747487995",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u010.html",
+     "status": "LIVE_CHANGED",
+     "detail": "not found",
+     "needs_render": true
+    },
+    {
+     "n": 3,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u011.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 4,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+     "kind": "cost",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u011.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 5,
+     "url": "https://www.kijiji.ca/v-other-business-industrial/richmond-bc/vending-machines/1734167417",
+     "kind": "revenue",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u011.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 6,
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746591002",
+     "kind": "demand",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u012.html",
+     "status": "LIVE_OK"
+    },
+    {
+     "n": 7,
+     "url": "https://www.kijiji.ca/v-sales-retail-jobs/north-shore/b2b-closer-field-sales:-400-per-signed-location-weekly-launc/1746591002",
+     "kind": "competition",
+     "http": "200",
+     "live_copy": "final/live/classifieds_u012.html",
+     "status": "LIVE_OK"
+    }
+   ]
+  }
+ ]
+}
