@@ -48,35 +48,35 @@ Source findings: `data/jobs2/findings.json` (idea JB-01). Every quote below is c
 - Quote: Inspect equipment as it is returned to the yard, identify and report visible damage or maintenance concerns, and complete service tags as required.
 - Shows: Demand at a second, different rental employer (Cooper Equipment Rentals): return inspection with damage reporting.
 - Link: https://to.indeed.com/aad44y66mkmy (captured 2026-12-22, mcp-copied)
-- Checked: quote found in the saved capture; not re-checked live
+- Checked: quote found in the saved capture; full posting re-fetched through the connector: text matches
 - Saved text capture: [40-details-JOBSEARCH_248-cooper-equipment-rentals.txt](captures/04-rental-prep-turnaround-crew/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt)
 
 ### E8. demand
 - Quote: Wash, dry, and detail rental equipment using pressure washers, vacuums, and appropriate cleaning products.
 - Shows: Demand: the clean-and-detail step of turnaround (Cooper).
 - Link: https://to.indeed.com/aad44y66mkmy (captured 2026-12-22, mcp-copied)
-- Checked: quote found in the saved capture; not re-checked live
+- Checked: quote found in the saved capture; full posting re-fetched through the connector: text matches
 - Saved text capture: [40-details-JOBSEARCH_248-cooper-equipment-rentals.txt](captures/04-rental-prep-turnaround-crew/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt)
 
 ### E9. cost
 - Quote: $21.00 - $24.00 per hour
 - Shows: Cost side at Cooper ($21-24/h).
 - Link: https://to.indeed.com/aad44y66mkmy (captured 2026-12-22, mcp-copied)
-- Checked: quote found in the saved capture; not re-checked live
+- Checked: quote found in the saved capture; full posting re-fetched through the connector: text matches
 - Saved text capture: [40-details-JOBSEARCH_248-cooper-equipment-rentals.txt](captures/04-rental-prep-turnaround-crew/40-details-JOBSEARCH_248-cooper-equipment-rentals.txt)
 
 ### E10. demand
 - Quote: Inspecting inventory, including equipment returning from site, for damage and faults.
 - Shows: Demand at a third rental employer (Red Rentals): return inspection for damage and faults.
 - Link: https://to.indeed.com/aa8rf9zt764j (captured 2026-12-22, mcp-copied)
-- Checked: quote found in the saved capture; not re-checked live
+- Checked: quote found in the saved capture; full posting re-fetched through the connector: text matches
 - Saved text capture: [10-details-JOBSEARCH_168-red-rentals.txt](captures/04-rental-prep-turnaround-crew/10-details-JOBSEARCH_168-red-rentals.txt)
 
 ### E11. cost
 - Quote: Pay: $19.00-$24.00 per hour
 - Shows: Cost side at Red Rentals ($19-24/h).
 - Link: https://to.indeed.com/aa8rf9zt764j (captured 2026-12-22, mcp-copied)
-- Checked: quote found in the saved capture; not re-checked live
+- Checked: quote found in the saved capture; full posting re-fetched through the connector: text matches
 - Saved text capture: [10-details-JOBSEARCH_168-red-rentals.txt](captures/04-rental-prep-turnaround-crew/10-details-JOBSEARCH_168-red-rentals.txt)
 
 ### E12. demand
