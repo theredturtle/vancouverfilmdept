@@ -1,0 +1,646 @@
+[
+  {
+    "id": "acfc-west",
+    "name": "ACFC West Local 2020 Unifor",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.acfcwest.com/",
+    "description": "Film union representing technicians and craftspeople working in Western Canadian film and television.",
+    "tags": [
+      "crew",
+      "labour"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "antique-alley",
+    "name": "Antique Alley",
+    "categories": [
+      "Props & Set Dec"
+    ],
+    "url": "https://antiquealleymovieprops.com/",
+    "description": "Prop house focused on antiques, vintage items, furniture, and set dressing.",
+    "tags": [
+      "props",
+      "antiques"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "bc-pstc",
+    "name": "BC Production Services Tax Credit",
+    "categories": [
+      "Permits & Tax Credits"
+    ],
+    "url": "https://www2.gov.bc.ca/gov/content/taxes/income-taxes/corporate/credits/production-services",
+    "description": "Province of B.C. overview of the refundable production services tax credit for accredited productions made in B.C.",
+    "tags": [
+      "tax credits",
+      "official"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "big-baby",
+    "name": "Big Baby Film Rentals",
+    "categories": [
+      "Props & Set Dec"
+    ],
+    "url": "https://bigbabyfilmrentals.com/",
+    "description": "Props, set decoration, furniture, and characterful rental items for film production.",
+    "tags": [
+      "props",
+      "set dec"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "bridge-studios",
+    "name": "Bridge Studios",
+    "categories": [
+      "Studios"
+    ],
+    "url": "https://bridgestudios.com/",
+    "description": "Burnaby studio complex with stages and production support space.",
+    "tags": [
+      "stages",
+      "burnaby"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "brightside-cinema",
+    "name": "Brightside Cinema",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "https://brightsidecinema.com/",
+    "description": "Vancouver camera rental house specializing in digital cinema cameras, lenses, and accessories.",
+    "tags": [
+      "camera",
+      "lenses"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "city-vancouver-filming",
+    "name": "City of Vancouver Film Permits",
+    "categories": [
+      "Permits & Tax Credits"
+    ],
+    "url": "https://vancouver.ca/doing-business/filming-in-vancouver.aspx",
+    "description": "City permitting starting point for filming on streets, parks, civic property, and other Vancouver locations.",
+    "tags": [
+      "permits",
+      "locations"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "creative-animals",
+    "name": "Creative Animal Talent",
+    "categories": [
+      "Animal Wranglers"
+    ],
+    "url": "https://www.creativeanimaltalent.com/",
+    "description": "Animal actors, trainers, and wranglers for film, television, and commercial production.",
+    "tags": [
+      "wranglers"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "creative-bc",
+    "name": "Creative BC",
+    "categories": [
+      "Industry Organisations"
+    ],
+    "url": "https://www.creativebc.com/",
+    "description": "Provincial agency supporting B.C. creative industries, including film commission services, production resources, and tax-credit program guidance.",
+    "tags": [
+      "film commission",
+      "tax credits",
+      "official"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "creative-bc-in-production",
+    "name": "Creative BC In Production",
+    "categories": [
+      "Industry Organisations"
+    ],
+    "url": "https://www.creativebc.com/services/provincial-film-commission/in-production/",
+    "description": "Official public list of productions currently listed by Creative BC as in production or preparation in British Columbia.",
+    "tags": [
+      "official",
+      "production list"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "creative-bc-pstc",
+    "name": "Creative BC PSTC",
+    "categories": [
+      "Permits & Tax Credits"
+    ],
+    "url": "https://creativebc.com/motion-picture-tax-credits/production-services-tax-credit/",
+    "description": "Creative BC program page for PSTC applications, calculators, forms, program notes, and staff contacts.",
+    "tags": [
+      "tax credits",
+      "official"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "dgc-bc",
+    "name": "DGC BC",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.dgc.ca/en/british-columbia/",
+    "description": "Directors Guild of Canada, British Columbia District Council, representing key creative and logistical roles.",
+    "tags": [
+      "directing",
+      "production",
+      "locations"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "enlarge-vision",
+    "name": "Enlarge Vision Rentals",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "https://www.enlargevision.ca/",
+    "description": "Boutique rental house serving compact productions, social-first shoots, and vertical-format work.",
+    "tags": [
+      "camera",
+      "boutique"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "gun-monkeys",
+    "name": "Gun Monkeys",
+    "categories": [
+      "Specialty Props & Armourers"
+    ],
+    "url": "https://www.gunmonkeys.com/",
+    "description": "Specialty prop firearms, weapons, and on-set armourer services.",
+    "tags": [
+      "armourer",
+      "weapons"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "hollynorth",
+    "name": "HollyNorth Supplies",
+    "categories": [
+      "Sales & Expendables"
+    ],
+    "url": "https://hollynorth.com/",
+    "description": "Production-supply shop carrying expendables, set supplies, tools, adhesives, tapes, and location essentials.",
+    "tags": [
+      "expendables",
+      "supplies"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "iatse-669",
+    "name": "IATSE 669",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.icg669.com/",
+    "description": "International Cinematographers Guild local covering camera professionals in Western Canada.",
+    "tags": [
+      "camera",
+      "labour"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "iatse-891",
+    "name": "IATSE 891",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.iatse.com/",
+    "description": "Represents motion picture technicians, artists, and craftspersons across many below-the-line departments in B.C.",
+    "tags": [
+      "crew",
+      "labour"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "inspired-image",
+    "name": "Inspired Image Picture Company",
+    "categories": [
+      "Camera & Lenses",
+      "Production Services"
+    ],
+    "url": "https://inspiredimage.ca/",
+    "description": "Camera and production equipment rentals, alongside video production for commercials, corporate work, and branded content.",
+    "tags": [
+      "camera",
+      "commercials",
+      "corporate",
+      "production"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "keslow-camera",
+    "name": "Keslow Camera",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "https://keslowcamera.com/",
+    "description": "Major camera rental company serving film, television, and commercial productions.",
+    "tags": [
+      "camera",
+      "lenses"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "kleen-scene",
+    "name": "Kleen Scene",
+    "categories": [
+      "On-Set Cleaning"
+    ],
+    "url": "https://www.kleenscene.ca/",
+    "description": "Cleaning services for film sets, production offices, trailers, and production spaces.",
+    "tags": [
+      "cleaning"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "lorne-lapham",
+    "name": "Lorne Lapham Sales and Rentals",
+    "categories": [
+      "Camera & Lenses",
+      "Sales & Expendables"
+    ],
+    "url": "https://llsr.com/",
+    "description": "Sales and rentals of professional cameras, lenses, accessories, lighting, and production gear.",
+    "tags": [
+      "camera",
+      "sales"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "lucas-talent",
+    "name": "Lucas Talent",
+    "categories": [
+      "Casting & Talent"
+    ],
+    "url": "https://www.lucastalent.com/",
+    "description": "Vancouver literary and talent agency representing performers and creative professionals.",
+    "tags": [
+      "talent"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "mammoth-studios",
+    "name": "Mammoth Studios",
+    "categories": [
+      "Studios"
+    ],
+    "url": "https://mammothstudios.com/",
+    "description": "Lower Mainland studio facility serving film and television productions.",
+    "tags": [
+      "stages"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "matrix-production-services",
+    "name": "Matrix Production Services",
+    "categories": [
+      "Sales & Expendables",
+      "Location & Production Supplies"
+    ],
+    "url": "https://www.matrixproductionservices.com/",
+    "description": "Production and location equipment, expendables, field supplies, and logistics support.",
+    "tags": [
+      "expendables",
+      "locations"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "mbse",
+    "name": "MBS Equipment Company",
+    "categories": [
+      "Grip & Lighting"
+    ],
+    "url": "https://www.mbseco.com/",
+    "description": "Large grip and lighting supplier with studio-scale inventory for film and television production.",
+    "tags": [
+      "lighting",
+      "grip"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "movie-cars",
+    "name": "Movie Cars Picture Vehicles",
+    "categories": [
+      "Picture Vehicles"
+    ],
+    "url": "https://www.moviecars.ca/",
+    "description": "Picture vehicle supplier with a range of period, specialty, and production vehicles.",
+    "tags": [
+      "vehicles"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "north-shore-studios",
+    "name": "North Shore Studios",
+    "categories": [
+      "Studios"
+    ],
+    "url": "https://northshorestudios.ca/",
+    "description": "North Vancouver studio facility with stages and support spaces for screen production.",
+    "tags": [
+      "stages",
+      "north shore"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "omnifilm",
+    "name": "Omnifilm Entertainment",
+    "categories": [
+      "Production Companies"
+    ],
+    "url": "https://www.omnifilm.com/",
+    "description": "Vancouver production company working across drama, comedy, factual, and lifestyle programming.",
+    "tags": [
+      "production company"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "panavision-yvr",
+    "name": "Panavision Vancouver",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "https://www.panavision.com/",
+    "description": "Vancouver branch of the international camera, lens, and production-equipment company.",
+    "tags": [
+      "camera",
+      "lenses"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "pink-buffalo",
+    "name": "Pink Buffalo Films",
+    "categories": [
+      "Production Services"
+    ],
+    "url": "https://pinkbuffalofilms.com/",
+    "description": "Production-services company experienced with film, television, branded content, and service production.",
+    "tags": [
+      "production services"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "primegear",
+    "name": "PrimeGear",
+    "categories": [
+      "Sales & Expendables"
+    ],
+    "url": "https://www.primegear.ca/",
+    "description": "Vancouver-based retailer for new and used professional video equipment.",
+    "tags": [
+      "sales",
+      "used gear"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "raw-camera",
+    "name": "Raw Camera",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "https://rawcamera.com/",
+    "description": "Boutique cinema camera and lens rental house based in Vancouver.",
+    "tags": [
+      "camera",
+      "lenses"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "red-eye-cinema",
+    "name": "Red Eye Cinema",
+    "categories": [
+      "Camera & Lenses"
+    ],
+    "url": "http://redeyecinema.com/",
+    "description": "Camera rental provider with ARRI, RED, lens, and accessory packages.",
+    "tags": [
+      "camera"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "reel-green",
+    "name": "Reel Green",
+    "categories": [
+      "Sustainability"
+    ],
+    "url": "https://www.creativebc.com/services/reel-green/",
+    "description": "Creative BC initiative for sustainable production practices, training, carbon literacy, and greener production resources.",
+    "tags": [
+      "sustainability",
+      "training"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "reel-money",
+    "name": "Reel Money",
+    "categories": [
+      "Props & Set Dec"
+    ],
+    "url": "https://www.reelmoney.ca/",
+    "description": "Specialty prop-money supplier for film, television, and commercial production.",
+    "tags": [
+      "prop money"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "showbiz-management",
+    "name": "Showbiz Management",
+    "categories": [
+      "Casting & Talent"
+    ],
+    "url": "https://showbizmanagement.com/",
+    "description": "Agency specializing in background performers and related casting support.",
+    "tags": [
+      "background"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "sparkys",
+    "name": "Sparky's Film Rentals",
+    "categories": [
+      "Grip & Lighting"
+    ],
+    "url": "https://sparkysrentals.ca/",
+    "description": "Lighting and grip rentals for Vancouver-area productions.",
+    "tags": [
+      "lighting",
+      "grip"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "sunbelt-rentals",
+    "name": "Sunbelt Rentals Film & TV",
+    "categories": [
+      "Camera & Lenses",
+      "Grip & Lighting"
+    ],
+    "url": "https://www.sunbeltrentals.com/film/",
+    "description": "Film and television rental provider, formerly William F. White, covering grip, lighting, camera, and production support.",
+    "tags": [
+      "lighting",
+      "grip",
+      "camera"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "super-props",
+    "name": "Super Props",
+    "categories": [
+      "Props & Set Dec"
+    ],
+    "url": "http://superprops.ca/",
+    "description": "Prop house with a large specialty inventory, including hospital and medical props.",
+    "tags": [
+      "props",
+      "medical"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "teamsters-155",
+    "name": "Teamsters 155",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.teamsters155.org/",
+    "description": "Represents drivers, transportation, security, catering, wrangling, dispatch, and related production roles.",
+    "tags": [
+      "transport",
+      "security",
+      "catering"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "trisko-talent",
+    "name": "Trisko Talent",
+    "categories": [
+      "Casting & Talent"
+    ],
+    "url": "https://www.triskotalent.com/",
+    "description": "Established Vancouver talent agency representing performers for film, television, and commercial work.",
+    "tags": [
+      "talent"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "ubcp-actra",
+    "name": "UBCP / ACTRA",
+    "categories": [
+      "Unions & Guilds"
+    ],
+    "url": "https://www.ubcpactra.ca/",
+    "description": "Union of British Columbia Performers, a branch of ACTRA, representing performers in the province.",
+    "tags": [
+      "performers",
+      "labour"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  },
+  {
+    "id": "vfs-studios",
+    "name": "Vancouver Film Studios",
+    "categories": [
+      "Studios"
+    ],
+    "url": "https://vancouverfilmstudios.com/",
+    "description": "Large production facility in Vancouver with stages, support space, and production infrastructure.",
+    "tags": [
+      "stages",
+      "production"
+    ],
+    "verified_on": null,
+    "source": "Previous VFD directory"
+  }
+]
